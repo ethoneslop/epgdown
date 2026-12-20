@@ -8,8 +8,6 @@ from pathlib import Path
 SOURCE_URL = "https://epgx.net/epg.xml.gz"
 OUTPUT_FILE = Path("wsport.xml")
 
-SEARCH_TERMS = ("w-sport", "wsport")
-
 
 def download_xml():
     print("Téléchargement de EPGX...")
@@ -35,20 +33,9 @@ def download_xml():
 
 
 def matches_channel(channel):
-    """Recherche W-Sport dans l'identifiant et les noms."""
+    """Accepte uniquement la chaîne dont l'identifiant est w-sport."""
 
-    channel_id = channel.get("id", "").lower()
-
-    if any(term in channel_id for term in SEARCH_TERMS):
-        return True
-
-    for display_name in channel.findall("display-name"):
-        name = "".join(display_name.itertext()).strip().lower()
-
-        if any(term in name for term in SEARCH_TERMS):
-            return True
-
-    return False
+    return channel.get("id", "").strip().lower() == "w-sport"
 
 
 def generate_epg(xml_data):
