@@ -4,114 +4,6 @@
     <display-name>RMC Sport Access</display-name>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~504383ed5d72c2ed.png/480x480/quality/100/rmc-sport-access-1.png" />
   </channel>
-  <programme start="20261219020000 +0100" stop="20261219040000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : Grand Chelem à Tokyo</title>
-    <desc lang="fr">Le Grand Chelem de Tokyo, également appelé Coupe Jigoro Kano, est l'un des tournois les plus prestigieux du circuit mondial de judo.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/7/15438775.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219040000 +0100" stop="20261219060000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : Grand Chelem à Tokyo</title>
-    <desc lang="fr">Le Grand Chelem de Tokyo, également appelé Coupe Jigoro Kano, est l'un des tournois les plus prestigieux du circuit mondial de judo.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/7/15438775.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219060000 +0100" stop="20261219070000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 12. Poids lourds-légers : Chris Billam-Smith - Cheavon Clarke</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219070000 +0100" stop="20261219100000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ | Brianna Ste-Marie / Aurelie Le Vern</title>
-    <sub-title lang="fr">Jitsu</sub-title>
-    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219100000 +0100" stop="20261219103000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219103000 +0100" stop="20261219130000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219130000 +0100" stop="20261219153000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219153000 +0100" stop="20261219194500 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Boxe : Zuffa Boxing</title>
-    <desc lang="fr">A suivre, des combats qui se déroulent dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
-    <category lang="fr">Boxe</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/7/15187785.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219194500 +0100" stop="20261219203000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 11. Poids lourds : Johnny Fisher - Michael Pirotton</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219203000 +0100" stop="20261219210000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219210000 +0100" stop="20261219233000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219233000 +0100" stop="20261220023000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
-    <sub-title lang="fr">Jitsu</sub-title>
-    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
   <programme start="20261220023000 +0100" stop="20261220033000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format Boxe</title>
     <sub-title lang="fr">Zuffa Boxing 14. Poids lourds-légers : Jack Massey - Andrew Tabitirds</sub-title>
@@ -592,99 +484,99 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20261224000000 +0100" stop="20261224010000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Le Vestiaire : Spécial PFL Lyon</title>
+  <programme start="20261224000000 +0100" stop="20261224030000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
+    <sub-title lang="fr">Jitsu</sub-title>
+    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
     <category lang="fr">Arts martiaux</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/a1/5e/BcFRDoMgDADQu_RbYYDlg7Pw00JxOonEumTJsrvvvS8wqUCC530PTdlmu3VaRU2XutE8LlGdVQ9TjvNds40lBowtlhB4qQ25iTCSI3FITIvZxwoTdNIXJHD4-Hjv4fcH.jpg" />
-    <country>France</country>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224010000 +0100" stop="20261224030000 +0100" channel="RMCSportAccess1.fr">
+  <programme start="20261224030000 +0100" stop="20261224053000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Kickboxing : ONE Friday Fights</title>
-    <sub-title lang="fr">ONE Friday Fights 182</sub-title>
-    <desc lang="fr">ONE Friday Fights 182 se déroule Lumpinee Stadium de Bangkok, en Thaïlande. La soirée est dédiée à la nouvelle génération de combattants, principalement en Muay Thaï, ainsi qu'en MMA et kickboxing. Ils s'affrontent pour décrocher un contrat de 100 000 dollars et intégrer le roster mondial de l'organisation.</desc>
-    <category lang="fr">Sports de combat</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/1b/b6/BcHbDoMgDADQf-mzAjY4kW_hpdB62SSS1SVLlv275_wgkwpE2K6raUw22b3SKmqq8E59e4tqr3qYcpwfTlZCnikg5hCcZ1fm6eHLJIzL4j2TmGdboYNK-oIIw-i-iAj_Gw.jpg" />
-    <country>Thaïlande</country>
-  </programme>
-  <programme start="20261224030000 +0100" stop="20261224060000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Boxe : Zuffa Boxing</title>
-    <sub-title lang="fr">Zuffa Boxing 13. Poids super-moyens : Bruno Surace - Kamil Bednarek</sub-title>
-    <desc lang="fr">A suivre, des combats qui se déroulent dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
+    <desc lang="fr">L'Ecossais Nico Carrillo et le Franco-Thaïlandais Nabil Anane s'affrontent lors d'une revanche très attendue pour le titre mondial ONE Featherweight Muay Thai, au Lumpinee Stadium de Bangkok, en Thaïlande.</desc>
     <category lang="fr">Boxe</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/b8/3e/BcFLDoMgEADQu8y68scKZ2EzhUGtEknHJiamd-97N7yQCSIs59k5Jpnk2nAmFo3KikP_EPPAvIu8H9-SZBg1FU-ovHVu0jlYl6t_OjXVkG3V4t1neEBD3iCC9uoyxsDvDw.jpg" />
-    <country>Arabie saoudite</country>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/8/15969808.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224050000 +0100" stop="20261224060000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Le Vestiaire : Spécial PFL Lyon</title>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/a1/5e/BcFRDoMgDADQu_RbYYDlg7Pw00JxOonEumTJsrvvvS8wqUCC530PTdlmu3VaRU2XutE8LlGdVQ9TjvNds40lBowtlhB4qQ25iTCSI3FITIvZxwoTdNIXJHD4-Hjv4fcH.jpg" />
-    <country>France</country>
+  <programme start="20261224053000 +0100" stop="20261224060000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224060000 +0100" stop="20261224070000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format Boxe</title>
-    <desc lang="fr">A suivre, les résumés d'énormes combats, dont notamment les championnats du monde des plus grands noms du noble art. La boxe anglaise est bien plus qu'un simple sport de combat. C'est un véritable art, une discipline exigeante où seuls les plus vaillants et téméraires peuvent espérer atteindre les sommets. Dans le mythique ring, deux pugilistes s'affrontent, parant, esquivant et frappant tour à tour avec une précision millimétrée. Un ballet brutal et technique, ou chaque coup porte fait vibrer les cordes du ring.</desc>
-    <category lang="fr">Boxe</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/c0/d9/BcFRDoMgDADQu_R7glSdwln4KVCcm2TEYmJidve9d0MgYXDwaq2K89rrrdDKogqnjbp6sEgnsqu4f8_k9ZNNoJwthcGMg0U7LSOmxcTM0c7M6l1XeEAh-YADM_UXIsLvDw.jpg" />
-    <country>Etats - Unis</country>
+    <sub-title lang="fr">Zuffa Boxing 10. Poids mi-lourds : Joe Ward - Artjom Kasparian</sub-title>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224070000 +0100" stop="20261224090000 +0100" channel="RMCSportAccess1.fr">
+  <programme start="20261224070000 +0100" stop="20261224100000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ | Brianna Ste-Marie / Aurelie Le Vern</title>
+    <sub-title lang="fr">Jitsu</sub-title>
+    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
+    <category lang="fr">Arts martiaux</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261224100000 +0100" stop="20261224123000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Kickboxing : ONE Friday Fights</title>
-    <sub-title lang="fr">ONE Friday Fights 182</sub-title>
-    <desc lang="fr">ONE Friday Fights 182 se déroule Lumpinee Stadium de Bangkok, en Thaïlande. La soirée est dédiée à la nouvelle génération de combattants, principalement en Muay Thaï, ainsi qu'en MMA et kickboxing. Ils s'affrontent pour décrocher un contrat de 100 000 dollars et intégrer le roster mondial de l'organisation.</desc>
-    <category lang="fr">Sports de combat</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/1b/b6/BcHbDoMgDADQf-mzAjY4kW_hpdB62SSS1SVLlv275_wgkwpE2K6raUw22b3SKmqq8E59e4tqr3qYcpwfTlZCnikg5hCcZ1fm6eHLJIzL4j2TmGdboYNK-oIIw-i-iAj_Gw.jpg" />
-    <country>Thaïlande</country>
-  </programme>
-  <programme start="20261224090000 +0100" stop="20261224100000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Le Vestiaire : Spécial PFL Lyon</title>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/a1/5e/BcFRDoMgDADQu_RbYYDlg7Pw00JxOonEumTJsrvvvS8wqUCC530PTdlmu3VaRU2XutE8LlGdVQ9TjvNds40lBowtlhB4qQ25iTCSI3FITIvZxwoTdNIXJHD4-Hjv4fcH.jpg" />
-    <country>France</country>
-  </programme>
-  <programme start="20261224100000 +0100" stop="20261224140000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Boxe : Zuffa Boxing</title>
-    <sub-title lang="fr">Zuffa Boxing 14. Aaron McKenna - Jevgenijs Aleksejevs et Ryan Rozicki - Gaetan Ntambwe</sub-title>
-    <desc lang="fr">A suivre, des combats qui se déroulent dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
+    <desc lang="fr">L'Ecossais Nico Carrillo et le Franco-Thaïlandais Nabil Anane s'affrontent lors d'une revanche très attendue pour le titre mondial ONE Featherweight Muay Thai, au Lumpinee Stadium de Bangkok, en Thaïlande.</desc>
     <category lang="fr">Boxe</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/b8/3e/BcFLDoMgEADQu8y68scKZ2EzhUGtEknHJiamd-97N7yQCSIs59k5Jpnk2nAmFo3KikP_EPPAvIu8H9-SZBg1FU-ovHVu0jlYl6t_OjXVkG3V4t1neEBD3iCC9uoyxsDvDw.jpg" />
-    <country>Arabie saoudite</country>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/8/15969808.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224140000 +0100" stop="20261224170000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
-    <sub-title lang="fr">UFC BJJ 14. Poids plumes : Brianna Ste-Marie - Aurelie Le Vern</sub-title>
-    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat innovante en forme de bol, "The Bowl".</desc>
+  <programme start="20261224123000 +0100" stop="20261224150000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
+    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
     <category lang="fr">Arts martiaux</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/ff/8c/BcFLDoMgEADQu8xaYcBBKWdhw2eqtpKSjk2aNN697_0gJ2EIsJ1nlxB11HtLK4tqXPc09jeLjCKHKsfrU6P22dC8VF5cQUIkj-TzjZwx92n2XNSjrzBAS_KEAMbh11oL1x8.jpg" />
-    <country>Etats - Unis</country>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224170000 +0100" stop="20261224180000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Le Vestiaire : Spécial PFL Lyon</title>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/a1/5e/BcFRDoMgDADQu_RbYYDlg7Pw00JxOonEumTJsrvvvS8wqUCC530PTdlmu3VaRU2XutE8LlGdVQ9TjvNds40lBowtlhB4qQ25iTCSI3FITIvZxwoTdNIXJHD4-Hjv4fcH.jpg" />
-    <country>France</country>
+  <programme start="20261224150000 +0100" stop="20261224180000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'année du Zuffa Boxing</title>
+    <sub-title lang="fr">Partie 1</sub-title>
+    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224180000 +0100" stop="20261224203000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : Grand Chelem à Tokyo</title>
-    <sub-title lang="fr">1er jour</sub-title>
-    <desc lang="fr">Le Grand Chelem de Tokyo, également appelé Coupe Jigoro Kano, est l'un des tournois les plus prestigieux du circuit mondial de judo.</desc>
-    <category lang="fr">Judo</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/22/b5/BcFRDoMgDADQu_R7ggLOwln4KWt1bpIR65IlxrvvvRMKqUCC53E0Tdlmu1ZaRE0VXqlru6h2qpt5bJ8vZ0scXZkjuxIkzNOEfuQ79ojoI4bBm1db4AaV9A0JhrH_Oefg-gM.jpg" />
-    <country>Japon</country>
-  </programme>
-  <programme start="20261224203000 +0100" stop="20261224210000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <desc lang="fr">Le ONE Championship est la prestigieuse organisation qui réunit chaque semaine les meilleurs combattants du monde entier pour des affrontements spectaculaires en MMA, Muay Thai et kickboxing. Un rendez-vous incontournable pour les passionnés de sport de combat, diffusé en direct depuis les plus grandes arènes d'Asie.</desc>
-    <category lang="fr">MMA</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/83/63/BcFLDoMgEADQu8y68gcNZ2EDzNTaSiSOJibGu_e9G0pmggif4-gck0xyaXkmFo1wyUPfiXlgXkVdtxOTVGrEUkNwdTTOWj29sbgaPGrvyVIR3z7DC1rmH0TQXl3GGHj-.jpg" />
-    <country>France</country>
+  <programme start="20261224180000 +0100" stop="20261224210000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'année du Zuffa Boxing</title>
+    <sub-title lang="fr">Partie 2</sub-title>
+    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224210000 +0100" stop="20261225000000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
-    <sub-title lang="fr">UFC BJJ 14. Poids plumes : Brianna Ste-Marie - Aurelie Le Vern</sub-title>
-    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat innovante en forme de bol, "The Bowl".</desc>
+    <sub-title lang="fr">Jitsu</sub-title>
+    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
     <category lang="fr">Arts martiaux</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/ff/8c/BcFLDoMgEADQu8xaYcBBKWdhw2eqtpKSjk2aNN697_0gJ2EIsJ1nlxB11HtLK4tqXPc09jeLjCKHKsfrU6P22dC8VF5cQUIkj-TzjZwx92n2XNSjrzBAS_KEAMbh11oL1x8.jpg" />
-    <country>Etats - Unis</country>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261225000000 +0100" stop="20261225023000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Kickboxing : ONE Friday Fights</title>
@@ -1003,6 +895,99 @@
   <programme start="20261228210000 +0100" stop="20261229000000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'année du Zuffa Boxing</title>
     <sub-title lang="fr">Partie 1</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~54bde98c7d0183d3.jpeg/640x360/quality/80/l-annee-du-zuffa-boxing.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229000000 +0100" stop="20261229023000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
+    <sub-title lang="fr">UFC BJJ. UFC BJJ 12.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~7c9d40d49fb97d5d.jpeg/640x360/quality/80/jiu-jitsu-bresilien-ufc-bjj.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229023000 +0100" stop="20261229030000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229030000 +0100" stop="20261229060000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'année du Zuffa Boxing</title>
+    <sub-title lang="fr">Partie 3</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~54bde98c7d0183d3.jpeg/640x360/quality/80/l-annee-du-zuffa-boxing.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229060000 +0100" stop="20261229070000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format Boxe</title>
+    <sub-title lang="fr">Zuffa Boxing 8. Poids plumes : Omar Trinidad - Jerwin Ancajas</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6abd63b63427d7e8.jpeg/640x360/quality/80/format-boxe.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229070000 +0100" stop="20261229100000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'Or des tricolores</title>
+    <category lang="fr">Sport</category>
+    <previously-shown />
+  </programme>
+  <programme start="20261229100000 +0100" stop="20261229114500 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Judo : Championnats du monde</title>
+    <sub-title lang="fr">Championnats du monde. 1er jour. Finales -48 kg dames et -60 kg messieurs.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~12867f174bb1f3c1.jpeg/640x360/quality/80/judo-championnats-du-monde.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229114500 +0100" stop="20261229133000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Judo : Championnats du monde</title>
+    <sub-title lang="fr">-52 kg dames et -66 kg messieurs. Championnats du monde. 2e jour. Finales.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~12867f174bb1f3c1.jpeg/640x360/quality/80/judo-championnats-du-monde.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229133000 +0100" stop="20261229151500 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Judo : Championnats du monde</title>
+    <sub-title lang="fr">-57 kg dames et -73 kg messieurs. Championnats du monde. 3e jour. Finales.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~12867f174bb1f3c1.jpeg/640x360/quality/80/judo-championnats-du-monde.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229151500 +0100" stop="20261229170000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Judo : Championnats du monde</title>
+    <sub-title lang="fr">-63 kg dames et -81 kg messieurs. Championnats du monde. 4e jour. Finales.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~12867f174bb1f3c1.jpeg/640x360/quality/80/judo-championnats-du-monde.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229170000 +0100" stop="20261229184500 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Judo : Championnats du monde</title>
+    <sub-title lang="fr">-70 kg dames et -90 kg messieurs. Championnats du monde. 5e jour. Finales.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~12867f174bb1f3c1.jpeg/640x360/quality/80/judo-championnats-du-monde.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229184500 +0100" stop="20261229191500 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229191500 +0100" stop="20261229203000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Baba Versus</title>
+    <sub-title lang="fr">Christian Mbilli</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~f93c0410c1a7e6f8.jpeg/640x360/quality/80/baba-versus.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229203000 +0100" stop="20261229210000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229210000 +0100" stop="20261230000000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'année du Zuffa Boxing</title>
+    <sub-title lang="fr">Partie 2</sub-title>
     <category lang="fr">Sport</category>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~program~54bde98c7d0183d3.jpeg/640x360/quality/80/l-annee-du-zuffa-boxing.jpg" />
     <previously-shown />
