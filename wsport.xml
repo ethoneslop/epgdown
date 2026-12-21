@@ -5,70 +5,6 @@
     <display-name>W-Sport HD</display-name>
     <icon src="https://abc.doas.top/picons/w-sport.png" />
   </channel>
-  <programme start="20261220063500 +0300" stop="20261220080000 +0300" channel="w-sport">
-    <title>Jump Saudi '25: CSI4 GRAND PRIX</title>
-    <desc>Jump Saudi 2025 is an international equestrian show jumping championship held in Saudi Arabia. It brings together some of the best riders and horses from around the world</desc>
-  </programme>
-  <programme start="20261220080000 +0300" stop="20261220092500 +0300" channel="w-sport">
-    <title>Malaysian NSL '26: KL Wildcats v Terengganu Marvels</title>
-    <desc>The Netball Super League (NSL) is Malaysia's top netball competition with eight teams competing throughout the season</desc>
-  </programme>
-  <programme start="20261220092500 +0300" stop="20261220112500 +0300" channel="w-sport">
-    <title>Serie A Women 2026/27: Juventus v Como</title>
-    <desc>Serie A Women is the highest league of women's football in Italy. Wattch Juventus v Como</desc>
-  </programme>
-  <programme start="20261220112500 +0300" stop="20261220132500 +0300" channel="w-sport">
-    <title>Frauen Bundesliga '26/27: Eintracht Frankfurt v Freiburg</title>
-    <desc>The Frauen-Bundesliga is the top level of league competition for women's association football in Germany. Watch Eintracht Frankfurt v Freiburg</desc>
-  </programme>
-  <programme start="20261220132500 +0300" stop="20261220135500 +0300" channel="w-sport">
-    <title>Roc D'azur CIC '26: Roc D'azur Mountain Bike H/Ls</title>
-    <desc>The 42nd Roc d'Azur CIC concludes in Fréjus! Elite and amateur mountain bikers tackle a brutal 55km race and 1,275m climb across the Massif des Maures to a dramatic finish</desc>
-  </programme>
-  <programme start="20261220135500 +0300" stop="20261220160000 +0300" channel="w-sport">
-    <title>⋗ Barclay's WSL '26/27: Manchester City v Everton</title>
-    <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Manchester City v Everton</desc>
-  </programme>
-  <programme start="20261220160000 +0300" stop="20261220162500 +0300" channel="w-sport">
-    <title>MP '26: Trans Sahara Marathon, MP '26</title>
-    <desc>Mass Participation celebrates the energy, passion, and spirit of athletes, covering multiple endurance sports from marathons to trail running</desc>
-  </programme>
-  <programme start="20261220162500 +0300" stop="20261220183000 +0300" channel="w-sport">
-    <title>⋗ Barclay's WSL '26/27: Manchester United v Tottenham</title>
-    <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Manchester United v Tottenham</desc>
-  </programme>
-  <programme start="20261220183000 +0300" stop="20261220184500 +0300" channel="w-sport">
-    <title>World Climbing Series '26 H/L: WCS '26 Chongqing H/L 1</title>
-    <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
-  </programme>
-  <programme start="20261220184500 +0300" stop="20261220185500 +0300" channel="w-sport">
-    <title>World Climbing Series '26 H/L: WCS '26 Guiyang H/L 2</title>
-    <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
-  </programme>
-  <programme start="20261220185500 +0300" stop="20261220213500 +0300" channel="w-sport">
-    <title>WBWC '26 Gr. Rockford: Australia v USA</title>
-    <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
-  </programme>
-  <programme start="20261220213500 +0300" stop="20261220220500 +0300" channel="w-sport">
-    <title>Vendee Arctique '26 H/L</title>
-    <desc>Catch all the thrilling action and critical moments from the Vendée Arctique 2026. Top solo skippers brave extreme northern waters in this epic highlights show</desc>
-  </programme>
-  <programme start="20261220220500 +0300" stop="20261221000500 +0300" channel="w-sport">
-    <title>Frauen Bundesliga '26/27: Hamburg v Bayern Munich</title>
-    <desc>The Frauen-Bundesliga is the top level of league competition for women's association football in Germany. Watch Hamburg v Bayern Munich</desc>
-  </programme>
-  <programme start="20261221000500 +0300" stop="20261221020500 +0300" channel="w-sport">
-    <title>Barclay's WSL '26/27: Arsenal v West Ham</title>
-    <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Arsenal v West Ham</desc>
-  </programme>
-  <programme start="20261221020500 +0300" stop="20261221030500 +0300" channel="w-sport">
-    <title>Snow League '25/26: LAAX, Switzerland, Freeski H/L</title>
-    <desc>LAAX, Switzerland, provides an iconic stage for the final event of inaugural season. Snow League World Champions will be crowned in both snowboarding and freeskiing</desc>
-  </programme>
-  <programme start="20261221030500 +0300" stop="20261221054000 +0300" channel="w-sport">
-    <title>WSWC '27 Gr. C: Netherlands v China</title>
-    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
-  </programme>
   <programme start="20261221054000 +0300" stop="20261221060000 +0300" channel="w-sport">
     <title>World Climbing Series '26 H/L: WCS '26 Salt Lake City H/L 2</title>
     <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
@@ -83,6 +19,142 @@
   </programme>
   <programme start="20261221080000 +0300" stop="20261221090000 +0300" channel="w-sport">
     <title>CSI Dinard '26 Highlights: Dinard '26 H/L – Derby</title>
+    <desc>Highlights from top-level show jumping in Dinard, featuring the prestigious Derby de Bretagne and Rolex Grand Prix, with elite riders and world-class horses</desc>
+  </programme>
+  <programme start="20261221090000 +0300" stop="20261221110000 +0300" channel="w-sport">
+    <title>Barclay's WSL '26/27: Manchester United v Tottenham</title>
+    <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Manchester United v Tottenham</desc>
+  </programme>
+  <programme start="20261221110000 +0300" stop="20261221130000 +0300" channel="w-sport">
+    <title>Frauen Bundesliga '26/27: Hamburg v Bayern Munich</title>
+    <desc>The Frauen-Bundesliga is the top level of league competition for women's association football in Germany. Watch Hamburg v Bayern Munich</desc>
+  </programme>
+  <programme start="20261221130000 +0300" stop="20261221150000 +0300" channel="w-sport">
+    <title>Serie A Women 2026/27</title>
+    <desc>Serie A Women is the highest league of women's football in Italy</desc>
+  </programme>
+  <programme start="20261221150000 +0300" stop="20261221153000 +0300" channel="w-sport">
+    <title>Titan Desert Almeria '26</title>
+    <desc>Mountain Bike: Nearly 600 Titans from 27 nationalities, including 60 women, took on four days of endurance, across Mojácar, the Tabernas Desert and the Sierra de Cabrera</desc>
+  </programme>
+  <programme start="20261221153000 +0300" stop="20261221173000 +0300" channel="w-sport">
+    <title>The Route du Rhum '26: The Route du Rhum '26-Start</title>
+    <desc>This legendary race brings together the world's best sailors and passionate amateurs on the same start line. Skippers will race 6,562 kilometers across the Atlantic</desc>
+  </programme>
+  <programme start="20261221173000 +0300" stop="20261221193000 +0300" channel="w-sport">
+    <title>USL Superleague '26: Carolina Ascent FC v Lexington</title>
+    <desc>The 2026 season of the USL Super league will be the 3rd season of US's second tier football league. Watch Carolina Ascent FC v Lexington SC</desc>
+  </programme>
+  <programme start="20261221193000 +0300" stop="20261221221000 +0300" channel="w-sport">
+    <title>WBWC '26 Gr. Rockford: Korea v Australia</title>
+    <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
+  </programme>
+  <programme start="20261221221000 +0300" stop="20261221222500 +0300" channel="w-sport">
+    <title>World Climbing Series '26 H/L: WCS '26 Prague H/L 3</title>
+    <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
+  </programme>
+  <programme start="20261221222500 +0300" stop="20261221224000 +0300" channel="w-sport">
+    <title>World Climbing Series '26 H/L: WCS '26 Prague H/L 4</title>
+    <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
+  </programme>
+  <programme start="20261221224000 +0300" stop="20261222001000 +0300" channel="w-sport">
+    <title>Courmayeur Cup '26: SF1 Imoco Conegliano v Novara</title>
+    <desc>This tournament serves as the official curtain-raiser for the Italian domestic women's volleyball season. Four powerhouse clubs clash at the Courmayeur Sport Center</desc>
+  </programme>
+  <programme start="20261222001000 +0300" stop="20261222004000 +0300" channel="w-sport">
+    <title>Spartan Race '26: Spartan Race '26 Abu Dhabi H/L</title>
+    <desc>The Spartan Race World Championships Series are the ultimate test of grit, strength, and determination</desc>
+  </programme>
+  <programme start="20261222004000 +0300" stop="20261222011000 +0300" channel="w-sport">
+    <title>Heroines (S4): Heroines (S4E1)</title>
+    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport</desc>
+  </programme>
+  <programme start="20261222011000 +0300" stop="20261222031000 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. C: Mexico v USA</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
+  </programme>
+  <programme start="20261222031000 +0300" stop="20261222034000 +0300" channel="w-sport">
+    <title>Sports Woman '24</title>
+    <desc>A series of programs highlighting the achievements and challenges facing Women in sport and highlighting the journeys endured on the path to success!</desc>
+  </programme>
+  <programme start="20261222034000 +0300" stop="20261222064000 +0300" channel="w-sport">
+    <title>Sevilla Marathon '26</title>
+    <desc>This World Athletics Gold Label road race event is known for its ideal racing conditions and the flattest circuirt in Europe</desc>
+  </programme>
+  <programme start="20261222064000 +0300" stop="20261222080000 +0300" channel="w-sport">
+    <title>Malaysia Regional Cup '26: Jewels v Sneakers</title>
+    <desc>The NSL Regional Cup 2026 is a new elite event: 3 NSL teams and 1 guest face off in a round-robin. The top two then battle for the trophy in a high-stakes championship final</desc>
+  </programme>
+  <programme start="20261222080000 +0300" stop="20261222101500 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. B: Great Britain v Puerto Rico</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group B from Lima, Peru throughout the stage</desc>
+  </programme>
+  <programme start="20261222101500 +0300" stop="20261222111500 +0300" channel="w-sport">
+    <title>Supertri Final Jersey '26: Supertri Final Jersey '26 H/Ls</title>
+    <desc>The world's best triathletes descend on Jersey for the Supertri Pro Series Final 2026. High-stakes racing, electric energy, and $800k on the line</desc>
+  </programme>
+  <programme start="20261222111500 +0300" stop="20261222123500 +0300" channel="w-sport">
+    <title>Malaysian NSL '26: Perak Phoenix v KL Wildcats</title>
+    <desc>The Netball Super League (NSL) is Malaysia's top netball competition with eight teams competing throughout the season</desc>
+  </programme>
+  <programme start="20261222123500 +0300" stop="20261222130500 +0300" channel="w-sport">
+    <title>Titan World Series '26: Titan Desert Morocco '26</title>
+    <desc>The Titan Desert Morocco '26 returns riders to the raw beauty and brutality of the Moroccan Sahara and Atlas Mountains for six days of endurance, navigation and survival</desc>
+  </programme>
+  <programme start="20261222130500 +0300" stop="20261222150000 +0300" channel="w-sport">
+    <title>Serie A Women 2026/27: Milan v Ternana</title>
+    <desc>Serie A Women is the highest league of women's football in Italy. Watch Milan v Ternana</desc>
+  </programme>
+  <programme start="20261222150000 +0300" stop="20261222175000 +0300" channel="w-sport">
+    <title>Valencia Marathon '26</title>
+    <desc>Watch the Valencia Marathon 2026! One of the world's fastest marathons brings athletics' elite to Valencia's flat course. Who will set a new record?</desc>
+  </programme>
+  <programme start="20261222175000 +0300" stop="20261222195000 +0300" channel="w-sport">
+    <title>USL Superleague '26: Dallas Trinity v Sporting Jax</title>
+    <desc>The 2026 season of the USL Super league will be the 3rd season of US's second tier football league. Watch Dallas Trinity v Sporting Jax</desc>
+  </programme>
+  <programme start="20261222200000 +0300" stop="20261222225500 +0300" channel="w-sport">
+    <title>WBWC '26 Gr. Rockford: USA v Canada</title>
+    <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
+  </programme>
+  <programme start="20261222225500 +0300" stop="20261222231500 +0300" channel="w-sport">
+    <title>World Climbing Series '26 H/L: WCS '26 Prague H/L 2</title>
+    <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
+  </programme>
+  <programme start="20261222231500 +0300" stop="20261223005500 +0300" channel="w-sport">
+    <title>Courmayeur Cup '26: SF2 Scandicci v Milano</title>
+    <desc>This tournament serves as the official curtain-raiser for the Italian domestic women's volleyball season. Four powerhouse clubs clash at the Courmayeur Sport Center</desc>
+  </programme>
+  <programme start="20261223005500 +0300" stop="20261223013000 +0300" channel="w-sport">
+    <title>Melbourne Cup '25 H/L: Melbourne Cup '25 Horse Racing</title>
+    <desc>2025 Melbourne Cup captures the excitement and atmosphere of Australia's most prestigious horse race</desc>
+  </programme>
+  <programme start="20261223013000 +0300" stop="20261223020000 +0300" channel="w-sport">
+    <title>Heroines (S4): Heroines (S4E2)</title>
+    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport</desc>
+  </programme>
+  <programme start="20261223020000 +0300" stop="20261223040000 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. C: Brazil v China</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
+  </programme>
+  <programme start="20261223040000 +0300" stop="20261223060000 +0300" channel="w-sport">
+    <title>Volta Catalunya '26: Volta Catalunya '26 Stage 1</title>
+    <desc>The Volta Ciclista Catalunya Femenina 2026 is a 3 stage women's road race held in Catalonia on June 2026 and continues the rapid rise of elite women's stage racing in Spain</desc>
+  </programme>
+  <programme start="20261223060000 +0300" stop="20261223080000 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. C: Brazil v China</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
+  </programme>
+  <programme start="20261223080000 +0300" stop="20261223093000 +0300" channel="w-sport">
+    <title>Malaysian NSL '26: Kedah Sunshine v Terengganu Marv</title>
+    <desc>The Netball Super League (NSL) is Malaysia's top netball competition with eight teams competing throughout the season</desc>
+  </programme>
+  <programme start="20261223093000 +0300" stop="20261223115500 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. B: Great Britain v Venezuela</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group B from Lima, Peru throughout the stage</desc>
+  </programme>
+  <programme start="20261223115500 +0300" stop="20261223125500 +0300" channel="w-sport">
+    <title>CSI Dinard '26 Highlights: Dinard '26 H/L – Rolex Grand Prix</title>
     <desc>Highlights from top-level show jumping in Dinard, featuring the prestigious Derby de Bretagne and Rolex Grand Prix, with elite riders and world-class horses</desc>
   </programme>
 </tv>
