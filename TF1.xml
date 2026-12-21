@@ -4,235 +4,6 @@
     <display-name>TF1</display-name>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~f2b6de26acc4dc3e.png/480x480/quality/100/tf1.png" />
   </channel>
-  <programme start="20261218235500 +0100" stop="20261219011500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Stars à domicile</title>
-    <desc lang="fr">Au programme de cette nouvelle saison de l'émission emblématique, qui fait son grand retour avec Isabelle Ithurburu aux commandes, un véritable road trip des surprises à travers toute la France. Marine, Lara Fabien, Pierre Garnier et Matt Pokora, les célébrités présentes pour cette première émission, se dévoilent comme jamais auparavant, oscillant entre la peur de décevoir et l'émotion débordante de leurs fans.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/5/16766546.jpg" />
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219011500 +0100" stop="20261219012000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Tirage de l'EuroMillions</title>
-    <desc lang="fr">Découvrez les 5 numéros gagnants, les deux bonnes étoiles ainsi que le code gagnant de ce tirage du loto Euro Millions de la Française des Jeux. La carte EuroMillions va-t-elle livrer un gagnant du jackpot ?</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/9/15189944.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219012000 +0100" stop="20261219045000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Programmes de la nuit</title>
-    <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
-    <category lang="fr">Programme indéterminé</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219045000 +0100" stop="20261219104500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">TFou</title>
-    <category lang="fr">Magazine jeunesse</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/9/15189930.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219104500 +0100" stop="20261219105000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219105000 +0100" stop="20261219115000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Les douze coups de midi</title>
-    <desc lang="fr">Chaque jour, quatre candidats s'affrontent pour empocher les 30 000 euros de la cagnotte et décrocher l'étoile mystérieuse et ses cadeaux. Seule condition, bien répondre aux questions de culture générale posées par Jean-Luc Reichmann.</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/4/9/15189947.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219115000 +0100" stop="20261219115500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219115500 +0100" stop="20261219120000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Météo</title>
-    <category lang="fr">Météo</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/9/15189938.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219120000 +0100" stop="20261219124000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">JT 13h</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/9/15189942.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219124000 +0100" stop="20261219135000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Grands reportages</title>
-    <sub-title lang="fr">Le grand rush de Noël</sub-title>
-    <desc lang="fr">Noël est un moment magique pour les petits comme pour les grands. Mais pour certains, c'est un moment stressant. Ils sont éleveurs d'esturgeons, organisateurs de marchés de Noël, producteurs de sapins ou vendeurs de jouets et en l'espace de quelques semaines, ces hommes et ces femmes vont devoir réaliser l'essentiel de leur chiffre d'affaires annuel.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/9/15201922.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219135000 +0100" stop="20261219151000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Grands reportages</title>
-    <sub-title lang="fr">Noël, la magie de la déco !</sub-title>
-    <desc lang="fr">Les fêtes de fin d'année sont un moment souvent très attendu par les petits et les grands. Elles riment avec partage, cadeaux, famille et féerie. Parmi les éléments essentiels à la réussite de ces fêtes figurent les décorations de Noël. Partout les rues s'illuminent, les sapins décorés trônent dans les salons, et les marchés offrent aux badauds une ambiance chaleureuse.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/9/15201922.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219151000 +0100" stop="20261219161500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Les Docs du week-end</title>
-    <sub-title lang="fr">Chansons, téléfilms, mode : les nouvelles tendances de Noël</sub-title>
-    <desc lang="fr">Chansons, téléfilms, mode : zoom sur les nouvelles tendances qui font leur apparition dans le quotidien des Français durant la période des fêtes de fin d'année.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/6/15201623.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219161500 +0100" stop="20261219170000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Star Academy, la quotidienne</title>
-    <desc lang="fr">La Quotidienne permettra de suivre les élèves au fil de leur semaine : cours, répétitions, évaluations, moments de vie et préparation du prochain prime. Chaque mercredi, après l'annonce des nommés par Mosimann, les téléspectateurs pourront soutenir leur candidat préféré en participant aux votes.</desc>
-    <category lang="fr">Téléréalité</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/9/16475915.jpg" />
-    <episode-num system="xmltv_ns">13.68.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219170000 +0100" stop="20261219180500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">50mn Inside l'actu</title>
-    <sub-title lang="fr">L'actu</sub-title>
-    <desc lang="fr">Cette semaine dans "50' INSIDE", Isabelle Ithurburu vous propose une rencontre évènement avec Vanessa Paradis. Après l'immense succès de sa tournée et la sortie de son album live "Le retour des beaux jours", la star nous a offert de rares confidences.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/8/7/15201787.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219180500 +0100" stop="20261219185000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">50mn Inside le mag</title>
-    <sub-title lang="fr">Le mag</sub-title>
-    <desc lang="fr">50' Inside, c'est toute l'actualité des stars résumée, chaque samedi. Le rendez-vous glamour pour retrouver toujours plus de news, d'interviews, d'actualité people en France et à l'étranger, de destinations de rêve et de reportages exclusifs au bout du monde pour partir à la rencontre de vos personnalités préférées et vous faire découvrir leurs repaires secrets.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/6/15201619.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219185000 +0100" stop="20261219185500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219185500 +0100" stop="20261219190000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Météo</title>
-    <desc lang="fr">Découvrez les prévisions météo du jour, la météo de demain ainsi que les bulletins météorologiques des prochains jours en France métropolitaine et en Corse.</desc>
-    <category lang="fr">Météo</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/9/15189938.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219190000 +0100" stop="20261219194500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">JT 20h</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/5/9/15189959.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219194500 +0100" stop="20261219195000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Tirage du Loto</title>
-    <desc lang="fr">Trois fois par semaine, les lundis, mercredis et samedis vers 20h50, découvrez les résultats officiels du LOTO® dévoilés par des animateurs renommés.</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/0/15190057.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219195000 +0100" stop="20261219195500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Entrepreneurs, nouvelle génération</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/16762539.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219195500 +0100" stop="20261219200000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219200000 +0100" stop="20261219201000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Météo</title>
-    <category lang="fr">Météo</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/9/15189938.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219201000 +0100" stop="20261219213000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Star Academy</title>
-    <desc lang="fr">C'est au château de Dammarie-les-Lys, lieu emblématique de l'aventure Star Academy situé au sud de la capitale, que les ambitieux talents en herbe sélectionnés s'apprêtent à vivre et suivre une formation dans laquelle rigueur et discipline vont permettre à chacun d'entre eux de développer leur sens artistique.</desc>
-    <category lang="fr">Téléréalité</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/3/16273326.jpg" />
-    <episode-num system="xmltv_ns">13.10.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219213000 +0100" stop="20261219224500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Star Academy</title>
-    <desc lang="fr">Les ambitieux talents en herbe qui prennent part à cette quatorzième saison ont intégré le château de Dammarie-les-Lys, où un nouveau directeur les a accueillis, en la personne de Mosimann, gagnant de la septième saison. A ses côtés, une équipe de professeurs composée de Sofia Morgavi, Jonathan Jenvrin, Fanny Delaigue et Philippine Lavrey, nouvelle venue au sein du château.</desc>
-    <category lang="fr">Téléréalité</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/3/16273326.jpg" />
-    <episode-num system="xmltv_ns">13.10.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219224500 +0100" stop="20261219235500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Star Academy, retour au château</title>
-    <desc lang="fr">Une fois le rideau du prime baissé, les talents rentrent au château en bus en compagnie de Karima Charni, visage bien connu de la famille de la "Star Academy". Tandis que Karima recueille leurs premières réactions, Nikos et le corps professoral débriefent sur le plateau les performances des uns et des autres.</desc>
-    <category lang="fr">Téléréalité</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/0/16003002.jpg" />
-    <episode-num system="xmltv_ns">13.10.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
   <programme start="20261219235500 +0100" stop="20261220045000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Programmes de la nuit</title>
     <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
@@ -1116,521 +887,218 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20261223234500 +0100" stop="20261224003000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Esprits criminels</title>
-    <sub-title lang="fr">Indigne de confiance</sub-title>
-    <desc lang="fr">Jennifer Jareau accepte un poste au ministère de la Défense. L'équipe doit trouver un nouvel équilibre sans elle. Elle en a bien besoin. Du fou furieux qui ne tue que des femmes obèses et leur prélève un morceau de pied à l'assassin routinier qui, une fois par an, découpe ses victimes comme des poissons avant de les rejeter à la mer, elle doit faire face à l'inépuisable inventivité humaine en matière de cruauté. Mais le pire pourrait être à venir pour Prentiss, qui affronte à nouveau son vieil ennemi, Ian Doyle. Une saison marquée par les départs, contestés par les fans, de Prentiss et Jareau.</desc>
-    <credits>
-      <producer>Gigi Coello-Bannon</producer>
-      <producer>Randy Huggins</producer>
-      <producer>Alicia Kirk</producer>
-      <producer>Charles S. Carroll</producer>
-      <producer>Erica Messer</producer>
-      <producer>Simon Mirren</producer>
-      <producer>Deborah Spera</producer>
-      <producer>Mark Gordon</producer>
-      <producer>Edward Allen Bernero</producer>
-      <guest>Joe Mantegna (David Rossi)</guest>
-      <guest>Shemar Moore (Derek Morgan)</guest>
-      <guest>Kirsten Vangsness (Penelope Garcia)</guest>
-      <guest>Paget Brewster (Emily Prentiss)</guest>
-      <guest>Thomas Gibson (Aaron «Hotch» Hotchner)</guest>
-      <guest>Rachel Nichols (Ashley Seaver)</guest>
-      <guest>Rick Dunkle (Créateur)</guest>
-      <guest>Jeff Davis (Créateur)</guest>
-      <guest>Scott Gordon (Musique)</guest>
-      <guest>Steffan Fantini (Musique)</guest>
-      <guest>Marc Fantini (Musique)</guest>
-    </credits>
-    <date>2010</date>
-    <category lang="fr">Séries policières</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/4a/6b/BcHbDoMgDADQf-nzBMXNIN_CS2mLl0lGrCYmxn_fOTckVIEA83FUDdFGuxScRE0RXrCpu6g2qpuh7XdytIPPjJLIM9O7HUYviYh773KfOsqjWesELyioXwjQfdrLOQfPHw.jpg" />
-    <country>Etats - Unis</country>
-    <episode-num system="xmltv_ns">5.4.</episode-num>
-  </programme>
-  <programme start="20261224003000 +0100" stop="20261224045000 +0100" channel="tf1plus1.ethone">
+  <programme start="20261223235000 +0100" stop="20261224045000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Programmes de la nuit</title>
     <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
-    <category lang="fr">Autres émissions</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/d5/e6/BcFLDoQgDADQu3StIPhDzsKmWKrOSCRTJzEx3t33bogoCTys51nEBx30lnFJonKiDevySyK1yK7m_fhT0GbsBseGWybq2qlBYmZnIsZ5dEROfcoCFWSUL3gwfXNZa-F5AQ.jpg" />
-    <country>France</country>
+    <category lang="fr">Programme indéterminé</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224045000 +0100" stop="20261224055500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">TFou</title>
-    <desc lang="fr">Une émission jeunesse qui propose les meilleures séries de dessins animés du moment.</desc>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/02/b4/BcFLDoQgDADQu3StgFXC5yxsSiV-RjLEOskkxrv73g2ZpECE9bqaxKST3iotRVQt80Z9O4tIL3IoPr6_OWkz0cjeOsecJz9y8CY77xBNYMshq70t0EEl-UCEwZo_IsLzAg.jpg" />
-    <country>France</country>
+    <category lang="fr">Magazine jeunesse</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/9/15189930.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224055500 +0100" stop="20261224090000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Bonjour ! La Matinale TF1</title>
-    <desc lang="fr">"Bonjour ! La Matinale TF1" est désormais le premier rendez-vous d'information de la journée. Bruce Toussaint et sa bande de chroniqueurs apportent convivialité et bonne humeur, avec tous les correspondants en direct en région. Cette nouvelle matinale propose un décryptage de l'actualité avec les journaux présentés par Garance Pardigon toutes les demi-heures et les bulletins météo d'Ange Noiret, qui intervient aussi régulièrement sur les sujets liés aux enjeux climatiques. Chaque jour, l'émission accueille un invité, qu'il soit artiste, sportif, écrivain, ainsi qu'un invité politique.</desc>
-    <credits>
-      <guest>Alba Ventura (Chroniqueur)</guest>
-      <guest>Anaïs Grangerac (Chroniqueur)</guest>
-      <guest>Ange Noiret (Chroniqueur)</guest>
-      <guest>Candice Mahout (Chroniqueur)</guest>
-      <guest>Christophe Beaugrand (Chroniqueur)</guest>
-      <guest>Garance Pardigon (Chroniqueur)</guest>
-      <guest>Jean-Marc Sène (Chroniqueur)</guest>
-      <guest>Karim Bennani (Chroniqueur)</guest>
-      <guest>Laetitia Barlerin (Chroniqueur)</guest>
-      <guest>Monique Younès (Chroniqueur)</guest>
-      <guest>Pierre Berghof (Chroniqueur)</guest>
-      <guest>Stefan Etcheverry (Chroniqueur)</guest>
-      <guest>Vincent Valinducq (Chroniqueur)</guest>
-      <guest>Elizabeth Martichoux (Chroniqueur)</guest>
-      <guest>Karima Charni (Chroniqueur)</guest>
-      <guest>Adrien Gindre (Chroniqueur)</guest>
-      <guest>Maud Descamps (Chroniqueur)</guest>
-      <guest>Bruce Toussaint (Présentateur)</guest>
-      <guest>Maud Descamps (Présentateur)</guest>
-      <guest>Christophe Beaugrand (Présentateur)</guest>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/92/a3/FcVBDoMgEADAv-y5Aq4uAd7CBWRjbSElXZs0Mf7dOJc5ICdhCPDc9y4h6qi3llYW1bhsaehfFhlEqlrq51eiZuvNQmS9J56d5Tz57LjgPZkR1auv8ICW5A0BRjJ_RITzAg.jpg" />
-    <country>France</country>
+    <desc lang="fr">"Bonjour ! La Matinale TF1" est le premier rendez-vous de la journée à l'antenne de TF1 du lundi au vendredi, présenté par Bruce Toussaint et sa bande chroniqueurs.</desc>
+    <category lang="fr">Magazine d'information</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/6/9/15189967.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224090000 +0100" stop="20261224095500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Bonjour ! Avec vous</title>
-    <desc lang="fr">Un rendez-vous présenté par Christophe Beaugrand et son équipe de chroniqueurs composée de Jacques Legros, Cécile de Ménibus, Julie Tomeï et Bénédicte Le Chatelier. Ils débattent de l'actualité et des grandes questions de société avec des chroniques variées autour du bien-être ou de la culture.</desc>
-    <credits>
-      <guest>Jacques Legros (Chroniqueur)</guest>
-      <guest>Cécile De Ménibus (Chroniqueur)</guest>
-      <guest>Julie Toméï (Chroniqueur)</guest>
-      <guest>Bénédicte Le Chatelier (Chroniqueur)</guest>
-      <guest>Christophe Beaugrand (Présentateur)</guest>
-      <guest>Bénédicte Le Chatelier (Présentateur)</guest>
-      <guest>Jacques Legros (Présentateur)</guest>
-      <guest>Cécile De Ménibus (Présentateur)</guest>
-      <guest>Julie Toméï (Présentateur)</guest>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/45/92/BcFLDoUgDADAu3StIFUichY2BeufSF59iYnx7s48EEkYPCzXVcQHHfSaaWZRmceV6vJjkVrkUOk4_2PQpjXOJmzZInUpDUM_caQpmgYdx96prcxQQSbZwYOxzY2I8H4.jpg" />
-    <country>France</country>
-  </programme>
-  <programme start="20261224095500 +0100" stop="20261224104500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Les Feux de l'amour</title>
-    <desc lang="fr">La famille Abbott, installée à Genoa City, dans le Wisconsin, possède une immense fortune et une gigantesque entreprise. Les luttes de pouvoir, trahisons au sein même du clan sont monnaie courante. Leur ennemi de toujours, l'industriel Victor Newman, ne fait rien pour leur faciliter la tâche, bien au contraire. D'alliances en ruptures, les illusions de chacun se heurtent à l'hostilité, à la jalousie et à la haine des autres. Entre amour et pouvoir, le choix est souvent celui de la puissance. Un Soap Opera mondialement célèbre, produit et diffusé depuis plus de quarante ans aux Etats-Unis ! A ce jour, une trentaine de pays différents diffusent le feuilleton chaque jour, et c'est en France que le feuilleton réalise ses meilleures audiences, juste derrière les Etats-Unis.</desc>
-    <credits>
-      <director>Sally McDonald</director>
-      <director>Noel Maxam</director>
-      <guest>Peter Bergman (Jack Abbott)</guest>
-      <guest>Eileen Davidson (Ashley Abbott)</guest>
-      <guest>Doug Davidson (Paul Williams)</guest>
-      <guest>Eric Braeden (Victor Newman / Christian Miller)</guest>
-      <guest>Sharon Case (Sharon Newman)</guest>
-      <guest>Joshua Morrow (Nicholas Newman)</guest>
-      <guest>Melody Thomas Scott (Nikki Newman)</guest>
-      <guest>Melody Thomas Scott (Nikki Newman)</guest>
-      <guest>Eric Braeden (Christian Miller / Victor Newman)</guest>
-      <guest>David Kurtz (Musique)</guest>
-      <guest>John Carta (Musique)</guest>
-      <guest>Billy Goldenberg (Musique)</guest>
-      <guest>Julius Robinson (Musique)</guest>
-      <guest>Perry Botkin Jr. (Musique)</guest>
-      <guest>Barry De Vorzon (Musique)</guest>
-      <guest>Lynn Marie Latham (Scénariste)</guest>
-      <guest>Kay Alden (Scénariste)</guest>
-      <guest>William J. Bell (Scénariste)</guest>
-    </credits>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/70/4a/BcFRDoMgDADQu_RbAQmmjLPw00J1OonEumTJsrvvvS8wqUCC5313TdlmuzVaRU2TutHYL1EdVQ9TjvNds0UKpZbq0BGHGCLPXpYHCk5hYeRo9r7CAI30BQmm2X289_D7Aw.jpg" />
-    <country>Etats - Unis</country>
-    <episode-num system="xmltv_ns">0.9628.</episode-num>
+  <programme start="20261224090000 +0100" stop="20261224104500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">TFou</title>
+    <category lang="fr">Magazine jeunesse</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/9/15189930.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224104500 +0100" stop="20261224105000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
-    <credits>
-      <guest>Laurent Mariotte (Présentateur)</guest>
-    </credits>
-    <category lang="fr">Emissions cuisine et gastronomie</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/a5/62/BcFRDoMgDADQu_RbYaAdwln4KVidm2TEsmSJ8e6-d0IiYQjwaq1KiDrqrdDKogrPG_X1YJFeZFd5__7mqGnCbFwaCNGPCz69WzK6YWSTJ89s1buu0EEh-UAAg4-_tRauGw.jpg" />
-    <country>France</country>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine de l'art de vivre</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224105000 +0100" stop="20261224115000 +0100" channel="tf1plus1.ethone">
+  <programme start="20261224105000 +0100" stop="20261224115500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Les douze coups de midi</title>
-    <desc lang="fr">Chaque jour, des candidats tentent de répondre à des questions ludiques et culturelles afin de gagner jusqu'à 30 000 euros. Mais ils devront avoir décroché la mystérieuse étoile aux cadeaux avant que ne retentissent Les 12 coups de midi.</desc>
-    <credits>
-      <guest>Jean-Luc Reichmann (Présentateur)</guest>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/b6/4f/BcHbCsMgDADQf8lzq1Zsa_wWX0wMXS8yWToYjP37zvkCFRVI8LjvrinbbPdWNlHTpO5l7C9RHVUvw9fzXbN1jhCZY2TiEANTmNzMARHrSous5ugbDNCKnpBgmt3Hew-_Pw.jpg" />
-    <country>France</country>
-  </programme>
-  <programme start="20261224115000 +0100" stop="20261224115500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Au coeur des Restos du coeur</title>
-    <desc lang="fr">Pour lutter contre la précarité, Les Restos du Coeur agissent sur tous les fronts. Ce rendez-vous brosse les portraits de bénévoles et de bénéficiaires.</desc>
-    <category lang="fr">Emissions société</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/bd/69/BcFRCoMwDADQu-R7tjMkOHuW_qRtcG4Wi1EQxLv73gVJTCHAd9-bheijn6tMaq5qmaVrm5p1ZovLy3qU6HOfhEVlyEXpQzgyD8QqhXgkTOh-bYIXVLE_BOj5fSIi3A8.jpg" />
-    <country>France</country>
+    <desc lang="fr">Chaque jour, quatre candidats s'affrontent pour empocher les 30 000 euros de la cagnotte et décrocher l'étoile mystérieuse et ses cadeaux. Seule condition, bien répondre aux questions de culture générale posées par Jean-Luc Reichmann.</desc>
+    <category lang="fr">Jeu</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/4/9/15189947.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224115500 +0100" stop="20261224120000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
-    <credits>
-      <guest>Laurent Mariotte (Présentateur)</guest>
-    </credits>
-    <category lang="fr">Emissions cuisine et gastronomie</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/a5/62/BcFRDoMgDADQu_RbYaAdwln4KVidm2TEsmSJ8e6-d0IiYQjwaq1KiDrqrdDKogrPG_X1YJFeZFd5__7mqGnCbFwaCNGPCz69WzK6YWSTJ89s1buu0EEh-UAAg4-_tRauGw.jpg" />
-    <country>France</country>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine de l'art de vivre</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224120000 +0100" stop="20261224125000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">JT 13h</title>
-    <desc lang="fr">Tous les jours, à 13h, la rédaction propose un point sur l'actualité. Les informations nationales et internationales sont passées à la loupe et mises en perspective.</desc>
-    <credits>
-      <guest>Marie-Sophie Lacarrau (Présentateur)</guest>
-      <guest>Anne-Claire Coudray (Présentateur)</guest>
-      <guest>Isabelle Ithurburu (Présentateur)</guest>
-      <guest>Audrey Crespo-Mara (Présentateur)</guest>
-    </credits>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/90/06/BcFJDsMgDADAv_icAHVjIngLF7NkaYOKYipVivL3zlwQWQp42Hpv4oMOeq-8FlG15J3HdhaRUeRQ6fh8c9DsHM0mojW0TAuhe5JNPCMx2zwlVK-2wgCV5Q0eHmR-iAj3Hw.jpg" />
-    <country>France</country>
+    <category lang="fr">Journal</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/9/15189942.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224125000 +0100" stop="20261224125500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
-    <credits>
-      <guest>Laurent Mariotte (Présentateur)</guest>
-    </credits>
-    <category lang="fr">Emissions cuisine et gastronomie</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/a5/62/BcFRDoMgDADQu_RbYaAdwln4KVidm2TEsmSJ8e6-d0IiYQjwaq1KiDrqrdDKogrPG_X1YJFeZFd5__7mqGnCbFwaCNGPCz69WzK6YWSTJ89s1buu0EEh-UAAg4-_tRauGw.jpg" />
-    <country>France</country>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine de l'art de vivre</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224125500 +0100" stop="20261224130000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Au coeur des Restos du coeur</title>
+    <desc lang="fr">Ce programme court montre l'étendue des actions des Restos du Cœur sur tout le territoire et le rôle des bénévoles sur le terrain.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/9/15369951.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261224130000 +0100" stop="20261224130500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Météo</title>
-    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/58/ca/BcFJDoAgDADAv_SsbK7wFi4FGlcisZqYGP_uzAsBmcDBfF2FnZdeLhknYpEpLViXk5hr5l3E_biTlw0pnVQcRh1US_0QehttQ601lDoMUaxlggoy8gYOdKceYwx8Pw.jpg" />
-    <country>France</country>
+    <category lang="fr">Météo</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/9/15189938.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224130000 +0100" stop="20261224132500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Plus belle la vie, encore plus belle</title>
-    <desc lang="fr">Une série de crises secoue les habitants du Mistral : un proche est menacé, une enquête policière révèle des liens inattendus, tandis que Léa, Thomas, Aya et d'autres affrontent choix difficiles, secrets et adieux. Entre tensions familiales, enquête au commissariat et rebondissements personnels, chaque jour qui passe intensifie les enjeux. Une saison 3 fidèle à l'esprit du feuilleton, qui multiplie les développements romanesques, en phase avec l'époque actuelle.</desc>
-    <credits>
-      <director>Marion Lallier</director>
-      <director>Nicolas Viegeolat</director>
-      <director>Olivier Chapelle</director>
-      <director>Lionel Smila</director>
-      <director>Pascal Heylbroeck</director>
-      <guest>Léa François (Barbara Evenot)</guest>
-      <guest>Laurent Kérusoré (Thomas Marci)</guest>
-      <guest>Stéphane Henon (Jean-Paul Boher)</guest>
-      <guest>Sylvie Flepp (Mirta Torres)</guest>
-      <guest>Anne Décis (Luna Torres)</guest>
-      <guest>Cécilia Hornus (Blanche Marci)</guest>
-      <guest>Laurent Kérusoré (Thomas)</guest>
-      <guest>Jérôme Bertin (Patrick)</guest>
-      <guest>Sylvie Flepp (Mirta)</guest>
-      <guest>Stéphane Henon (Boher)</guest>
-      <guest>Iñaki Lartigue (Samuel)</guest>
-      <guest>Cécilia Hornus (Blanche)</guest>
-      <guest>Elisabeth Commelin (Yolande)</guest>
-      <guest>Jade Pradin (Morgane)</guest>
-      <guest>Lola Marois-Bigard (Ariane)</guest>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/11/97/BcFJDsIwDADAv_hMs9GIJm_Jxant0iVqhIuEhPg7M1-oqAwZntfVNRdb7NpwYTWNacWhv1h1UD3MfJxvKnb0MU7iiEVkrP6eZnKYavQPJMGQzNYXuEFD3SGDj-4TQoDfHw.jpg" />
-    <country>France</country>
-    <episode-num system="xmltv_ns">2.736.</episode-num>
+  <programme start="20261224130500 +0100" stop="20261224141500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Noël à la maison : la magie des fêtes</title>
+    <desc lang="fr">A quelques décennies près, plusieurs familles ayant vécu dans la même maison font face à des défis pour Noël. Si des années les séparent, ces différents destins se croisent.</desc>
+    <category lang="fr">Téléfilm humoristique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/9/16724944.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224132500 +0100" stop="20261224150000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Un pari fou pour Noël</title>
-    <desc lang="fr">Michelle se lance dans une série d'échanges à partir d'un simple bas de Noël, avec un objectif ambitieux : offrir une maison à Keri, sa soeur. Dan, journaliste chargé de couvrir cette initiative originale, se rapproche progressivement de Michelle et devient son soutien le plus précieux lorsque le projet semble compromis...</desc>
-    <credits>
-      <director>Bradley Walsh</director>
-      <guest>Italia Ricci (Michelle)</guest>
-      <guest>Michael Xavier (Dan)</guest>
-      <guest>Sarah Cleveland (Portia)</guest>
-      <guest>Sergio Di Zio (Nick Spears)</guest>
-      <guest>Meredith Forlenza (Keri)</guest>
-      <guest>Duane Keogh (Duke)</guest>
-      <guest>Taylor Love (Chloe)</guest>
-      <guest>Connie Manfredi (Sasha)</guest>
-      <guest>Paul Popowich (Mike Kuzora)</guest>
-      <guest>Christopher Seivright (Jack Bautissa)</guest>
-      <guest>Penny Cervini (Rosie)</guest>
-      <guest>Wyatt Lamoureux (Otis)</guest>
-      <guest>Tony Nappo (Le père de Michelle)</guest>
-      <guest>Jo Anne Tacorda (Mary)</guest>
-      <guest>Michael Richard Plowman (Musique)</guest>
-      <guest>Joie Botkin (Scénario)</guest>
-    </credits>
-    <date>2024</date>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/44/f8/BcFZCoAgEADQu8x3qZlLeBZ_xqVdkqYgiO7eey8EpAwO5uuq5Dz3fCk4ZWIlpwXbemailmhncT_u5LlGncagR9V3QvVGBGsHE20yUeGggmRrnaCBgrSBg06LR0oJ3w8.jpg" />
-    <country>Etats - Unis</country>
-  </programme>
-  <programme start="20261224150000 +0100" stop="20261224163000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Un Noël de Blanche Neige</title>
-    <desc lang="fr">Blanche doit fêter son 25e anniversaire le jour de Noël. Un an après la mort de son père, c'est aussi le jour où sera signée la succession, répartie entre elle et sa fantasque belle-mère, Victoria. Victoria, accompagnée de son assistant Zane, va tout faire pour éloigner Blanche et empocher seule l'héritage...</desc>
-    <credits>
-      <director>Kristin Fairweather</director>
-      <guest>Michelle Randolph (Blanche Snow)</guest>
-      <guest>Carolyn Hennesy (Victoria Snow)</guest>
-      <guest>Rich Barnes (Zane)</guest>
-      <guest>Colt Prattes (Lucas Prince)</guest>
-      <guest>Naheem Garcia (Hap)</guest>
-      <guest>Liam McNeill (Hunter)</guest>
-      <guest>Lisa Lynch (Doc)</guest>
-      <guest>Rose Weaver (Madame Woods)</guest>
-      <guest>Andrea Lyman (Probate Lawyer)</guest>
-      <guest>Michele Waters (Nat)</guest>
-      <guest>Celeste Oliva (Raven Loomis)</guest>
-      <guest>Ricky Archer (Choo)</guest>
-      <guest>Louise Mara (House Staff)</guest>
-      <guest>Justin Cullinan (Le propriétaire de restaurant)</guest>
-      <guest>Selena Mars (Zee)</guest>
-      <guest>Corey Teixeira (Oscar)</guest>
-      <guest>Mike Weiner (Tim)</guest>
-      <guest>Ed Grenga (Musique)</guest>
-      <guest>Paula Rahn (Scénario)</guest>
-    </credits>
-    <date>2018</date>
-    <category lang="fr">Téléfilms romantiques</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/e1/40/BcFRDoMgDADQu_RbgeGKwFn4KdCpm2RkdYmJ2d333gWZhCHCehxdYtJJb40WFtW4bjT2D4uMIrsq-_tbky55DqVydvQod4fo68QWp2C8d8HgrJ59gQEayQsi3NCc1lr4_QE.jpg" />
-    <country>Etats - Unis</country>
+  <programme start="20261224141500 +0100" stop="20261224163000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Spider-Man 2</title>
+    <sub-title lang="fr">Man 2</sub-title>
+    <desc lang="fr">Un jeune homme aux dons surnaturels décide d'abandonner ses activités de justicier masqué pour reprendre une vie normale. Mais le destin en décide autrement.</desc>
+    <category lang="fr">Film fantastique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/9/15629945.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224163000 +0100" stop="20261224173000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Star Academy, la quotidienne</title>
-    <sub-title lang="fr">S14</sub-title>
-    <desc lang="fr">Cette quotidienne propose de revenir sur les moments forts de la journée des académiciens avec un débrief des prestations en direct, des cours et des moments de vie, sans oublier les évaluations tant redoutées du mardi. Trois académiciens seront nommés et devront défendre leur place au sein de la "Star Academy" lors du prime du samedi soir. L'un d'eux quittera l'aventure.</desc>
-    <credits>
-      <guest>Karima Charni (Présentateur)</guest>
-    </credits>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/c0/25/BcFLDoMgEADQu8y68hlBKWdhMxSkfkiJQ5Mmxrv3vQsicQYP794b-yCDXCuVzKLmtNLQzsw8MB_idXy-KUinkVKcZpuMNotBoueojHMTajXOSxRbK_CASryDB23VDxHh_gM.jpg" />
+    <desc lang="fr">La Quotidienne permettra de suivre les élèves au fil de leur semaine : cours, répétitions, évaluations, moments de vie et préparation du prochain prime. Chaque mercredi, après l'annonce des nommés par Mosimann, les téléspectateurs pourront soutenir leur candidat préféré en participant aux votes.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/9/16475915.jpg" />
+    <episode-num system="xmltv_ns">13.73.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224173000 +0100" stop="20261224181000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Ici tout commence</title>
-    <desc lang="fr">L'institut Auguste Armand est l'une des meilleures écoles de cuisine de France. Excellence, rigueur et discipline sont de mise dans cet établissement géré par une équipe de professionnels talentueux, reconnus et respectés. Un lieu clos qui va être le théâtre d'histoires d'amour contrariées et complexes, mais aussi de rivalités et de trahisons. Mais pour Maxime Delcourt et le reste des élèves de cette école prestigieuse, l'objectif est clair : devenir les futurs chefs étoilés de la gastronomie française. Et rien n'entachera leur motivation.</desc>
-    <credits>
-      <director>Jérôme Navarro</director>
-      <director>Céline Guerraz</director>
-      <director>Sébastien Perroy</director>
-      <director>Laurent Bourdier</director>
-      <director>Laurent De Vismes</director>
-      <director>Liam Engle</director>
-      <director>Thierry Peythieu</director>
-      <producer>Sarah Farahmand</producer>
-      <producer>Eglantine Sofianos</producer>
-      <guest>Benjamin Baroche (Emmanuel Teyssier)</guest>
-      <guest>Elsa Lunghini (Clotilde Armand-Guéraud)</guest>
-      <guest>Catherine Marchal (Claire Guinot)</guest>
-      <guest>Azize Diabaté Abdoulaye (Enzo Lopez)</guest>
-      <guest>Catherine Davydzenka (Hortense Rochemont)</guest>
-      <guest>Vanessa Demouy (Rose Latour)</guest>
-      <guest>Frédéric Diefenthal (Antoine Myriel)</guest>
-      <guest>Stéphane Blancafort (Marc Leroy)</guest>
-      <guest>Bérénice Tannenberg (B'r'nice Leblond)</guest>
-      <guest>Lucien Belvès (Acteur)</guest>
-      <guest>Stéphane Blancafort (Acteur)</guest>
-    </credits>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/a8/5a/BcFRDoMgDADQu_R7gmJhhrPwU2h1bpIRq4nJsrv73g8yqUCE13E0jckmu1ZaRE0VXqlru6h2qpsp2_fkZCkjDzmMXMaA2CP5aaI5eCbJBZ_OvNsCD6ikH4gw-P5yzsH_Bg.jpg" />
-    <country>France</country>
-    <episode-num system="xmltv_ns">6.1589.</episode-num>
+    <desc lang="fr">Les Castelmont ont à peine trouvé un équilibre qu'une invitée enraye la machine. Entre Gaëtan et Solenn, Alice craint de tenir la chandelle.</desc>
+    <category lang="fr">Série dramatique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/6/9/15189963.jpg" />
+    <episode-num system="xmltv_ns">6.1595.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224181000 +0100" stop="20261224185500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Demain nous appartient</title>
-    <desc lang="fr">A Sète, ville portuaire du sud-est de la France, les destins de plusieurs familles s'entremêlent. Entre rumeurs, infidélités, vols, disparations mystérieuses, et meurtres, rien n'épargne les Delcourt, Lazzari, Vallorta et Moreno. Mais ces habitants partagent aussi des moments de joie avec des retrouvailles, des romances et autres heureux événements qui viennent leur redonner le sourire. Une des rares séries françaises à compter plus de 1000 épisodes, "Demain nous appartient" aborde autant les sujets légers que graves, tout en cherchant à coller aux thèmes qui font l'actualité.</desc>
-    <credits>
-      <director>Pierre Leix-Cote</director>
-      <director>Martin Day</director>
-      <director>Marc Atgé</director>
-      <director>Dyna Gauzy</director>
-      <director>Sophie Vigneu</director>
-      <director>Yann Elmosnino</director>
-      <director>David Lanzmann</director>
-      <director>Alexis Charrier</director>
-      <director>Nicolas Herdt</director>
-      <guest>Ingrid Chauvin (Chloé Delcourt)</guest>
-      <guest>Alexandre Brasseur (Alex Bertrand)</guest>
-      <guest>Jennifer Lauret (Raphaëlle Perraud)</guest>
-      <guest>Solène Hébert (Victoire Lazzari)</guest>
-      <guest>Franck Monsigny (Martin Constant)</guest>
-      <guest>Xavier Deluc (Sébastien Perraud)</guest>
-      <guest>Samy Gharbi (Karim Saeed)</guest>
-      <guest>Emmanuel Moire (François Lehaut)</guest>
-      <guest>Charlotte Gaccio (Audrey Roussel)</guest>
-      <guest>Lise Barembaum (Scénario)</guest>
-      <guest>Lise Barembaum (Scénariste)</guest>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/ea/28/BcFRDoMgDADQu_R7glbByFn4KVBQJxmxLllivPveuyGQMDhYr6uJ89rrrVJhUZXTRl07WaQTOVQ8Pt_kdaaIGJNdLM5THzjgsGQ2ceI5jdmOam8FXlBJ3uBgMP0PEeH5Aw.jpg" />
-    <country>France</country>
-    <episode-num system="xmltv_ns">9.2357.</episode-num>
+    <desc lang="fr">Samuel se met sur la piste d'une mystérieuse échographie. Un geste d'Alex trouble Chloé, le soir du réveillon. Georges se risque sur un terrain glissant avec Gloria.</desc>
+    <category lang="fr">Série dramatique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/8/9/15189980.jpg" />
+    <episode-num system="xmltv_ns">9.2363.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224185500 +0100" stop="20261224190000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Météo</title>
     <desc lang="fr">Découvrez les prévisions météo du jour, la météo de demain ainsi que les bulletins météorologiques des prochains jours en France métropolitaine et en Corse.</desc>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/58/ca/BcFJDoAgDADAv_SsbK7wFi4FGlcisZqYGP_uzAsBmcDBfF2FnZdeLhknYpEpLViXk5hr5l3E_biTlw0pnVQcRh1US_0QehttQ601lDoMUaxlggoy8gYOdKceYwx8Pw.jpg" />
-    <country>France</country>
+    <category lang="fr">Météo</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/9/15189938.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224190000 +0100" stop="20261224194500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">JT 20h</title>
-    <desc lang="fr">Le journal télévisé présente les faits marquants et les événements essentiels de l'actualité nationale et internationale, tout en mettant en valeur l'actualité régionale.</desc>
-    <credits>
-      <guest>Emmanuel Macron (Président de la République)</guest>
-      <guest>Gabriel Attal (Candidat à l'élection présidentielle)</guest>
-      <guest>Gérald Darmanin (Garde des Sceaux, ministre de la Justice)</guest>
-      <guest>Laurent Nuñez (Le ministre de l'Intérieur)</guest>
-      <guest>Gabriel Attal (Candidat Renaissance à l'élection présidentielle)</guest>
-      <guest>Edouard Philippe (Candidat Horizons à l'élection présidentielle,)</guest>
-      <guest>Jordan Bardella (Président du Rassemblement national)</guest>
-      <guest>Johnny Depp (Invité)</guest>
-      <guest>Eric Zemmour (Président du parti "Reconquête!")</guest>
-      <guest>Marine Tondelier (Candidate "Les Ecologistes" à l'élection présidentielle)</guest>
-      <guest>Bruno Retailleau (Candidat à l'élection présidentielle)</guest>
-      <guest>Raphaël Glucksmann (Candidat à l'élection présidentielle)</guest>
-      <guest>Fabien Galthié (Sélectionneur de l'équipe de France de rugby)</guest>
-      <guest>Gilles Bouleau (Présentateur)</guest>
-      <guest>Anne-Claire Coudray (Présentateur)</guest>
-      <guest>Jean-Baptiste Boursier (Présentateur)</guest>
-      <guest>Audrey Crespo-Mara (Présentateur)</guest>
-    </credits>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/84/79/BcFRDoMgDADQu_R7gjAR5Cz81FKdm0RiNTEx3n3v3TCiMET4HEeVmHTSS8GZRRXOCzZ1Z5FGZFW0bmdO2tCU370j7mnquiGMJrjgWvSMjJ68-tYZXlBQfhDBuPay1sLzBw.jpg" />
-    <country>France</country>
+    <category lang="fr">Journal</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/5/9/15189959.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224194500 +0100" stop="20261224195500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Tirage du Loto</title>
-    <desc lang="fr">Les derniers résultats des Loto. Tous les lundi, mercredi et samedi vers 20h35, Jean-Pierre Foucault, Elsa Fayer, Christophe Beaugrand, Karine Ferri ou Iris Mittenaere présentent les résultats des tirages officiels du Loto avec les cinq numéros gagnants ainsi que le numéro chance des derniers tirages.</desc>
-    <date>2026</date>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/17/28/BcFRDsIgDADQu_TbwaywOc7CT4F2bo5IVkxMjHf3vS8kUoYAj96bhmij3SqtrKZy2WhoJ6sOqofJx-tdop2WWciJJ07eZSyJcBK83XERl2fxZm8rXKCSPiHA1Y8fRITfHw.jpg" />
-    <country>France</country>
+  <programme start="20261224194500 +0100" stop="20261224195000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine de l'art de vivre</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224195500 +0100" stop="20261224200000 +0100" channel="tf1plus1.ethone">
+  <programme start="20261224195000 +0100" stop="20261224200000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Météo</title>
-    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/58/ca/BcFJDoAgDADAv_SsbK7wFi4FGlcisZqYGP_uzAsBmcDBfF2FnZdeLhknYpEpLViXk5hr5l3E_biTlw0pnVQcRh1US_0QehttQ601lDoMUaxlggoy8gYOdKceYwx8Pw.jpg" />
-    <country>France</country>
+    <category lang="fr">Météo</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/9/15189938.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224200000 +0100" stop="20261224201000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">C'est Canteloup</title>
-    <desc lang="fr">Détournements d'images d'actualité, parodies, interviews décalées, Nicolas Canteloup propose une satire des faits marquants de la journée avec, pour signature, ses imitations des personnages qui font l'événement dans le monde de la politique, du spectacle et des médias.</desc>
-    <credits>
-      <guest>Nicolas Canteloup (Présentateur)</guest>
-      <guest>Hélène Mannarino (Présentateur)</guest>
-    </credits>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/3b/ba/BcHbDsIgDADQf-mzg9Gs6eBbeCnSXXREYmdiYvz3nfODIqaQYDvPbin77Pcmq5prWncZ-lvNBrPD3Y_Xp2bPFBlL1YVnmorITGGiZYyFsQaO1T36CjdoYk9IEGj8IiL8Lw.jpg" />
-    <country>France</country>
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine de l'art de vivre</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224201000 +0100" stop="20261224221000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Mystère à Venise</title>
-    <desc lang="fr">C'est à Venise que le célèbre détective belge Hercule Poirot a choisi de passer sa retraite. Le jour d'Halloween, en 1947, son amie Ariadne Oliver, une auteure de romans policiers, le convie à une séance de spiritisme, organisée dans un palais qui a la réputation d'être hanté. D'abord réticent, Poirot accepte finalement l'invitation et se rend dans la vieille demeure appartenant à la cantatrice Rowena Drake. Là, se trouvent réunis quelques invités autour de la médium Joyce Reynolds. Malheureusement, un des participants trouve la mort durant la soirée, obligeant le célèbre détective à sortir de sa retraite. Il se lance alors dans une investigation qui le plonge dans un monde plein de secrets et de mystères...</desc>
-    <credits>
-      <director>Kenneth Branagh</director>
-      <guest>Kenneth Branagh (Acteur)</guest>
-      <guest>Kyle Allen (Maxime Gérard)</guest>
-      <guest>Camille Cottin (Olga Seminoff)</guest>
-      <guest>Jamie Dornan (Le docteur Leslie Ferrier)</guest>
-      <guest>Tina Fey (Ariadne Oliver)</guest>
-      <guest>Jude Hill (Leopold Ferrier)</guest>
-      <guest>Ali Khan (Nicholas Holland)</guest>
-      <guest>Emma Laird (Desdemona Holland)</guest>
-      <guest>Kelly Reilly (Rowena Drake)</guest>
-      <guest>Riccardo Scamarcio (Vitale Portfoglio)</guest>
-      <guest>Michelle Yeoh (Joyce Reynolds)</guest>
-      <guest>Rowan Robinson (Alicia Drake)</guest>
-      <guest>Amir El-Masry (Alessandro Longo)</guest>
-      <guest>Dylan Corbett Bader (Baker)</guest>
-      <guest>Fernando Piloni (Vincenzo Di Stefano)</guest>
-      <guest>Lorenzo Acquaviva (Grocer)</guest>
-      <guest>David Menkin (Puppet Show MC)</guest>
-      <guest>Yaw Nimako-Asamoah (Child (Cookie Gobbler))</guest>
-      <guest>Clara Duczmal (Child (Crying Girl))</guest>
-      <guest>Stella Harris (Child (Staircase 1))</guest>
-      <guest>Emilio Villa-Muhammad (Child (Staircase 2))</guest>
-      <guest>Vanessa Ifediora (Sister Maria Felicitas)</guest>
-      <guest>Esther Rae Tillotson (Alicia Drake (Young))</guest>
-      <guest>Winnie Soldi (Police Captain)</guest>
-      <guest>Cristian Canova ([Arlo] Museum Guard)</guest>
-      <guest>Richard Price (Gondoliero)</guest>
-      <guest>Andreea Ungureanu (Young Girl)</guest>
-      <guest>Hildur Gudnadóttir (Musique)</guest>
-      <guest>Michael Green (Scénario)</guest>
-      <guest>Camille Cottin (Olga Seminoff)</guest>
-    </credits>
-    <date>2023</date>
-    <category lang="fr">&lt;span style="color:#FF2F79"&gt;Inédit&lt;/span&gt;</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/89/62/BcFRDoMgDADQu_R7QocyI2fhp5Tq3CQjFpMlxrv73gmJVCDAu7WqIdpo10KLqCmSV-rqLqqd6mZ4-x052nFkngk9ztwP7PMkTl4DYU4To_hkPnWBBxTSLwR4evw75-C6AQ.jpg" />
-    <country>Etats - Unis - Grande - Bretagne</country>
+  <programme start="20261224201000 +0100" stop="20261224212500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Les 12 coups de Noël</title>
+    <desc lang="fr">Cette année, Les "12 coups de Noël" illuminent Paris dans un décor féérique, élégant et inspiré de la capitale : bienvenue dans un "Noël à Paris" scintillant et plein de magie. Fidèle à sa générosité légendaire, Jean-Luc Reichmann y réunit la grande famille des "12 coups" pour une soirée de fête, d'humour et de surprises, au profit des Restos du Coeur.</desc>
+    <category lang="fr">Jeu</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/6/4/16791467.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224221000 +0100" stop="20261224225500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Esprits criminels</title>
-    <sub-title lang="fr">Le mal dominant</sub-title>
-    <desc lang="fr">Jennifer Jareau accepte un poste au ministère de la Défense. L'équipe doit trouver un nouvel équilibre sans elle. Elle en a bien besoin. Du fou furieux qui ne tue que des femmes obèses et leur prélève un morceau de pied à l'assassin routinier qui, une fois par an, découpe ses victimes comme des poissons avant de les rejeter à la mer, elle doit faire face à l'inépuisable inventivité humaine en matière de cruauté. Mais le pire pourrait être à venir pour Prentiss, qui affronte à nouveau son vieil ennemi, Ian Doyle. Une saison marquée par les départs, contestés par les fans, de Prentiss et Jareau.</desc>
-    <credits>
-      <producer>Gigi Coello-Bannon</producer>
-      <producer>Randy Huggins</producer>
-      <producer>Alicia Kirk</producer>
-      <producer>Charles S. Carroll</producer>
-      <producer>Erica Messer</producer>
-      <producer>Simon Mirren</producer>
-      <producer>Deborah Spera</producer>
-      <producer>Mark Gordon</producer>
-      <producer>Edward Allen Bernero</producer>
-      <guest>Joe Mantegna (David Rossi)</guest>
-      <guest>Shemar Moore (Derek Morgan)</guest>
-      <guest>Kirsten Vangsness (Penelope Garcia)</guest>
-      <guest>Paget Brewster (Emily Prentiss)</guest>
-      <guest>Thomas Gibson (Aaron «Hotch» Hotchner)</guest>
-      <guest>Rachel Nichols (Ashley Seaver)</guest>
-      <guest>Rick Dunkle (Créateur)</guest>
-      <guest>Jeff Davis (Créateur)</guest>
-      <guest>Scott Gordon (Musique)</guest>
-      <guest>Steffan Fantini (Musique)</guest>
-      <guest>Marc Fantini (Musique)</guest>
-    </credits>
-    <date>2010</date>
-    <category lang="fr">Séries policières</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/1a/2b/BcHbDoIwDADQf-mzbKxlAvuWvdS1QS4Li8XExPjvnvOFB5tCgud1NUvZZ79WXtRcVVm5ay8168wOV47zLdlTUYmlhDkQD0gyR5loYKVxQhnD3W1tgRtUth0ShNh_EBF-fw.jpg" />
-    <country>Etats - Unis</country>
-    <episode-num system="xmltv_ns">5.3.</episode-num>
+  <programme start="20261224212500 +0100" stop="20261224223500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Les 12 coups de Noël</title>
+    <desc lang="fr">Jean-Luc Reichmann réunit la grande famille des "12 coups" pour une soirée de fête, d'humour et de surprises, au profit des Restos du Coeur. A ses côtés, un casting étoilé : Laetitia Milot, Soprano, Marguerite et Christophe Willem font équipe avec les plus grands Maîtres de Midi, la légende Emilien, l'emblématique Xavier, le virtuose Cyprien et l'actuel Maître de midi, le talentueux Sébastien.</desc>
+    <category lang="fr">Jeu</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/6/4/16791467.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
-  <programme start="20261224225500 +0100" stop="20261224234500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Esprits criminels</title>
-    <sub-title lang="fr">Faire et refaire</sub-title>
-    <desc lang="fr">Jennifer Jareau accepte un poste au ministère de la Défense. L'équipe doit trouver un nouvel équilibre sans elle. Elle en a bien besoin. Du fou furieux qui ne tue que des femmes obèses et leur prélève un morceau de pied à l'assassin routinier qui, une fois par an, découpe ses victimes comme des poissons avant de les rejeter à la mer, elle doit faire face à l'inépuisable inventivité humaine en matière de cruauté. Mais le pire pourrait être à venir pour Prentiss, qui affronte à nouveau son vieil ennemi, Ian Doyle. Une saison marquée par les départs, contestés par les fans, de Prentiss et Jareau.</desc>
-    <credits>
-      <producer>Gigi Coello-Bannon</producer>
-      <producer>Randy Huggins</producer>
-      <producer>Alicia Kirk</producer>
-      <producer>Charles S. Carroll</producer>
-      <producer>Erica Messer</producer>
-      <producer>Simon Mirren</producer>
-      <producer>Deborah Spera</producer>
-      <producer>Mark Gordon</producer>
-      <producer>Edward Allen Bernero</producer>
-      <guest>Joe Mantegna (David Rossi)</guest>
-      <guest>Shemar Moore (Derek Morgan)</guest>
-      <guest>Kirsten Vangsness (Penelope Garcia)</guest>
-      <guest>Paget Brewster (Emily Prentiss)</guest>
-      <guest>Thomas Gibson (Aaron «Hotch» Hotchner)</guest>
-      <guest>Rachel Nichols (Ashley Seaver)</guest>
-      <guest>Rick Dunkle (Créateur)</guest>
-      <guest>Jeff Davis (Créateur)</guest>
-      <guest>Scott Gordon (Musique)</guest>
-      <guest>Steffan Fantini (Musique)</guest>
-      <guest>Marc Fantini (Musique)</guest>
-    </credits>
-    <date>2010</date>
-    <category lang="fr">Séries policières</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/1a/2b/BcHbDoIwDADQf-mzbKxlAvuWvdS1QS4Li8XExPjvnvOFB5tCgud1NUvZZ79WXtRcVVm5ay8168wOV47zLdlTUYmlhDkQD0gyR5loYKVxQhnD3W1tgRtUth0ShNh_EBF-fw.jpg" />
-    <country>Etats - Unis</country>
-    <episode-num system="xmltv_ns">5.2.</episode-num>
+  <programme start="20261224223500 +0100" stop="20261225005000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Jeff Panacloc contre-attaque</title>
+    <category lang="fr">Spectacle</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/0/5/16576503.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261225045000 +0100" stop="20261225055500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">TFou</title>
@@ -2182,5 +1650,143 @@
     <desc lang="fr">«Chanter sa vie»Alors que Joséphine débarque dans un très charmant centre de vacances, sa cliente Nora Lamy est dépassée par ses ados, elle ne contrôle plus du tout sa colo.</desc>
     <category lang="fr">Série</category>
     <icon src="https://images.voomotion.be/Events/2026/01/30/21/2665676_A.jpg" />
+  </programme>
+  <programme start="20261229045000 +0100" stop="20261229055500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">TFou</title>
+    <desc lang="fr">Une émission jeunesse qui propose les meilleures séries de dessins animés du moment.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/04/2626053_A.jpg" />
+  </programme>
+  <programme start="20261229055500 +0100" stop="20261229090000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Bonjour ! La Matinale TF1</title>
+    <desc lang="fr">"Bonjour ! La Matinale TF1" est le premier rendez-vous de la journée à l'antenne de TF1 du lundi au vendredi, présenté par Bruce Toussaint et sa bande chroniqueurs.</desc>
+    <category lang="fr">Magazine d'information</category>
+    <icon src="https://images.voomotion.be/Events/2026/10/16/10/2749844_A.jpg" />
+  </programme>
+  <programme start="20261229090000 +0100" stop="20261229104500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">TFou</title>
+    <desc lang="fr">Une émission jeunesse qui propose les meilleures séries de dessins animés du moment.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/04/2626053_A.jpg" />
+  </programme>
+  <programme start="20261229104500 +0100" stop="20261229105000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20261229105000 +0100" stop="20261229115500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Les douze coups de midi</title>
+    <desc lang="fr">Chaque jour, quatre candidats s'affrontent pour empocher les 30 000 euros de la cagnotte et décrocher l'étoile mystérieuse et ses cadeaux. Seule condition, bien répondre aux questions de culture générale posées par Jean-Luc Reichmann.</desc>
+    <category lang="fr">Jeu</category>
+    <icon src="https://images.voomotion.be/Events/2025/10/11/02/1726981_A.jpg" />
+  </programme>
+  <programme start="20261229115500 +0100" stop="20261229120000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20261229120000 +0100" stop="20261229125000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">JT 13h (La Une)</title>
+    <desc lang="fr">L'actualité régionale, nationale et internationale décryptée chaque jour. Depuis près de 50 ans, le journal met en lumière les territoires français à travers des initiatives comme "Votre Plus Beau Marché" et "SOS Village".</desc>
+    <category lang="fr">Infos</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/05/2763894_A.jpg" />
+  </programme>
+  <programme start="20261229125000 +0100" stop="20261229125500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20261229125500 +0100" stop="20261229130000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Au coeur des Restos du coeur</title>
+    <desc lang="fr">Ce programme court montre l'étendue des actions des Restos du Coeur sur tout le territoire et le rôle des bénévoles sur le terrain.</desc>
+    <category lang="fr">Mag Société</category>
+    <icon src="https://images.voomotion.be/Events/2025/11/24/13/2619434_A.jpg" />
+  </programme>
+  <programme start="20261229130000 +0100" stop="20261229130500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Météo</title>
+    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
+    <category lang="fr">Météo</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+  </programme>
+  <programme start="20261229130500 +0100" stop="20261229142000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Noël à la ferme</title>
+    <desc lang="fr">Une autrice new-yorkaise en mal d'inspiration doit signer son premier gros contrat, Pour cela, elle s'inspire du journal de sa défunte mère.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/15/20/2764151_A.jpg" />
+  </programme>
+  <programme start="20261229142000 +0100" stop="20261229163000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">The Amazing Spider-Man : le destin d'un héros</title>
+    <desc lang="fr">Peter Parker, alias Spider-Man, doit gérer sa relation avec Gwen et combattre de nouveaux ennemis, les redoutables Harry Osborn et le super-vilain, Electro.</desc>
+    <category lang="fr">Fantastique</category>
+    <icon src="https://images.voomotion.be/Events/2026/04/19/05/2697605_A.jpg" />
+  </programme>
+  <programme start="20261229163000 +0100" stop="20261229173000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Star Academy, la quotidienne S14</title>
+    <desc lang="fr">\"La Quotidienne\" sera l'occasion de revenir sur les moments forts de la journée des académiciens avec : débrief des prestations en direct, cours, évaluations, moments de vie... Sans oublier les évaluations tant redoutées du mardi ! Trois académiciens seront nommés et devront défendre leur place au sein de la \"Star Academy\" lors du prime du samedi soir : l'un sera sauvé par les téléspectateurs ; le deuxième par ses camarades ; le troisième quittera l'aventure.</desc>
+    <category lang="fr">Télé-Réalité</category>
+    <icon src="https://images.voomotion.be/Events/2026/11/08/21/2755573_A.jpg" />
+  </programme>
+  <programme start="20261229173000 +0100" stop="20261229181000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Ici tout commence S7 (n°1599)</title>
+    <desc lang="fr">Garance s'immisce dans les failles du couple de Ferdinand. Carla découvre une vérité dérangeante sur les désirs de sa chérie. Teyssier a une conseillère matrimoniale : Inès.</desc>
+    <category lang="fr">Série Dramatique</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/12/08/2763722_A.jpg" />
+  </programme>
+  <programme start="20261229181000 +0100" stop="20261229185500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Demain nous appartient S10 (n°2367)</title>
+    <desc lang="fr">La démarche de Nordine prend des proportions démesurées. Marianne bafoue le secret médical pour ses propres intérêts, tandis que Bruno s'improvise coach love.</desc>
+    <category lang="fr">Série Dramatique</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/11/07/2763176_A.jpg" />
+  </programme>
+  <programme start="20261229185500 +0100" stop="20261229190000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Météo</title>
+    <desc lang="fr">Découvrez les prévisions météo du jour, la météo de demain ainsi que les bulletins météorologiques des prochains jours en France métropolitaine et en Corse.</desc>
+    <category lang="fr">Météo</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+  </programme>
+  <programme start="20261229190000 +0100" stop="20261229194500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">JT 20h</title>
+    <desc lang="fr">Le journal télévisé met en lumière de nombreux reportages, documentaires et duplex informant les Français sur les sujets sociétaux, environnementaux et économiques. La rédaction décrypte l'actualité française et internationale afin de proposer un condensé exhaustif de l'information.</desc>
+    <category lang="fr">Infos</category>
+    <icon src="https://images.voomotion.be/Events/2026/11/15/03/2619411_A.jpg" />
+  </programme>
+  <programme start="20261229194500 +0100" stop="20261229195000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20261229195000 +0100" stop="20261229195500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">My Million</title>
+    <desc lang="fr">Découvrez les 5 numéros gagnants et les 2 bonnes étoiles d'EuroMillions ainsi que les codes gagnants My Million des derniers tirages !</desc>
+    <category lang="fr">Jeu</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/10/59/2626069_A.jpg" />
+  </programme>
+  <programme start="20261229195500 +0100" stop="20261229200000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Météo</title>
+    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
+    <category lang="fr">Météo</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+  </programme>
+  <programme start="20261229200000 +0100" stop="20261229201000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20261229201000 +0100" stop="20261229224500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Les Eternels</title>
+    <desc lang="fr">Des extraterrestres immortels, créés par les Célestes et sur Terre depuis plus de 7000 ans, joignent leurs forces pour protéger l'humanité de leurs ennemis.</desc>
+    <category lang="fr">Fantastique</category>
+    <icon src="https://images.voomotion.be/Events/2026/10/09/43/2747050_A.jpg" />
+  </programme>
+  <programme start="20261229224500 +0100" stop="20261229233500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Le Noël sans fin de la famille Berger</title>
+    <desc lang="fr">Un homme qui accueille ses enfants pour la première fois depuis deux ans à l'occasion des fêtes de Noël voit le séjour prendre une tournure des plus inattendues.</desc>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/10/24/2763115_A.jpg" />
   </programme>
 </tv>

@@ -4,182 +4,6 @@
     <display-name>TMC</display-name>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~b2c9618d914140d0.png/480x480/quality/100/tmc.png" />
   </channel>
-  <programme start="20261218234800 +0100" stop="20261219053000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Programmes de la nuit</title>
-    <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
-    <category lang="fr">Programme indéterminé</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219053000 +0100" stop="20261219053500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Monacoscope</title>
-    <desc lang="fr">Le magazine hebdomadaire tout en images de la Principauté de Monaco.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/2/8/15252824.jpg" />
-    <episode-num system="xmltv_ns">0.40.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219053500 +0100" stop="20261219064500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
-    <sub-title lang="fr">Abby, Jasmine et Olympéa</sub-title>
-    <desc lang="fr">Dans les refuges de la SPA, salariés et bénévoles s'efforcent de sauver, soigner et faire adopter les animaux abandonnés. Chats, et chiens attendent une nouvelle famille.</desc>
-    <category lang="fr">Documentaire</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/1/15184156.jpg" />
-    <episode-num system="xmltv_ns">6.6.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219064500 +0100" stop="20261219081500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
-    <sub-title lang="fr">Mao, Lulu et Fanou</sub-title>
-    <category lang="fr">Documentaire</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/1/15184156.jpg" />
-    <episode-num system="xmltv_ns">5.3.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219081500 +0100" stop="20261219094500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
-    <sub-title lang="fr">Sid et Justin</sub-title>
-    <category lang="fr">Documentaire</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/1/15184156.jpg" />
-    <episode-num system="xmltv_ns">5.4.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219094500 +0100" stop="20261219103500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">La semaine politique</title>
-    <desc lang="fr">Retrouvez le résumé de l'actualité politique de la semaine.</desc>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/9/16776952.jpg" />
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219103500 +0100" stop="20261219104000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219104000 +0100" stop="20261219121500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Un Noël de rêve en Suisse</title>
-    <desc lang="fr">Une architecte rejoint sa famille pour les fêtes de Noël. Elle est surprise lorsqu'elle découvre que sa mère a invité son ex-meilleure amie et son fiancé.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/9/16776958.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219121500 +0100" stop="20261219135000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Sur la route du Père Noël</title>
-    <desc lang="fr">Une jeune femme et sa colocataire se rendent à Yuletide Springs pour honorer sa grand-mère décédée. Arrivées sur place, elles rencontrent deux hommes.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/8/16833872.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219135000 +0100" stop="20261219152500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Les 5 trésors de Noël</title>
-    <desc lang="fr">Pour rendre hommage à sa grand-mère décédée, une jeune femme se lance dans une quête pour restituer cinq anneaux en or égarés par leurs propriétaires.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/9/16776961.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219152500 +0100" stop="20261219170000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Une famille sur mesure pour Noël</title>
-    <desc lang="fr">La gérante d'une société de produits de Noël attire l'attention d'un célèbre journal. La rédaction envoie un journaliste pour découvrir son quotidien.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/4/16561470.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219170000 +0100" stop="20261219183500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Avec toi pour Noël</title>
-    <desc lang="fr">Venue passer Noël au sein de sa famille, une femme veut sauver un refuge pour animaux. Elle doit faire équipe avec le vétérinaire, une ancienne connaissance.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/5/9/16776959.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219183500 +0100" stop="20261219200900 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Les champions de Noël</title>
-    <desc lang="fr">Une professeur d'astronomie et l'entraîneur de football américain de l'université font équipe pour s'aligner dans le grand tournoi de quiz traditionnellement organisé pour Noël.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/7/16763715.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219200900 +0100" stop="20261219201500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219201500 +0100" stop="20261219210000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">New York Unité Spéciale</title>
-    <sub-title lang="fr">Baptême du feu</sub-title>
-    <desc lang="fr">Lorsqu'un membre de l'église de Garland est arrêté pour détournement de fonds, Garland, Benson et toute l'équipe prennent l'affaire en main.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/4/15190438.jpg" />
-    <episode-num system="xmltv_ns">20.17.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219210000 +0100" stop="20261219215000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">New York Unité Spéciale</title>
-    <sub-title lang="fr">Traquer l'invisible</sub-title>
-    <desc lang="fr">L'unité spéciale traque un prédateur sexuel qui fait consommer à ses victimes une drogue qui ne laisse aucune trace dans le sang. Rollins obtient une promotion.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/8/16185886.jpg" />
-    <episode-num system="xmltv_ns">20.18.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219215000 +0100" stop="20261219224500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">New York Unité Spéciale</title>
-    <sub-title lang="fr">Affichage public</sub-title>
-    <desc lang="fr">Une femme, qui a porté plainte contre un sportif très connu, découvre la lenteur de la justice. Elle décide alors de prendre les choses en main.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/4/15190438.jpg" />
-    <episode-num system="xmltv_ns">20.10.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261219224500 +0100" stop="20261219233100 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">New York Unité Spéciale</title>
-    <sub-title lang="fr">Echange linguistique</sub-title>
-    <desc lang="fr">Une adolescente, qui participe à un programme d'échange linguistique, a été agressée sexuellement par un chauffeur de taxi. Benson mène l'enquête.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/4/15190438.jpg" />
-    <episode-num system="xmltv_ns">19.20.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
   <programme start="20261219233100 +0100" stop="20261220045000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Programmes de la nuit</title>
     <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
@@ -344,7 +168,7 @@
     <sub-title lang="fr">Coup de foudre à Saint-Tropez</sub-title>
     <desc lang="fr">Manuel vient en aide à une belle jeune femme, Camille, qui s'est foulé la cheville en faisant son jogging. Camille, qui cache son identité, est une star de la chanson de passage à Saint-Tropez. Elle est agréablement surprise que Manuel ne la reconnaisse pas. Ils sympathisent et passent la nuit ensemble...</desc>
     <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/6/15177653.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/9/16248964.jpg" />
     <episode-num system="xmltv_ns">13.3.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
@@ -778,92 +602,154 @@
   <programme start="20261223231000 +0100" stop="20261224003200 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Harry Potter : aux origines de la magie</title>
     <desc lang="fr">Retour sur l'histoire de la saga littéraire "Harry Potter", la désormais classiques suite de low fantasy de J.K. Rowling, dont le premier des 7 volumes est paru en 1997.</desc>
-    <category lang="fr">Documentaire</category>
-    <icon src="https://images.voomotion.be/Events/2026/02/10/27/2668828_A.jpg" />
+    <category lang="fr">Documentaire culturel</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/3/16845323.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261224003200 +0100" stop="20261224044000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Programmes de la nuit</title>
+    <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
+    <category lang="fr">Programme indéterminé</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224044000 +0100" stop="20261224053500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Sous le soleil (Le fan) S14 (6/16)</title>
-    <desc lang="fr">«Le fan»Manuel continue d'exercer son métier de professeur de philosophie et vit une histoire d'amour avec Camille, une star de la chanson. Il doit composer avec les paparazzi et avec ses élèves qui sont au courant de sa relation avec la jeune femme. Il est d'ailleurs régulièrement harcelé en fin de cours par Christophe, qui écrit des chansons et est fan de Camille. Il demande à Manuel de lui faire passer ses textes. Lorsque Manuel lui avoue que Camille ne les a pas trouvés convaincants, il devient fou de colère et accuse Manuel de lui mentir et de ne pas avoir donné ses textes à son idole. Eva fait la rencontre de Patrick Saint-Val, qui organise depuis de nombreuses années de somptueuses fêtes dans sa villa tropézienne. C'est à l'occasion d'une de ces fêtes que, des années plus tôt, la mère d'Eva a été retrouvée morte.</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/12/08/2763723_A.jpg" />
+    <title lang="fr">Sous le soleil</title>
+    <sub-title lang="fr">Le fan</sub-title>
+    <desc lang="fr">Manuel continue d'exercer son métier de professeur de philosophie et vit une histoire d'amour avec Camille, une star de la chanson. Il doit composer avec les paparazzi et avec ses élèves, qui sont au courant de sa relation avec la jeune femme...</desc>
+    <category lang="fr">Série sentimentale</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/9/16248964.jpg" />
+    <episode-num system="xmltv_ns">13.5.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224053500 +0100" stop="20261224063000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Sous le soleil (Maman est folle) S14 (7/16)</title>
-    <desc lang="fr">«Maman est folle»Depuis sa rupture avec Mathias, Laure vit seule avec sa fille. Elle se renferme sur elle-même et refuse toutes les sorties que lui propose Jessica...</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/12/08/2763723_A.jpg" />
+    <title lang="fr">Sous le soleil</title>
+    <sub-title lang="fr">Maman est folle</sub-title>
+    <desc lang="fr">Depuis sa rupture avec Mathias, Laure vit seule avec sa fille. Elle se renferme sur elle-même et refuse toutes les sorties que lui propose Jessica...</desc>
+    <category lang="fr">Série sentimentale</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/6/15177653.jpg" />
+    <episode-num system="xmltv_ns">13.6.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224063000 +0100" stop="20261224081000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le train de Noël</title>
     <desc lang="fr">Un journaliste cynique, monté à bord d'un train Washington-Los Angeles pour tenter de trouver l'inspiration pour écrire sur son père, retrouve un ancien amour.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/05/2756504_A.jpg" />
+    <category lang="fr">Téléfilm mélodramatique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/9/16463979.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224081000 +0100" stop="20261224095000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Coup de foudre à l'hôtel de Noël</title>
     <desc lang="fr">Débordée de travail à l'approche de Noël, une directrice d'hôtel voit sa tâche encore se compliquer lorsque deux hommes se mettent simultanément à la courtiser.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/06/21/2754829_A.jpg" />
+    <category lang="fr">Téléfilm mélodramatique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/4/16431483.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224095000 +0100" stop="20261224113000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">En route pour Noël</title>
     <desc lang="fr">Neuf inconnus, bloqués à l'aéroport pendant les fêtes, et pris d'une solidarité festive, décident d'embarquer pour un "road trip" à destination de Denver.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2026/09/20/08/2740108_A.jpg" />
+    <category lang="fr">Téléfilm mélodramatique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/7/16232793.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224113000 +0100" stop="20261224131500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">La nuit avant Noël</title>
     <desc lang="fr">Une célèbre actrice se tourne vers la mise en scène et décide de monter une pièce autour d'un poème de Noël. L'esprit des auteurs se matérialisent devant elle.</desc>
-    <category lang="fr">Drame</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/02/11/2761201_A.jpg" />
+    <category lang="fr">Téléfilm dramatique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/5/3/16761359.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224131500 +0100" stop="20261224132000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
     <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <category lang="fr">Magazine de l'art de vivre</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224132000 +0100" stop="20261224145500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le grand bêtisier</title>
     <desc lang="fr">Au programme notamment : les vidéos les plus drôles de Noël qui circulent sur internet, des ouvertures de cadeaux, des chutes à la montagne mais aussi dans les salles de sport.</desc>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/04/32/2761444_A.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/5/16596550.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224145500 +0100" stop="20261224163000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le big bêtisier</title>
+    <sub-title lang="fr">Le big bêtisier de Noël</sub-title>
     <desc lang="fr">Rendez-vous incontournable de la fin d'année ce "Big Bêtisier de Noël" offre une sélection de séquences encore plus déjanté que les années précédentes.</desc>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/07/09/2646219_A.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/6/15190693.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224163000 +0100" stop="20261224181500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le grand bêtisier de l'été</title>
     <desc lang="fr">Un concentré hilarant du meilleur de la télévision et d'internet de ces derniers mois. Au programme : détente et bonne humeur avec les meilleurs fous rires de la saison.</desc>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2025/12/31/38/2647476_A.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/3/16555392.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224181500 +0100" stop="20261224200000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le grand bêtisier</title>
-    <desc lang="fr">Au programme : des candidats de jeux TV complètement dingues, Stéphane Bern en galère dans "Fort Boyard", des séquences culte, les plus gros fous rires de l'année, les lapsus qui dérapent, des vannes hilarantes avec Dany Boon, Manu Payet, Jérôme Commandeur et Gilles Lellouche, et bien sûr, des boulettes de Noël inoubliables. A revoir également : le meilleur des réseaux sociaux; avec des enfants trop craquants, des animaux pas si bêtes et des influenceurs en difficulté, avec, au passage, quelques belles surprises.</desc>
+    <desc lang="fr">Au programme : des candidats de jeux TV complètement dingues, Stéphane Bern en galère dans "Fort Boyard", des séquences culte, les plus gros fous rires de l'année, les lapsus qui dérapent, des vannes hilarantes avec Dany Boon, Manu Payet, Jérôme Commandeur et Gilles Lellouche, et bien sûr, des boulettes de Noël inoubliables.</desc>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/04/32/2761444_A.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/5/16596550.jpg" />
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224200000 +0100" stop="20261224214500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le grand bêtisier</title>
-    <desc lang="fr">En cette soirée de fête, retour sur le meilleur des dérapages de la télévision, les plus grands moments de solitude des célébrités et les images les plus folles du web pour un rendez-vous où l'imprévu est roi. Gilles Lellouche aux prises avec la langue de Shakespeare, Cyril Féraud qui perd son français ou encore Kad Merad, victime d'une vanne capillaire à lui faire perdre la boule sont parmi les séquences les plus insolites de cette compilation. Découverte également des coulisses des séries "Ici tout commence", "Plus belle la vie" et "La Stagiaire".</desc>
+    <desc lang="fr">En cette soirée de fête, retour sur le meilleur des dérapages de la télévision, les plus grands moments de solitude des célébrités et les images les plus folles du web pour un rendez-vous où l'imprévu est roi. Découverte également des coulisses des séries "Ici tout commence", "Plus belle la vie" et "La Stagiaire".</desc>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/06/28/2621606_A.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/5/16596550.jpg" />
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224214500 +0100" stop="20261224225500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le grand bêtisier</title>
     <desc lang="fr">Le "Journal du Bêtisier" est cette année présenté par un journaliste pas tout à fait comme les autres : une IA, chargée de décrypter le meilleur de l'absurdité humaine. Des bricoleurs aux idées douteuses, des cascadeurs malgré eux, des mariages mouvementés et des animaux incontrôlables complètent le tableau. Des célébrités aux anonymes, des plateaux de télévision aux quatre coins de la planète, cette soirée à partager en famille réserve des fous rires garantis.</desc>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/10/07/2762844_A.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/0/7/15190705.jpg" />
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261224225500 +0100" stop="20261225004500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Messe de minuit</title>
     <desc lang="fr">Quelques mois après sa première visite pastorale en France, placée sous le thème "Pour que le monde ait la vie", le pape Léon XIV célèbre la traditionnelle messe de la nuit de Noël en la basilique Saint-Pierre de Rome, en communion avec les catholiques du monde entier.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/14/11/2763956_A.jpg" />
+    <category lang="fr">Emission religieuse</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/2/0/15203029.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261225044000 +0100" stop="20261225053500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Sous le soleil (Maman est folle) S14 (7/16)</title>
@@ -1218,5 +1104,107 @@
     <desc lang="fr">A Marseille, on le surnomme "le bataillon". Le corps d'élite des marins-pompiers a fêté ses 80 ans en 2019. Les équipes de l'émission ont partagé leur quotidien exceptionnel. Ils sont plus de 2400 hommes et femmes répartis dans 17 centres à travers toute la ville. Ces militaires appartiennent à la marine nationale. Chaque jour, 24h sur 24, ils assurent plus de 350 interventions, soit une toutes les 4 minutes. Ils sont en première ligne face aux drames du quotidien : accidents de la route, blessures graves, incendies, bagarres, ou excès en tout genre. Dans cette ville parfois violente, ils sont régulièrement amenés à secourir des blessés par balles. Ces marins-pompiers interviennent aussi bien sur terre qu'en mer, avec leur unité spécialisée dans les interventions aquatiques.</desc>
     <category lang="fr">Mag Société</category>
     <icon src="https://images.voomotion.be/Events/2024/04/11/07/1728180_A.jpg" />
+  </programme>
+  <programme start="20261229044000 +0100" stop="20261229053500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Sous le soleil (Au coeur du passé) S14 (9/16)</title>
+    <desc lang="fr">«Au coeur du passé»Eva sort avec Patrick Saint-Val, au grand dam de Jessica. A l'insu de tous, Eva poursuit son enquête pour élucider les circonstances de la mort de sa mère.</desc>
+    <category lang="fr">Série</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/12/08/2763723_A.jpg" />
+  </programme>
+  <programme start="20261229053500 +0100" stop="20261229063000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Sous le soleil (Amour complexe) S14 (10/16)</title>
+    <desc lang="fr">«Amour complexe»Manuel, professeur de philosophie, et Sarah, danseuse et gérante de la plage, filent le parfait amour. Mais un jour, Manuel critique le manque de culture de Sarah.</desc>
+    <category lang="fr">Série</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/12/08/2763723_A.jpg" />
+  </programme>
+  <programme start="20261229063000 +0100" stop="20261229081000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Le livre de Noël</title>
+    <desc lang="fr">Une femme quitte New York pour s'installer dans une petite bourgade où elle reprend une librairie. Grâce à son dynamisme, le magasin reprend vie.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2026/11/29/07/2760580_A.jpg" />
+  </programme>
+  <programme start="20261229081000 +0100" stop="20261229095000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Un ex-fiancé en cadeau</title>
+    <desc lang="fr">De retour en Louisiane, dans sa ville natale, pour les fêtes de fin d'année, une jeune femme retrouve son ex-petit ami. Bientôt, la flamme renaît.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2025/11/24/25/2618426_A.jpg" />
+  </programme>
+  <programme start="20261229095000 +0100" stop="20261229113000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Noël, mon ex et moi</title>
+    <desc lang="fr">D'anciens amants se retrouvent de manière inattendue à Noël. Le couple se chamaille pour savoir qui la famille choisira pour rester jusqu'au jour de Noël, et qui devra partir.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2025/11/28/59/2640581_A.jpg" />
+  </programme>
+  <programme start="20261229113000 +0100" stop="20261229131500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">La proposition de Noël</title>
+    <desc lang="fr">De retour chez ses parents, en Louisiane, pour les fêtes de Noël, une jeune femme fait passer le frère d'une amie pour son fiancé. Bientôt, tout dérape.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/11/26/2763218_A.jpg" />
+  </programme>
+  <programme start="20261229131500 +0100" stop="20261229132000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20261229132000 +0100" stop="20261229145500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Le grand bêtisier</title>
+    <desc lang="fr">Au programme : des candidats de jeux TV complètement dingues, Stéphane Bern en galère dans "Fort Boyard", des séquences culte, les plus gros fous rires de l'année, les lapsus qui dérapent, des vannes hilarantes avec Dany Boon, Manu Payet, Jérôme Commandeur et Gilles Lellouche, et bien sûr, des boulettes de Noël inoubliables. A revoir également : le meilleur des réseaux sociaux; avec des enfants trop craquants, des animaux pas si bêtes et des influenceurs en difficulté, avec, au passage, quelques belles surprises.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/04/32/2761444_A.jpg" />
+  </programme>
+  <programme start="20261229145500 +0100" stop="20261229163000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Le grand bêtisier</title>
+    <desc lang="fr">Au programme dans ce calendrier de l'avent 100% bonne humeur : les fous rires des stars, les lapsus des animateurs mais aussi le meilleur de "Quotidien", avec Yann Barthès.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/04/33/2761445_A.jpg" />
+  </programme>
+  <programme start="20261229163000 +0100" stop="20261229181000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Le grand bêtisier</title>
+    <desc lang="fr">Du parquet de "Danse avec les stars" aux plateaux d'info, en passant par le tournage de "Léo Mattéï", les images les plus drôles sont rassemblées dans ce "Grand Bêtisier".</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/04/32/2761444_A.jpg" />
+  </programme>
+  <programme start="20261229181000 +0100" stop="20261229181500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20261229181500 +0100" stop="20261229191000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Quotidien, première partie S11</title>
+    <desc lang="fr">Une grande session d'information qui mêle humour et impertinence. Politique française et internationale, médias, culture, sport : tous les sujets sont passés en revue. A chaque émission, l'équipe a carte blanche pour traiter l'actualité à sa façon.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/03/06/2759541_A.jpg" />
+  </programme>
+  <programme start="20261229191000 +0100" stop="20261229194500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Quotidien, deuxième partie S11</title>
+    <desc lang="fr">Yann Barthès et son équipe vous proposent un rendez-vous incontournable mêlant information, culture, sport et humour. Cette émission dynamique offre un panorama complet de l'actualité, abordant des sujets variés avec un ton à la fois sérieux et léger. Un moment de divertissement intelligent pour rester informé tout en se détendant.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/03/06/2759541_A.jpg" />
+  </programme>
+  <programme start="20261229194500 +0100" stop="20261229202500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Quotidien S11</title>
+    <desc lang="fr">Une grande session d'information qui mêle humour et impertinence. Politique française et internationale, médias, culture, sport : tous les sujets sont passés en revue par Yann Barthès et son équipe de journalistes et de chroniqueurs. A chaque émission, l'équipe a carte blanche pour traiter l'actualité à sa façon : rencontre avec des stars internationales, invités en rapport avec l'actualité, reportages en France ou à l'étranger, analyses et lives plein d'humour, tout ce qui fait le succès de l'émission.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/01/2763833_A.jpg" />
+  </programme>
+  <programme start="20261229202500 +0100" stop="20261229210000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Le grand top 20 du Petit Q</title>
+    <desc lang="fr">La chronique emblématique de l'émission Quotidien est de retour en version XXL. Willy Papa retrace l'année 2026 en images à travers vingt histoires qui ont marqué ces douze derniers mois. Il revient notamment sur le retour sur Terre de Sophie Adenot après plus de 200 jours passés dans l'espace à bord de l'ISS et sur le scandale Jensen Huang qui a secoué la planète. Egalement au programme la chanteuse Shakira, qui a rassemblé 2 millions de fans au Brésil lors d'un concert gratuit sur la plage de Copacabana. Au mois d'octobre, Elon Musk a dévoilé sa nouvelle voiture volante, une sportive à deux places équipée de propulseurs à gaz froid.</desc>
+    <category lang="fr">Mag Société</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/14/07/2763958_A.jpg" />
+  </programme>
+  <programme start="20261229210000 +0100" stop="20261229220000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Le grand top 20 du Petit Q</title>
+    <desc lang="fr">Dans sa chronique de Quotidien en version XXL, Willy Papa retrace l'année 2026 en images à travers vingt histoires qui ont marqué ces douze derniers mois.</desc>
+    <category lang="fr">Mag Société</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/14/07/2763960_A.jpg" />
+  </programme>
+  <programme start="20261229220000 +0100" stop="20261229233500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">90' Enquêtes S13</title>
+    <desc lang="fr">On les surnomme les "super-flics" de Belgique. Ces unités spéciales sont chargées de traquer les criminels les plus endurcis, Belges ou Français, juste de l'autre côté de la frontière. La force 101, surnommée "RAGO" dans le jargon de la police fédérale belge, est composée de policiers équipés d'hélicoptères surpuissants. Rencontre également avec la bridage anti-banditisme, qui effectue les interventions les plus spectaculaires et tente de résoudre les affaires les plus difficiles. Entre règlements de comptes, braquages et trafic de drogue, d'autres policiers sont en première ligne : les "Bikers" de la police de Bruxelles. Avec leurs vélos, ils se faufilent partout. Une équipe les a suivis dans l'un des quartiers les plus sensibles, Molenbeek, devenu célèbre pour avoir servi de refuge à certains terroristes des attentats du Bataclan.</desc>
+    <category lang="fr">Mag Société</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/14/09/2763961_A.jpg" />
   </programme>
 </tv>
