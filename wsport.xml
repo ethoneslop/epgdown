@@ -37,13 +37,13 @@
     <title>USL Superleague '26: Dallas Trinity v Sporting Jax</title>
     <desc>The 2026 season of the USL Super league will be the 3rd season of US's second tier football league. Watch Dallas Trinity v Sporting Jax</desc>
   </programme>
-  <programme start="20261222200000 +0300" stop="20261222225500 +0300" channel="w-sport">
+  <programme start="20261222195000 +0300" stop="20261222224500 +0300" channel="w-sport">
     <title>WBWC '26 Gr. Rockford: USA v Canada</title>
     <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
   </programme>
-  <programme start="20261222225500 +0300" stop="20261222231500 +0300" channel="w-sport">
-    <title>World Climbing Series '26 H/L: WCS '26 Prague H/L 2</title>
-    <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
+  <programme start="20261222224500 +0300" stop="20261222231500 +0300" channel="w-sport">
+    <title>Women's Football Weekly</title>
+    <desc>All the latest football news from the Women's Football Weekly</desc>
   </programme>
   <programme start="20261222231500 +0300" stop="20261223005500 +0300" channel="w-sport">
     <title>Courmayeur Cup '26: SF2 Scandicci v Milano</title>
@@ -77,23 +77,27 @@
     <title>WSWC '27 Gr. B: Great Britain v Venezuela</title>
     <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group B from Lima, Peru throughout the stage</desc>
   </programme>
-  <programme start="20261223115500 +0300" stop="20261223125500 +0300" channel="w-sport">
-    <title>CSI Dinard '26 Highlights: Dinard '26 H/L – Rolex Grand Prix</title>
-    <desc>Highlights from top-level show jumping in Dinard, featuring the prestigious Derby de Bretagne and Rolex Grand Prix, with elite riders and world-class horses</desc>
+  <programme start="20261223115500 +0300" stop="20261223122500 +0300" channel="w-sport">
+    <title>Women's Football Weekly</title>
+    <desc>All the latest football news from the Women's Football Weekly</desc>
   </programme>
-  <programme start="20261223125500 +0300" stop="20261223145500 +0300" channel="w-sport">
+  <programme start="20261223122500 +0300" stop="20261223142500 +0300" channel="w-sport">
     <title>Serie A Women 2026/27: Lazio v Como</title>
     <desc>Serie A Women is the highest league of women's football in Italy. Watch Lazio v Como</desc>
   </programme>
-  <programme start="20261223145500 +0300" stop="20261223165500 +0300" channel="w-sport">
+  <programme start="20261223142500 +0300" stop="20261223152500 +0300" channel="w-sport">
+    <title>CSI Dinard '26 Highlights: Dinard '26 H/L – Rolex Grand Prix</title>
+    <desc>Highlights from top-level show jumping in Dinard, featuring the prestigious Derby de Bretagne and Rolex Grand Prix, with elite riders and world-class horses</desc>
+  </programme>
+  <programme start="20261223152500 +0300" stop="20261223172500 +0300" channel="w-sport">
     <title>The Route du Rhum '26: Route du Rhum '26 ULTIM arrival</title>
     <desc>This legendary race brings together the world's best sailors and passionate amateurs on the same start line. Skippers will race 6,562 kilometers across the Atlantic</desc>
   </programme>
-  <programme start="20261223165500 +0300" stop="20261223173000 +0300" channel="w-sport">
+  <programme start="20261223172500 +0300" stop="20261223180000 +0300" channel="w-sport">
     <title>Melbourne Cup '25 H/L: Melbourne Cup '25 Horse Racing</title>
     <desc>2025 Melbourne Cup captures the excitement and atmosphere of Australia's most prestigious horse race</desc>
   </programme>
-  <programme start="20261223173000 +0300" stop="20261223190000 +0300" channel="w-sport">
+  <programme start="20261223180000 +0300" stop="20261223193000 +0300" channel="w-sport">
     <title>Netball Super League '25: Prelim Final Lightning v Thunder</title>
     <desc>The Netball Super League features the 8 Top Netball franchises from across the United Kingdom. Watch Prelim Final – Loughborough Lightning v Manchester Thunder</desc>
   </programme>
