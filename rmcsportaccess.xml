@@ -4,140 +4,6 @@
     <display-name>RMC Sport Access</display-name>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~504383ed5d72c2ed.png/480x480/quality/100/rmc-sport-access-1.png" />
   </channel>
-  <programme start="20261220023000 +0100" stop="20261220033000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 14. Poids lourds-légers : Jack Massey - Andrew Tabitirds</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220033000 +0100" stop="20261220043000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 13. Poids super-moyens : Bruno Surace - Kamil Bednarek</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220043000 +0100" stop="20261220053000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 12. Poids lourds-légers : Chris Billam-Smith - Cheavon Clarke</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220053000 +0100" stop="20261220060000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220060000 +0100" stop="20261220070000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 13. Poids super-moyens : Bruno Surace - Kamil Bednarek</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220070000 +0100" stop="20261220080000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 14. Poids moyens : Aaron McKenna - Jevgenijs Aleksejevs</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220080000 +0100" stop="20261220103000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220103000 +0100" stop="20261220130000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220130000 +0100" stop="20261220153000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220153000 +0100" stop="20261220183000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
-    <sub-title lang="fr">Jitsu</sub-title>
-    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220183000 +0100" stop="20261220193000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 14. Poids lourds-légers : Jack Massey - Andrew Tabitirds</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220193000 +0100" stop="20261220203000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 13. Poids super-moyens : Bruno Surace - Kamil Bednarek</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220203000 +0100" stop="20261220210000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220210000 +0100" stop="20261220233000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261220233000 +0100" stop="20261221034500 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Boxe : Zuffa Boxing</title>
-    <desc lang="fr">A suivre, des combats qui se déroulent dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
-    <category lang="fr">Boxe</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/7/15187785.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
   <programme start="20261221034500 +0100" stop="20261221043000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format Boxe</title>
     <sub-title lang="fr">Zuffa Boxing 11. Poids lourds : Johnny Fisher - Michael Pirotton</sub-title>
@@ -580,72 +446,106 @@
   </programme>
   <programme start="20261225000000 +0100" stop="20261225023000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Kickboxing : ONE Friday Fights</title>
-    <sub-title lang="fr">ONE Friday Fights. ONE Friday Fights 183.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~42c9317d600a833c.jpeg/640x360/quality/80/kickboxing-one-friday-fights.jpg" />
-    <previously-shown />
+    <desc lang="fr">L'Ecossais Nico Carrillo et le Franco-Thaïlandais Nabil Anane s'affrontent lors d'une revanche très attendue pour le titre mondial ONE Featherweight Muay Thai, au Lumpinee Stadium de Bangkok, en Thaïlande.</desc>
+    <category lang="fr">Boxe</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/8/15969808.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261225023000 +0100" stop="20261225030000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261225030000 +0100" stop="20261225060000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'année du Zuffa Boxing</title>
     <sub-title lang="fr">Partie 1</sub-title>
-    <category lang="fr">Sport</category>
-    <previously-shown />
+    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261225060000 +0100" stop="20261225070000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format Boxe</title>
     <sub-title lang="fr">Zuffa Boxing 5. Poids plumes : Azat Hovhannisyan - Eduardo Baez</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6abd63b63427d7e8.jpeg/640x360/quality/80/format-boxe.jpg" />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261225070000 +0100" stop="20261225080000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format Boxe</title>
     <sub-title lang="fr">Zuffa Boxing 13. Poids super-moyens : Bruno Surace - Kamil Bednarek</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6abd63b63427d7e8.jpeg/640x360/quality/80/format-boxe.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261225080000 +0100" stop="20261225090000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format Boxe</title>
     <sub-title lang="fr">Zuffa Boxing 11. Poids lourds : Johnny Fisher - Michael Pirotton</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6abd63b63427d7e8.jpeg/640x360/quality/80/format-boxe.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261225090000 +0100" stop="20261225120000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
-    <sub-title lang="fr">UFC BJJ. UFC BJJ 13.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~7c9d40d49fb97d5d.jpeg/640x360/quality/80/jiu-jitsu-bresilien-ufc-bjj.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Jitsu</sub-title>
+    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
+    <category lang="fr">Arts martiaux</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261225120000 +0100" stop="20261225150000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'année du Zuffa Boxing</title>
     <sub-title lang="fr">Partie 1</sub-title>
-    <category lang="fr">Sport</category>
-    <previously-shown />
+    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261225150000 +0100" stop="20261225180000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'année du Zuffa Boxing</title>
     <sub-title lang="fr">Partie 2</sub-title>
-    <category lang="fr">Sport</category>
-    <previously-shown />
+    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261225180000 +0100" stop="20261225210000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'Or des tricolores</title>
-    <category lang="fr">Sport</category>
+    <desc lang="fr">Retour sur les titres décrochés par les judokas et judokates français, lors de cette année 2026.</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/7/15187744.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261225210000 +0100" stop="20261226000000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'année du Zuffa Boxing</title>
     <sub-title lang="fr">Partie 1</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~1~tel~2026~12~10~7384243d-858c-4a1f-9016-7764762ff8c1.jpg/370x208/quality/80/focus-point/585,204/les-10-meilleurs-films-de-noel-a-voir-sur-netflix-en-2026.jpg" />
-    <previously-shown />
+    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226000000 +0100" stop="20261226030000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'année du Zuffa Boxing</title>
@@ -988,6 +888,105 @@
   <programme start="20261229210000 +0100" stop="20261230000000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'année du Zuffa Boxing</title>
     <sub-title lang="fr">Partie 2</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~54bde98c7d0183d3.jpeg/640x360/quality/80/l-annee-du-zuffa-boxing.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230000000 +0100" stop="20261230023000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Kickboxing : ONE Friday Fights</title>
+    <sub-title lang="fr">ONE Friday Fights. ONE Friday Fights 183.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~42c9317d600a833c.jpeg/640x360/quality/80/kickboxing-one-friday-fights.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230023000 +0100" stop="20261230030000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230030000 +0100" stop="20261230060000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'Or des tricolores</title>
+    <category lang="fr">Sport</category>
+    <previously-shown />
+  </programme>
+  <programme start="20261230060000 +0100" stop="20261230070000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format Boxe</title>
+    <sub-title lang="fr">Zuffa Boxing 6. Poids mi-lourds : Raphaël Monny - Suray Mahmutovic</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6abd63b63427d7e8.jpeg/640x360/quality/80/format-boxe.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230070000 +0100" stop="20261230093000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
+    <sub-title lang="fr">UFC BJJ. UFC BJJ 12.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~7c9d40d49fb97d5d.jpeg/640x360/quality/80/jiu-jitsu-bresilien-ufc-bjj.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230093000 +0100" stop="20261230100000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230100000 +0100" stop="20261230114500 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Judo : Championnats du monde</title>
+    <sub-title lang="fr">-78 kg dames et -100 kg messieurs. Championnats du monde. 6e jour. Finales.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~12867f174bb1f3c1.jpeg/640x360/quality/80/judo-championnats-du-monde.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230114500 +0100" stop="20261230133000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Judo : Championnats du monde</title>
+    <sub-title lang="fr">+78 kg dames et +100 kg messieurs. Championnats du monde. 7e jour. Finales.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~12867f174bb1f3c1.jpeg/640x360/quality/80/judo-championnats-du-monde.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230133000 +0100" stop="20261230151500 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Judo : Championnats du monde</title>
+    <sub-title lang="fr">Equipes mixtes. Championnats du monde. 8e jour. Finales.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~12867f174bb1f3c1.jpeg/640x360/quality/80/judo-championnats-du-monde.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230151500 +0100" stop="20261230170000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Judo : Championnats du monde</title>
+    <sub-title lang="fr">Championnats du monde. 1er jour. Finales -48 kg dames et -60 kg messieurs.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~12867f174bb1f3c1.jpeg/640x360/quality/80/judo-championnats-du-monde.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230170000 +0100" stop="20261230184500 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Judo : Championnats du monde</title>
+    <sub-title lang="fr">-52 kg dames et -66 kg messieurs. Championnats du monde. 2e jour. Finales.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~12867f174bb1f3c1.jpeg/640x360/quality/80/judo-championnats-du-monde.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230184500 +0100" stop="20261230190000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230190000 +0100" stop="20261230203000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Baba Versus</title>
+    <sub-title lang="fr">Fernand Lopez</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~f93c0410c1a7e6f8.jpeg/640x360/quality/80/baba-versus.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230203000 +0100" stop="20261230210000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230210000 +0100" stop="20261231000000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'année du Zuffa Boxing</title>
+    <sub-title lang="fr">Partie 3</sub-title>
     <category lang="fr">Sport</category>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~program~54bde98c7d0183d3.jpeg/640x360/quality/80/l-annee-du-zuffa-boxing.jpg" />
     <previously-shown />
