@@ -4,121 +4,6 @@
     <display-name>RMC Sport Access</display-name>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~504383ed5d72c2ed.png/480x480/quality/100/rmc-sport-access-1.png" />
   </channel>
-  <programme start="20261221034500 +0100" stop="20261221043000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 11. Poids lourds : Johnny Fisher - Michael Pirotton</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221043000 +0100" stop="20261221053000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 13. Poids super-moyens : Bruno Surace - Kamil Bednarek</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221053000 +0100" stop="20261221060000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221060000 +0100" stop="20261221070000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 12. Poids moyens : Denzel Bentley - Shane Mosley Jr</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221070000 +0100" stop="20261221080000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 12. Poids lourds-légers : Chris Billam-Smith - Cheavon Clarke</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221080000 +0100" stop="20261221103000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221103000 +0100" stop="20261221133000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ | Brianna Ste-Marie / Aurelie Le Vern</title>
-    <sub-title lang="fr">Jitsu</sub-title>
-    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221133000 +0100" stop="20261221174500 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Boxe : Zuffa Boxing</title>
-    <desc lang="fr">A suivre, des combats qui se déroulent dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
-    <category lang="fr">Boxe</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/7/15187785.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221174500 +0100" stop="20261221180000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221180000 +0100" stop="20261221203000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Kickboxing : ONE Friday Fights</title>
-    <desc lang="fr">L'Ecossais Nico Carrillo et le Franco-Thaïlandais Nabil Anane s'affrontent lors d'une revanche très attendue pour le titre mondial ONE Featherweight Muay Thai, au Lumpinee Stadium de Bangkok, en Thaïlande.</desc>
-    <category lang="fr">Boxe</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/8/15969808.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221203000 +0100" stop="20261221210000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221210000 +0100" stop="20261221233000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221233000 +0100" stop="20261222020000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
   <programme start="20261222020000 +0100" stop="20261222043000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
     <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
@@ -990,5 +875,144 @@
     <category lang="fr">Sport</category>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~program~54bde98c7d0183d3.jpeg/640x360/quality/80/l-annee-du-zuffa-boxing.jpg" />
     <previously-shown />
+  </programme>
+  <programme start="20261231000000 +0100" stop="20261231030000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">ONE Championship</title>
+    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,
+
+</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxBDoMgEADAv-y5ClgWqm_hssDSmko0LiZNmv69XOcwX4gkDAu8WjtkCSqotdKTZaycVxqOk0UGkW1M237loJDznaPjgvNsMfo4uWwcJms8acMFblBJ3n00erIffOguhVLbz24e4fcH.jpg" />
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxtDkAwDADQu_Q3pugWzrI_ndVHWIiSSMTdeQd4DwRWgQ6m89y188abOfEoWiSJM-f7Iaq56lr063ZFb0hiLcHKQG3bUHChshEt9Q06LlEGyCCxLv-IWN6O4P0A.jpg" />
+    <rating system="CSA">
+      <value>-16</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Moins16.svg/250px-Moins16.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261231030000 +0100" stop="20261231060000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">ONE Championship</title>
+    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,
+
+</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxBDoMgEADAv-y5ClgWqm_hssDSmko0LiZNmv69XOcwX4gkDAu8WjtkCSqotdKTZaycVxqOk0UGkW1M237loJDznaPjgvNsMfo4uWwcJms8acMFblBJ3n00erIffOguhVLbz24e4fcH.jpg" />
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxtDkAwDADQu_Q3pugWzrI_ndVHWIiSSMTdeQd4DwRWgQ6m89y188abOfEoWiSJM-f7Iaq56lr063ZFb0hiLcHKQG3bUHChshEt9Q06LlEGyCCxLv-IWN6O4P0A.jpg" />
+    <rating system="CSA">
+      <value>-16</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Moins16.svg/250px-Moins16.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format Boxe</title>
+    <desc lang="fr">A suivre, les résumés d'énormes combats, dont notamment les championnats du monde des plus grands noms du noble art. La boxe anglaise est bien plus qu'un simple sport de combat. C'est un véritable art, une discipline exigeante où seuls les plus vaillants et téméraires peuvent espérer atteindre les sommets. Dans le mythique ring, deux pugilistes s'affrontent, parant, esquivant et frappant tour à tour avec une précision millimétrée. Un ballet brutal et technique, ou chaque coup porte fait vibrer les cordes du ring.
+
+</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DczBDsIgDADQf-nZDcTWsX0LlwJFF0e2rJiYGP9dru_wvhBZBRZ4tnboEkwwa-WH6Fglrzwcp6gOqtuYtv2dgylzRrbkEfOMUmLEyZPDW7HpnpgcXKCyvvp4tQ4_5G2XwqntZ7eJ4PcH.jpg" />
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxbDkAwEADAu-w3Wmy9ztKfbbtFaIglkYi7MweYBxwJwwDTee4yWGXVnGhkKRKHmfL9YJFcZC38ul3BqtgHJG06xNAjR-ew7UyFddS-8WQqyCCRLP9YlvpuDbwf.jpg" />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231100000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
+    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat innovante en forme de bol, "The Bowl".
+
+</desc>
+    <category lang="fr">Arts martiaux</category>
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/Dcw7DsMgDADQu3huAqaYfM7C4hjSRg1KFFOpUtW7l_UN7wsLa4YZnrWeOkcTzVb4kbUvOW3cnVdW7VT3XvbjnaIJARdkIZHp7m3miQKuIm5wLhH6EW5QWF9tROv8h0bbZGWpx9VsIPj9AQ.jpg" />
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxRDoMgDADQu_RbwaLg9Cz81FIdmWTGumSJ8e76DvBOmEgFRngfx6ZjtNHmQouoKZIy1dsuqrXqanj9_lK0IeCExJ55aLtGaPABZ2bXO5c8di-ooJB-nhGx-fcerhs.jpg" />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261231100000 +0100" stop="20261231103000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <desc lang="fr">Le ONE Championship est la prestigieuse organisation qui réunit chaque semaine les meilleurs combattants du monde entier pour des affrontements spectaculaires en MMA, Muay Thai et kickboxing. Un rendez-vous incontournable pour les passionnés de sport de combat, diffusé en direct depuis les plus grandes arènes d'Asie.
+
+</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxLDoMgEADQu8y6Cijg5yxsBodpTSUaB5MmjXeX7Vu8P0SUBDN8SjlkDiqoNeM7SZsTrdgcZxJpRLZ22faLgoqD0d5onBxpy52Z-pFd79lTYoqW4QUZ5VtHozv7c6OuwriU_aw2OLgf.jpg" />
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DczBDYMwDADAXfwGEgMJhVnycWqbohIVYZCQUHdvb4C7IZMJTPA6js2m5JJbCs1iTRFeqN52MavN1ua5fk5OLg_oI3oaA_teWxy7h4YuamRRzr1CBYXs_R8R_TUE-P4A.jpg" />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261231103000 +0100" stop="20261231133000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'année du Zuffa Boxing</title>
+    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.
+
+</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DczBDoMgDADQf-l5CmWI1G_hUqVuZhKNZcmSZf8-ru_wvjCzCkzwrPXUKZlktsIP0b5I3rg7L1HtVPd-2Y93ToYzenIYgyfygUaa74Ihc2S3WocMNyisrzaidf4zRNtk5aUeV7NxgN8f.jpg" />
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxbDkUwEADQvcw3aqrKWEt_ho5HaMgdN5GIvXMWcG7oWQU6mM_z0C6YYJbEk2iRJC6cHz9RzVW3Ytj2fwyGIzqy2HpH5Dw11FeCPnLLdiwtMmSQWNdvRCyvpobnBQ.jpg" />
+    <rating system="CSA">
+      <value>-16</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Moins16.svg/250px-Moins16.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261231133000 +0100" stop="20261231163000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'année du Zuffa Boxing</title>
+    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.
+
+</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DczBDoMgDADQf-l5CmWI1G_hUqVuZhKNZcmSZf8-ru_wvjCzCkzwrPXUKZlktsIP0b5I3rg7L1HtVPd-2Y93ToYzenIYgyfygUaa74Ihc2S3WocMNyisrzaidf4zRNtk5aUeV7NxgN8f.jpg" />
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxbDkUwEADQvcw3aqrKWEt_ho5HaMgdN5GIvXMWcG7oWQU6mM_z0C6YYJbEk2iRJC6cHz9RzVW3Ytj2fwyGIzqy2HpH5Dw11FeCPnLLdiwtMmSQWNdvRCyvpobnBQ.jpg" />
+    <rating system="CSA">
+      <value>-16</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Moins16.svg/250px-Moins16.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261231163000 +0100" stop="20261231193000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'année du Zuffa Boxing</title>
+    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.
+
+</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DczBDoMgDADQf-l5CmWI1G_hUqVuZhKNZcmSZf8-ru_wvjCzCkzwrPXUKZlktsIP0b5I3rg7L1HtVPd-2Y93ToYzenIYgyfygUaa74Ihc2S3WocMNyisrzaidf4zRNtk5aUeV7NxgN8f.jpg" />
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxbDkUwEADQvcw3aqrKWEt_ho5HaMgdN5GIvXMWcG7oWQU6mM_z0C6YYJbEk2iRJC6cHz9RzVW3Ytj2fwyGIzqy2HpH5Dw11FeCPnLLdiwtMmSQWNdvRCyvpobnBQ.jpg" />
+    <rating system="CSA">
+      <value>-16</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Moins16.svg/250px-Moins16.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261231193000 +0100" stop="20261231203000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Baba Versus</title>
+    <desc lang="fr">Baba Diagne reçoit sans filtre les personnalités qui font vibrer le sport et le combat. Combattants, champions, coachs ou stars montantes : chaque épisode est un face-à-face intense, entre confessions, ambitions, coulisses et punchlines. Un seul mot d'ordre : dire les choses pour de vrai.
+
+</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxBDoMgEADAv-y5ClSgrm_hssDSmko0LiZNmv69XOcwX4gkDAu8WjtkCSqotdKTZaycVxqOk0UGkW1M237loFBPJiXPGNHYQoje-TzZqMnPRZcIN6gk7z4afbcfN-suhVLbz24PB78_.jpg" />
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxRDkAwDADQu_Qb24JRZ9lPt3UIC1ESibg77wDvAU_CMMB0nrsMTjk1ZxpZqsxxpnI_WKQUWauwbld0CnVtQrCMHk2TCNG2NtaN12T7pJOHAjLJ8o_G6Ltr4f0A.jpg" />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261231203000 +0100" stop="20261231210000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <desc lang="fr">Le ONE Championship est la prestigieuse organisation qui réunit chaque semaine les meilleurs combattants du monde entier pour des affrontements spectaculaires en MMA, Muay Thai et kickboxing. Un rendez-vous incontournable pour les passionnés de sport de combat, diffusé en direct depuis les plus grandes arènes d'Asie.
+
+</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxLDoMgEADQu8y6Cijg5yxsBodpTSUaB5MmjXeX7Vu8P0SUBDN8SjlkDiqoNeM7SZsTrdgcZxJpRLZ22faLgoqD0d5onBxpy52Z-pFd79lTYoqW4QUZ5VtHozv7c6OuwriU_aw2OLgf.jpg" />
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DczBDYMwDADAXfwGEgMJhVnycWqbohIVYZCQUHdvb4C7IZMJTPA6js2m5JJbCs1iTRFeqN52MavN1ua5fk5OLg_oI3oaA_teWxy7h4YuamRRzr1CBYXs_R8R_TUE-P4A.jpg" />
+  </programme>
+  <programme start="20261231210000 +0100" stop="20270101000000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'Or des tricolores</title>
+    <desc lang="fr">Retour sur les titres décrochés par les judokas et judokates français, lors de cette année 2026.
+
+</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/Dcw7DoMwDADQu3guJKX5wVmymNhpUYlAOEiVKu5O1je8P8woDBN8at1liiqqpeCbpS9MC3b7wSKdyNqndTspKjfk0XMI5kVksvNBsyfGNPLstLYIDygo3zY-9WB-NugmGVPdjmbewnUD.jpg" />
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxBDoJADAXQu3QNDANOazjLbAr9CIGJxGJiQry7vgO8i0Z10EDLeR4-5JDDWvQBbwps1fp4wb1235tpf74tB6RuFEZrcZ5viXGPzJ0o-iTGAqOKivr2H2NsP5Lo-wM.jpg" />
+    <rating system="CSA">
+      <value>-16</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Moins16.svg/250px-Moins16.svg.png" />
+    </rating>
   </programme>
 </tv>
