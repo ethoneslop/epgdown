@@ -5,66 +5,6 @@
     <display-name>W-Sport HD</display-name>
     <icon src="https://abc.doas.top/picons/w-sport.png" />
   </channel>
-  <programme start="20261222064000 +0300" stop="20261222080000 +0300" channel="w-sport">
-    <title>Malaysia Regional Cup '26: Jewels v Sneakers</title>
-    <desc>The NSL Regional Cup 2026 is a new elite event: 3 NSL teams and 1 guest face off in a round-robin. The top two then battle for the trophy in a high-stakes championship final</desc>
-  </programme>
-  <programme start="20261222080000 +0300" stop="20261222101500 +0300" channel="w-sport">
-    <title>WSWC '27 Gr. B: Great Britain v Puerto Rico</title>
-    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group B from Lima, Peru throughout the stage</desc>
-  </programme>
-  <programme start="20261222101500 +0300" stop="20261222111500 +0300" channel="w-sport">
-    <title>Supertri Final Jersey '26: Supertri Final Jersey '26 H/Ls</title>
-    <desc>The world's best triathletes descend on Jersey for the Supertri Pro Series Final 2026. High-stakes racing, electric energy, and $800k on the line</desc>
-  </programme>
-  <programme start="20261222111500 +0300" stop="20261222123500 +0300" channel="w-sport">
-    <title>Malaysian NSL '26: Perak Phoenix v KL Wildcats</title>
-    <desc>The Netball Super League (NSL) is Malaysia's top netball competition with eight teams competing throughout the season</desc>
-  </programme>
-  <programme start="20261222123500 +0300" stop="20261222130500 +0300" channel="w-sport">
-    <title>Titan World Series '26: Titan Desert Morocco '26</title>
-    <desc>The Titan Desert Morocco '26 returns riders to the raw beauty and brutality of the Moroccan Sahara and Atlas Mountains for six days of endurance, navigation and survival</desc>
-  </programme>
-  <programme start="20261222130500 +0300" stop="20261222150000 +0300" channel="w-sport">
-    <title>Serie A Women 2026/27: Milan v Ternana</title>
-    <desc>Serie A Women is the highest league of women's football in Italy. Watch Milan v Ternana</desc>
-  </programme>
-  <programme start="20261222150000 +0300" stop="20261222175000 +0300" channel="w-sport">
-    <title>Valencia Marathon '26</title>
-    <desc>Watch the Valencia Marathon 2026! One of the world's fastest marathons brings athletics' elite to Valencia's flat course. Who will set a new record?</desc>
-  </programme>
-  <programme start="20261222175000 +0300" stop="20261222195000 +0300" channel="w-sport">
-    <title>USL Superleague '26: Dallas Trinity v Sporting Jax</title>
-    <desc>The 2026 season of the USL Super league will be the 3rd season of US's second tier football league. Watch Dallas Trinity v Sporting Jax</desc>
-  </programme>
-  <programme start="20261222195000 +0300" stop="20261222224500 +0300" channel="w-sport">
-    <title>WBWC '26 Gr. Rockford: USA v Canada</title>
-    <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
-  </programme>
-  <programme start="20261222224500 +0300" stop="20261222231500 +0300" channel="w-sport">
-    <title>Women's Football Weekly</title>
-    <desc>All the latest football news from the Women's Football Weekly</desc>
-  </programme>
-  <programme start="20261222231500 +0300" stop="20261223005500 +0300" channel="w-sport">
-    <title>Courmayeur Cup '26: SF2 Scandicci v Milano</title>
-    <desc>This tournament serves as the official curtain-raiser for the Italian domestic women's volleyball season. Four powerhouse clubs clash at the Courmayeur Sport Center</desc>
-  </programme>
-  <programme start="20261223005500 +0300" stop="20261223013000 +0300" channel="w-sport">
-    <title>Melbourne Cup '25 H/L: Melbourne Cup '25 Horse Racing</title>
-    <desc>2025 Melbourne Cup captures the excitement and atmosphere of Australia's most prestigious horse race</desc>
-  </programme>
-  <programme start="20261223013000 +0300" stop="20261223020000 +0300" channel="w-sport">
-    <title>Heroines (S4): Heroines (S4E2)</title>
-    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport</desc>
-  </programme>
-  <programme start="20261223020000 +0300" stop="20261223040000 +0300" channel="w-sport">
-    <title>WSWC '27 Gr. C: Brazil v China</title>
-    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
-  </programme>
-  <programme start="20261223040000 +0300" stop="20261223060000 +0300" channel="w-sport">
-    <title>Volta Catalunya '26: Volta Catalunya '26 Stage 1</title>
-    <desc>The Volta Ciclista Catalunya Femenina 2026 is a 3 stage women's road race held in Catalonia on June 2026 and continues the rapid rise of elite women's stage racing in Spain</desc>
-  </programme>
   <programme start="20261223060000 +0300" stop="20261223080000 +0300" channel="w-sport">
     <title>WSWC '27 Gr. C: Brazil v China</title>
     <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
@@ -140,5 +80,65 @@
   <programme start="20261224100000 +0300" stop="20261224130500 +0300" channel="w-sport">
     <title>Serie A Women's Cup '26: FINAL Juventus v Roma</title>
     <desc>The Serie A Women's Cup will take place prior to the start of the SERIE A Women season. Watch the Final</desc>
+  </programme>
+  <programme start="20261224130500 +0300" stop="20261224143500 +0300" channel="w-sport">
+    <title>Malaysia Regional Cup '26: FINAL</title>
+    <desc>The NSL Regional Cup 2026 is a new elite event: 3 NSL teams and 1 guest face off in a round-robin. The top two then battle for the trophy in a high-stakes championship final</desc>
+  </programme>
+  <programme start="20261224143500 +0300" stop="20261224163000 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. B: Puerto Rico v Japan Final</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group B from Lima, Peru throughout the stage</desc>
+  </programme>
+  <programme start="20261224163000 +0300" stop="20261224170000 +0300" channel="w-sport">
+    <title>Heroines (S3E): Heroines (S3E11)</title>
+    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport</desc>
+  </programme>
+  <programme start="20261224170000 +0300" stop="20261224194000 +0300" channel="w-sport">
+    <title>Supertri Final Jersey '26</title>
+    <desc>The world's best triathletes descend on Jersey for the Supertri Pro Series Final 2026. High-stakes racing, electric energy, and $800k on the line</desc>
+  </programme>
+  <programme start="20261224194000 +0300" stop="20261224201000 +0300" channel="w-sport">
+    <title>Spartan Race '26: Spartan Race '26 Chiang Rai H/L</title>
+    <desc>The Spartan Race World Championships Series are the ultimate test of grit, strength, and determination</desc>
+  </programme>
+  <programme start="20261224201000 +0300" stop="20261224221000 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. C: Final China v USA</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
+  </programme>
+  <programme start="20261224221000 +0300" stop="20261224231000 +0300" channel="w-sport">
+    <title>MP '26: Cape to Cape, MP '26</title>
+    <desc>Mass Participation celebrates the energy, passion, and spirit of athletes, covering multiple endurance sports from marathons to trail running</desc>
+  </programme>
+  <programme start="20261224231000 +0300" stop="20261225012000 +0300" channel="w-sport">
+    <title>Courmayeur Cup '26: FINAL</title>
+    <desc>This tournament serves as the official curtain-raiser for the Italian domestic women's volleyball season. Four powerhouse clubs clash at the Courmayeur Sport Center</desc>
+  </programme>
+  <programme start="20261225012000 +0300" stop="20261225013500 +0300" channel="w-sport">
+    <title>World Climbing Series '26 H/L: WCS '26 Chongqing H/L 2</title>
+    <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
+  </programme>
+  <programme start="20261225013500 +0300" stop="20261225034500 +0300" channel="w-sport">
+    <title>WBWC '26 Gr. Rockford: Hong Kong v USA</title>
+    <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
+  </programme>
+  <programme start="20261225034500 +0300" stop="20261225041500 +0300" channel="w-sport">
+    <title>Heroines (S4): Heroines (S4E4)</title>
+    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport</desc>
+  </programme>
+  <programme start="20261225041500 +0300" stop="20261225063000 +0300" channel="w-sport">
+    <title>Volta Catalunya '26: Volta Catalunya '26 Stage 3</title>
+    <desc>The Volta Ciclista Catalunya Femenina 2026 is a 3 stage women's road race held in Catalonia on June 2026 and continues the rapid rise of elite women's stage racing in Spain</desc>
+  </programme>
+  <programme start="20261225063000 +0300" stop="20261225080000 +0300" channel="w-sport">
+    <title>Malaysia Regional Cup '26: Wildcats v Sneakers</title>
+    <desc>The NSL Regional Cup 2026 is a new elite event: 3 NSL teams and 1 guest face off in a round-robin. The top two then battle for the trophy in a high-stakes championship final</desc>
+  </programme>
+  <programme start="20261225080000 +0300" stop="20261225095500 +0300" channel="w-sport">
+    <title>Malaysian NSL '26: FINAL</title>
+    <desc>The Netball Super League (NSL) is Malaysia's top netball competition with eight teams competing throughout the season</desc>
+  </programme>
+  <programme start="20261225095500 +0300" stop="20261225114000 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. B: Venezuela v Puerto Rico Repechag</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group B from Lima, Peru throughout the stage</desc>
   </programme>
 </tv>
