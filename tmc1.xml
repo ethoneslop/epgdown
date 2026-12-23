@@ -4,175 +4,6 @@
     <display-name>TMC</display-name>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~b2c9618d914140d0.png/480x480/quality/100/tmc.png" />
   </channel>
-  <programme start="20261220234100 +0100" stop="20261221044000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Programmes de la nuit</title>
-    <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
-    <category lang="fr">Programme indéterminé</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221044000 +0100" stop="20261221053500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Sous le soleil</title>
-    <sub-title lang="fr">Le cadeau d'une vie</sub-title>
-    <desc lang="fr">Jessica est enfin guérie. Une jeune femme l'aborde : elle prétend être sa demi-soeur. Jessica, tout à son bonheur, l'accueille à bras ouverts.</desc>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/9/16248964.jpg" />
-    <episode-num system="xmltv_ns">13.2.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221053500 +0100" stop="20261221063000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Sous le soleil</title>
-    <sub-title lang="fr">Coup de foudre à Saint-Tropez</sub-title>
-    <desc lang="fr">Manuel vient en aide à une belle jeune femme, Camille, qui s'est foulé la cheville en faisant son jogging. Camille, qui cache son identité, est une star de la chanson de passage à Saint-Tropez. Elle est agréablement surprise que Manuel ne la reconnaisse pas. Ils sympathisent et passent la nuit ensemble...</desc>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/9/16248964.jpg" />
-    <episode-num system="xmltv_ns">13.3.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221063000 +0100" stop="20261221081000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Noël Actually</title>
-    <desc lang="fr">La propriétaire d'une pension familiale, au coeur d'un domaine skiable des monts Adirondacks, retrouve par hasard le garçon dont elle était amoureuse à la fac.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/0/8/16447804.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221081000 +0100" stop="20261221095000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Trois frères, Noël et un couffin</title>
-    <desc lang="fr">Un jeune homme trouve un bébé abandonné et le ramène chez lui. Lorsque sa mère doit s'absenter, ses frères et lui doivent s'occuper de l'enfant.</desc>
-    <category lang="fr">Téléfilm humoristique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/3/16207302.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221095000 +0100" stop="20261221113000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Trois frères, Noël et un garçon</title>
-    <desc lang="fr">Trois frères se retrouvent en grande difficulté alors qu'ils doivent s'occuper durant quelques jours du fils de l'un d'entre eux en raison de l'absence de ce dernier.</desc>
-    <category lang="fr">Téléfilm humoristique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/0/3/16207305.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221113000 +0100" stop="20261221131500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Trois frères, Noël et une maison</title>
-    <desc lang="fr">Lorsqu'ils apprennent avec stupéfaction que leur mère a mis la maison familiale en vente, trois frères décident d'organiser le meilleur Noël de leur vie.</desc>
-    <category lang="fr">Téléfilm humoristique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/2/16755200.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221131500 +0100" stop="20261221132000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221132000 +0100" stop="20261221141000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le big bêtisier</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/6/15190693.jpg" />
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221141000 +0100" stop="20261221145500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le big bêtisier</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/6/15190693.jpg" />
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221145500 +0100" stop="20261221163000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le grand bêtisier de l'été</title>
-    <desc lang="fr">Un concentré hilarant du meilleur de la télévision et d'internet de ces derniers mois. Au programme : détente et bonne humeur avec les meilleurs fous rires de la saison.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/3/16555392.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221163000 +0100" stop="20261221181000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le grand bêtisier</title>
-    <desc lang="fr">Au programme dans ce calendrier de l'avent 100% bonne humeur : les fous rires des stars, les lapsus des animateurs mais aussi le meilleur de "Quotidien", avec Yann Barthès.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/5/16596550.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221181000 +0100" stop="20261221181500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221181500 +0100" stop="20261221191000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Quotidien, première partie</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15189071.jpg" />
-    <episode-num system="xmltv_ns">10.5.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221191000 +0100" stop="20261221194500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Quotidien, deuxième partie</title>
-    <desc lang="fr">Yann Barthès et son équipe vous proposent un rendez-vous incontournable mêlant information, culture, sport et humour. Cette émission dynamique offre un panorama complet de l'actualité, abordant des sujets variés avec un ton à la fois sérieux et léger. Un moment de divertissement intelligent pour rester informé tout en se détendant.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15189071.jpg" />
-    <episode-num system="xmltv_ns">10.5.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221194500 +0100" stop="20261221202500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Quotidien</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15189071.jpg" />
-    <episode-num system="xmltv_ns">10.5.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221202500 +0100" stop="20261221223000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Justice League</title>
-    <desc lang="fr">Des superhéros s'unissent pour mettre hors d'état de nuire le messager d'un seigneur de guerre, à la recherche de trois artefacts sur la Terre.</desc>
-    <category lang="fr">Film fantastique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/3/15295352.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221223000 +0100" stop="20261221235400 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">90' Enquêtes</title>
-    <sub-title lang="fr">De Valenciennes à Denain : plongée dans le quotidien des super-flics du Nord</sub-title>
-    <desc lang="fr">Valenciennes et Denain mobilisent près de 700 policiers. Pendant plus de deux mois, une équipe a suivi le travail quotidien de deux unités emblématiques : Police-secours et la Brigade Anti-Criminalité. Les policiers gèrent des refus d'obtempérer, des conflits de voisinage, mais aussi des tensions conjugales.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/0/9/15191903.jpg" />
-    <episode-num system="xmltv_ns">17.422.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
   <programme start="20261221235400 +0100" stop="20261222044000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Programmes de la nuit</title>
     <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
@@ -345,7 +176,7 @@
     <sub-title lang="fr">Le fan</sub-title>
     <desc lang="fr">Manuel continue d'exercer son métier de professeur de philosophie et vit une histoire d'amour avec Camille, une star de la chanson. Il doit composer avec les paparazzi et avec ses élèves, qui sont au courant de sa relation avec la jeune femme...</desc>
     <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/6/15177653.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/9/16248964.jpg" />
     <episode-num system="xmltv_ns">13.5.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
@@ -742,101 +573,171 @@
       <value>Tout public</value>
     </rating>
   </programme>
+  <programme start="20261225233900 +0100" stop="20261226050000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Programmes de la nuit</title>
+    <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
+    <category lang="fr">Programme indéterminé</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
   <programme start="20261226050000 +0100" stop="20261226061500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie (Mao, Lulu et Fanou) S6 (n°4)</title>
-    <desc lang="fr">«Mao, Lulu et Fanou»Plongez dans l'émotion avec cette série du réel qui porte un regard poignant sur les coulisses des refuges de la SPA et dévoile comment salariés et bénévoles sauvent, soignent et tentent de faire adopter leurs pensionnaires au plus vite ! Tous sont animés d'une même passion et d'un seul credo : trouver le meilleur foyer pour chacun d'eux. Chats, chiens, chiots, chatons... Chaque épisode vous emmène au coeur des histoires bouleversantes de ces animaux recueillis, maltraités, abandonnés... qui n'attendent que l'amour d'une nouvelle famille. De leur arrivée au refuge à leur adoption, la série du réel retrace leur parcours, entre soins, espoir, joies et doutes. Une immersion sincère et pleine d'émotion dans un univers où chaque adoption est une victoire, chaque histoire une source d'espoir et d'inspiration.</desc>
-    <category lang="fr">Doc Animalier</category>
-    <icon src="https://images.voomotion.be/Events/2026/10/12/22/2748348_A.jpg" />
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Mao, Lulu et Fanou</sub-title>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/1/15184156.jpg" />
+    <episode-num system="xmltv_ns">5.3.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226061500 +0100" stop="20261226073500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie (Sid et Justin) S6 (n°5)</title>
-    <desc lang="fr">«Sid et Justin»Plongez dans l'émotion avec cette série du réel qui porte un regard poignant sur les coulisses des refuges de la SPA et dévoile comment salariés et bénévoles sauvent, soignent et tentent de faire adopter leurs pensionnaires au plus vite ! Tous sont animés d'une même passion et d'un seul credo : trouver le meilleur foyer pour chacun d'eux. Chats, chiens, chiots, chatons... Chaque épisode vous emmène au coeur des histoires bouleversantes de ces animaux recueillis, maltraités, abandonnés... qui n'attendent que l'amour d'une nouvelle famille. De leur arrivée au refuge à leur adoption, la série du réel retrace leur parcours, entre soins, espoir, joies et doutes. Une immersion sincère et pleine d'émotion dans un univers où chaque adoption est une victoire, chaque histoire une source d'espoir et d'inspiration.</desc>
-    <category lang="fr">Doc Animalier</category>
-    <icon src="https://images.voomotion.be/Events/2026/10/12/22/2748348_A.jpg" />
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Sid et Justin</sub-title>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/1/15184156.jpg" />
+    <episode-num system="xmltv_ns">5.4.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226073500 +0100" stop="20261226090000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie (Sky, Justin, Agatha et Léon) S6 (n°7)</title>
-    <desc lang="fr">«Sky, Justin, Agatha et Léon»Dans les refuges de la SPA, des équipes dévouées accompagnent des animaux abandonnés, de leur arrivée à leur adoption par une nouvelle famille aimante.</desc>
-    <category lang="fr">Doc Animalier</category>
-    <icon src="https://images.voomotion.be/Events/2026/10/12/22/2748348_A.jpg" />
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Sky, Justin, Agatha et Léon</sub-title>
+    <desc lang="fr">Dans les refuges de la SPA, des équipes dévouées accompagnent des animaux abandonnés, de leur arrivée à leur adoption par une nouvelle famille aimante.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/1/15184156.jpg" />
+    <episode-num system="xmltv_ns">5.6.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226090000 +0100" stop="20261226102900 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie (Nimbus, Ziléane et Massira) S6 (n°10)</title>
-    <desc lang="fr">«Nimbus, Ziléane et Massira»Plongez dans l'émotion avec cette série du réel qui porte un regard poignant sur les coulisses des refuges de la SPA et dévoile comment salariés et bénévoles sauvent, soignent et tentent de faire adopter leurs pensionnaires au plus vite ! Tous sont animés d'une même passion et d'un seul credo : trouver le meilleur foyer pour chacun d'eux. Chats, chiens, chiots, chatons... Chaque épisode vous emmène au coeur des histoires bouleversantes de ces animaux recueillis, maltraités, abandonnés... qui n'attendent que l'amour d'une nouvelle famille. De leur arrivée au refuge à leur adoption, la série du réel retrace leur parcours, entre soins, espoir, joies et doutes. Une immersion sincère et pleine d'émotion dans un univers où chaque adoption est une victoire, chaque histoire une source d'espoir et d'inspiration.</desc>
-    <category lang="fr">Doc Animalier</category>
-    <icon src="https://images.voomotion.be/Events/2026/10/12/22/2748348_A.jpg" />
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Nimbus, Ziléane et Massira</sub-title>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/1/15184156.jpg" />
+    <episode-num system="xmltv_ns">5.9.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226102900 +0100" stop="20261226103500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
     <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <category lang="fr">Magazine de l'art de vivre</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226103500 +0100" stop="20261226121000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Les invitées de Noël</title>
     <desc lang="fr">Deux jeunes femmes qui prennent par à diverses fêtes après avoir volé des invitations se retrouvent prises au piège et doivent subir les conséquences de leurs actes.</desc>
-    <category lang="fr">Comédie</category>
-    <icon src="https://images.voomotion.be/Events/2025/10/01/23/2596026_A.jpg" />
+    <category lang="fr">Téléfilm humoristique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/8/2/16196287.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226121000 +0100" stop="20261226134500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Les champions de Noël</title>
     <desc lang="fr">Une professeur d'astronomie et l'entraîneur de football américain de l'université font équipe pour s'aligner dans le grand tournoi de quiz traditionnellement organisé pour Noël.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/16/24/2757507_A.jpg" />
+    <category lang="fr">Téléfilm mélodramatique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/7/16763715.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226134500 +0100" stop="20261226152000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Joyeux Noël</title>
     <desc lang="fr">Prise au piège de la célébrité, une jeune femme se résout à continuer de mentir après s'être fait passer pour une autre pour les besoins d'un concours.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2025/11/12/06/2612120_A.jpg" />
+    <category lang="fr">Téléfilm mélodramatique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/8/16755856.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226152000 +0100" stop="20261226165500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">La proposition de Noël</title>
     <desc lang="fr">De retour chez ses parents, en Louisiane, pour les fêtes de Noël, une jeune femme fait passer le frère d'une amie pour son fiancé. Bientôt, tout dérape.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/11/26/2763218_A.jpg" />
+    <category lang="fr">Téléfilm mélodramatique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/4/16800402.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226165500 +0100" stop="20261226183000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Noël chez les Mitchell !</title>
     <desc lang="fr">Alors qu'ils doivent prendre des décisions difficiles, une mère et un père convient leurs deux fils chez eux pour les vacances de Noël.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2025/11/07/05/2097107_A.jpg" />
+    <category lang="fr">Téléfilm mélodramatique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/4/5/16766548.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226183000 +0100" stop="20261226200900 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Duel à Noël chez les Mitchell</title>
     <desc lang="fr">A l'occasion des fêtes de fin d'année, un comédien est contraint de participer à une émission de décoration et doit y affronter son frère.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/03/05/2761413_A.jpg" />
+    <category lang="fr">Téléfilm mélodramatique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/6/16548678.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226200900 +0100" stop="20261226201500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
     <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <category lang="fr">Magazine de l'art de vivre</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226201500 +0100" stop="20261226210000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">New York Unité Spéciale (#Balance ton prod) S21 (1/20)</title>
-    <desc lang="fr">«#Balance ton prod»Une actrice accuse un magnat des médias de tentative de viol. Benson mène l'enquête et tente d'en savoir plus. Carisi est confronté à un dilemme.</desc>
-    <category lang="fr">Série Policière</category>
-    <icon src="https://images.voomotion.be/Events/2023/01/20/24/2014716_A.jpg" />
+    <title lang="fr">New York Unité Spéciale</title>
+    <sub-title lang="fr">#Balance ton prod</sub-title>
+    <desc lang="fr">Une actrice accuse un magnat des médias de tentative de viol. Benson mène l'enquête et tente d'en savoir plus. Carisi est confronté à un dilemme.</desc>
+    <category lang="fr">Série</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/1/16137176.jpg" />
+    <episode-num system="xmltv_ns">20.0.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226210000 +0100" stop="20261226215500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">New York Unité Spéciale (Témoin auriculaire) S21 (6/20)</title>
-    <desc lang="fr">«Témoin auriculaire»Le cas d'une adolescente agressée mène à une découverte surprenante. Benson place toute sa confiance dans quelqu'un qu'elle a autrefois bien connu.</desc>
-    <category lang="fr">Série Policière</category>
-    <icon src="https://images.voomotion.be/Events/2025/10/03/30/2596436_A.jpg" />
+    <title lang="fr">New York Unité Spéciale</title>
+    <sub-title lang="fr">Témoin auriculaire</sub-title>
+    <desc lang="fr">Le cas d'une adolescente agressée mène à une découverte surprenante. Benson place toute sa confiance dans quelqu'un qu'elle a autrefois bien connu.</desc>
+    <category lang="fr">Série</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/4/15190438.jpg" />
+    <episode-num system="xmltv_ns">20.5.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226215500 +0100" stop="20261226224500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">New York Unité Spéciale (Corruption à tous les étages) S21 (16/20)</title>
-    <desc lang="fr">«Corruption à tous les étages»Kim, la soeur de Rollins, signale les pratiques d'un médecin, qui délivre des ordonnances d'analgésiques en contrepartie de relations sexuelles.</desc>
-    <category lang="fr">Série Policière</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/20/29/2758308_A.jpg" />
+    <title lang="fr">New York Unité Spéciale</title>
+    <sub-title lang="fr">Corruption à tous les étages</sub-title>
+    <desc lang="fr">Kim, la soeur de Rollins, signale les pratiques d'un médecin, qui délivre des ordonnances d'analgésiques en contrepartie de relations sexuelles.</desc>
+    <category lang="fr">Série</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/4/15190438.jpg" />
+    <episode-num system="xmltv_ns">20.15.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226224500 +0100" stop="20261226233400 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">New York Unité Spéciale (Danse, mensonges et vidéo) S21 (17/20)</title>
-    <desc lang="fr">«Danse, mensonges et vidéo»Une vidéo montrant une ballerine en plein ébats amoureux se retrouve sur un site spécialisé. N'ayant donné son accord, la jeune femme contacte les autorités.</desc>
-    <category lang="fr">Série Policière</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/27/41/2641866_A.jpg" />
+    <title lang="fr">New York Unité Spéciale</title>
+    <sub-title lang="fr">Danse, mensonges et vidéo</sub-title>
+    <desc lang="fr">Une vidéo montrant une ballerine en plein ébats amoureux se retrouve sur un site spécialisé. N'ayant donné son accord, la jeune femme contacte les autorités.</desc>
+    <category lang="fr">Série</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/4/4/15190449.jpg" />
+    <episode-num system="xmltv_ns">20.16.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261227045500 +0100" stop="20261227060500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie (Sid et Justin) S6 (n°5)</title>
@@ -1215,5 +1116,83 @@
     <desc lang="fr">En 2021, chaque Français a dépensé en moyenne 2500 euros pour des achats sur Internet. Le e-commerce est en pleine explosion, une aubaine pour Amazon, le N°1 mondial du secteur. Le géant américain a exceptionnellement ouvert ses portes. Une équipe a également enquêté sur une entreprise française qui a réussi à séduire des centaines de milliers d'utilisateurs en proposant la location de meubles, jouets et même vêtements. Mais face à ces grosses plateformes, les petits commerçants contre-attaquent. Notamment grâce à l'arrivée des casiers automatiques, qui permettent de faire des courses sans se rendre au supermarché. Enfin, pour acheter plus responsable, la tendance c'est l'occasion. Et pas seulement dans des enseignes low-cost. Les marques de luxe s'y mettent également et proposent des articles de seconde main à prix cassés.</desc>
     <category lang="fr">Mag Société</category>
     <icon src="https://images.voomotion.be/Events/2026/12/15/04/2372254_A.jpg" />
+  </programme>
+  <programme start="20261231050500 +0100" stop="20261231060000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Les mystères de l'amour (Rentrée mouvementée) S29 (n°19)</title>
+    <desc lang="fr">«Rentrée mouvementée»Laly et José profitent de leurs derniers moments de vacances en tête-à-tête. Mais le retour de vacances d'Ingrid et une visite inattendue viennent contrecarrer leurs plans.</desc>
+    <category lang="fr">Série</category>
+    <icon src="https://images.voomotion.be/Events/2025/11/24/13/2618402_A.jpg" />
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231065500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Les mystères de l'amour (Sous surveillance) S29 (n°20)</title>
+    <desc lang="fr">«Sous surveillance»Johanna rend visite à Fanny et Christian au studio d'enregistrement de Nashville. Une des employées du studio les surveille. Ingrid découvre qu'elle connaît son ravisseur.</desc>
+    <category lang="fr">Série</category>
+    <icon src="https://images.voomotion.be/Events/2025/11/24/13/2618402_A.jpg" />
+  </programme>
+  <programme start="20261231065500 +0100" stop="20261231083500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Noël dans le Grand Nord</title>
+    <desc lang="fr">Une jeune femme championne de course de chiens de traineau s'aligne sur une course mythique. Alors que l'un de ses chiens est blessé, elle affronte le grand rival de son père.</desc>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.voomotion.be/Events/2026/11/09/08/2755804_A.jpg" />
+  </programme>
+  <programme start="20261231083500 +0100" stop="20261231101500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Un cadeau royal pour Noël</title>
+    <desc lang="fr">Un prince solitaire offre un corgi à sa mère pour se faire pardonner ses absences et fait ainsi la connaissance d'une jeune et belle éducatrice canine.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2025/11/24/39/2621509_A.jpg" />
+  </programme>
+  <programme start="20261231101500 +0100" stop="20261231115500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Un Noël presque royal !</title>
+    <desc lang="fr">Une journaliste people doit interviewer un comte, que personne n'a vu depuis qu'il est adolescent, afin que son patron accepte de l'augmenter.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2026/11/19/12/2758262_A.jpg" />
+  </programme>
+  <programme start="20261231115500 +0100" stop="20261231134000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Un Noël so British</title>
+    <desc lang="fr">A Noël, une personal shopper londonienne rencontre un Américain installé depuis peu dans la capitale et qui vient d'acheter une carte cadeau pour sa petite amie.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2025/10/16/28/2601836_A.jpg" />
+  </programme>
+  <programme start="20261231134000 +0100" stop="20261231134500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20261231134500 +0100" stop="20261231152000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Le grand bêtisier</title>
+    <desc lang="fr">Du parquet de "Danse avec les stars" aux plateaux d'info, en passant par le tournage de "Léo Mattéï", les images les plus drôles sont rassemblées dans ce "Grand Bêtisier".</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/04/32/2761444_A.jpg" />
+  </programme>
+  <programme start="20261231152000 +0100" stop="20261231165500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Le grand bêtisier de l'été</title>
+    <desc lang="fr">Un concentré hilarant du meilleur de la télévision et d'internet de ces derniers mois. Au programme : détente et bonne humeur avec les meilleurs fous rires de la saison.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2025/12/31/38/2647476_A.jpg" />
+  </programme>
+  <programme start="20261231165500 +0100" stop="20261231183500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Le grand bêtisier</title>
+    <desc lang="fr">Au programme : des candidats de jeux TV complètement dingues, Stéphane Bern en galère dans "Fort Boyard", des séquences culte, les plus gros fous rires de l'année, les lapsus qui dérapent, des vannes hilarantes avec Dany Boon, Manu Payet, Jérôme Commandeur et Gilles Lellouche, et bien sûr, des boulettes de Noël inoubliables. A revoir également : le meilleur des réseaux sociaux; avec des enfants trop craquants, des animaux pas si bêtes et des influenceurs en difficulté, avec, au passage, quelques belles surprises.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/04/32/2761444_A.jpg" />
+  </programme>
+  <programme start="20261231183500 +0100" stop="20261231202500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Le big bêtisier S8</title>
+    <desc lang="fr">Rendez-vous pour une nouvelle édition placée sous le signe du rire et de la bonne humeur. Au programme : le bêtisier des animaux, toujours prêts à voler la vedette avec leurs facéties irrésistibles, les rois du bricolage, ces génies du DIY dont les projets ne se passent jamais comme prévu, les sales gosses du big bêtisier, le casting des pires chanteurs du web, de la graine d'imitateurs, mais aussi de futurs (ou pas) champions, dans la ligue des champions du big bêtisier. La famille Boulet fait également son grand retour, toujours accompagnée de sa dose de malchance. Sans oublier des chats à mourir de rire, des chutes mémorables et des idées de canulars à reproduire entre amis ou en famille.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/07/09/2646219_A.jpg" />
+  </programme>
+  <programme start="20261231202500 +0100" stop="20261231222500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Vincent Dedienne - Un soir de gala</title>
+    <desc lang="fr">Ce spectacle ressemble à la Louisiane et à l'Italie. Les personnages sont des jeunes, des vieux, des gentils-comme-tout, des "cinglés", des optimistes et des "foutus". Différents les uns des autres, ces personnages sont tous réunis pour "Un soir de gala" et ont un point commun. Ils sont tous joués par Vincent Dedienne, qui affirme qu'"après avoir fait le tour de mon nombril dans mon précédent spectacle, j'ai décidé de tourner un peu autour des vôtres... si ça chatouille, tant mieux". Une performance drôle, émouvante et humaine.</desc>
+    <category lang="fr">Evénement</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/10/37/2762987_A.jpg" />
+  </programme>
+  <programme start="20261231222500 +0100" stop="20270101000600 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Exister, définition : De l'infiniment grand à l'infiniment con</title>
+    <desc lang="fr">Yann Marguet s'attaque à la question sans laquelle toutes les autres ne se poseraient pas : exister, c'est quoi ? Définition. Parce que du plus petit détail dans la construction de chacun, tout est lié à une seule et même problématique : comment donner un sens à tout ça ? Avec le ton qui est le sien, celui de l'absurde cachant la profondeur des choses, celui du pathétique émouvant, celui des petits défauts qu'on tait, l'humoriste propose de faire un tour du côté de la vie, des postures, des combats, vains, superficiels ou utiles, des croyances, des stratégies, des pas de danses dans ce grand bal qui nous dépasse tous.</desc>
+    <category lang="fr">Evénement</category>
+    <icon src="https://images.voomotion.be/Events/2026/11/25/07/2759544_A.jpg" />
   </programme>
 </tv>

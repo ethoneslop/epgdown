@@ -4,230 +4,6 @@
     <display-name>TF1</display-name>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~f2b6de26acc4dc3e.png/480x480/quality/100/tf1.png" />
   </channel>
-  <programme start="20261221013500 +0100" stop="20261221045000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Programmes de la nuit</title>
-    <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
-    <category lang="fr">Programme indéterminé</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221045000 +0100" stop="20261221055500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">TFou</title>
-    <category lang="fr">Magazine jeunesse</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/9/15189930.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221055500 +0100" stop="20261221090000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Bonjour ! La Matinale TF1</title>
-    <desc lang="fr">"Bonjour ! La Matinale TF1" est le premier rendez-vous de la journée à l'antenne de TF1 du lundi au vendredi, présenté par Bruce Toussaint et sa bande chroniqueurs.</desc>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/6/9/15189967.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221090000 +0100" stop="20261221104500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">TFou</title>
-    <category lang="fr">Magazine jeunesse</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/9/15189930.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221104500 +0100" stop="20261221105000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221105000 +0100" stop="20261221115500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Les douze coups de midi</title>
-    <desc lang="fr">Chaque jour, quatre candidats s'affrontent pour empocher les 30 000 euros de la cagnotte et décrocher l'étoile mystérieuse et ses cadeaux. Seule condition, bien répondre aux questions de culture générale posées par Jean-Luc Reichmann.</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/4/9/15189947.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221115500 +0100" stop="20261221120000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221120000 +0100" stop="20261221125000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">JT 13h</title>
-    <desc lang="fr">L'actualité régionale, nationale et internationale décryptée chaque jour. Depuis près de 50 ans, le journal valorise les territoires français à travers des initiatives comme "Votre Plus Beau Marché" et "SOS Village".</desc>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/9/15189942.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221125000 +0100" stop="20261221125500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221125500 +0100" stop="20261221130000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Au coeur des Restos du coeur</title>
-    <desc lang="fr">Ce programme court montre l'étendue des actions des Restos du Cœur sur tout le territoire et le rôle des bénévoles sur le terrain.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/9/15369951.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221130000 +0100" stop="20261221130500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Météo</title>
-    <category lang="fr">Météo</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/9/15189938.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221130500 +0100" stop="20261221143500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Moi, moche et méchant</title>
-    <desc lang="fr">Tapi dans son horrible demeure, un méchant prépare le plus gros casse de tous les temps. Jusqu'à ce que trois charmantes orphelines débarquent dans sa vie.</desc>
-    <category lang="fr">Film d'animation</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/2/16606297.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221143500 +0100" stop="20261221163000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Moi, moche et méchant 2</title>
-    <desc lang="fr">Avec l'aide de ses filles et des minions, Gru, en sa qualité d'ancien grand méchant, essaie de sauver le monde des griffes d'un nouveau criminel d'envergure.</desc>
-    <category lang="fr">Film d'animation</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/3/16606317.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221163000 +0100" stop="20261221173000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Star Academy, la quotidienne</title>
-    <desc lang="fr">La Quotidienne permettra de suivre les élèves au fil de leur semaine : cours, répétitions, évaluations, moments de vie et préparation du prochain prime. Chaque mercredi, après l'annonce des nommés par Mosimann, les téléspectateurs pourront soutenir leur candidat préféré en participant aux votes.</desc>
-    <category lang="fr">Téléréalité</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/9/16475915.jpg" />
-    <episode-num system="xmltv_ns">13.70.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221173000 +0100" stop="20261221181000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Ici tout commence</title>
-    <desc lang="fr">Léonard apporte une grande nouvelle à Ferdinand. Mel contamine Nils et Tony avec le virus de Noël. A l'approche de leur un an de mariage, Carla soupçonne Bérénice du pire.</desc>
-    <category lang="fr">Série dramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/6/9/15189963.jpg" />
-    <episode-num system="xmltv_ns">6.1592.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221181000 +0100" stop="20261221185500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Demain nous appartient</title>
-    <desc lang="fr">Soraya repère un détail qui remet tout en question. Samuel transforme le Secret Santa de l'hôpital en règlement de comptes. Fred élargit les horizons des lycéens.</desc>
-    <category lang="fr">Série dramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/8/9/15189980.jpg" />
-    <episode-num system="xmltv_ns">9.2360.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221185500 +0100" stop="20261221190000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Météo</title>
-    <desc lang="fr">Découvrez les prévisions météo du jour, la météo de demain ainsi que les bulletins météorologiques des prochains jours en France métropolitaine et en Corse.</desc>
-    <category lang="fr">Météo</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/9/15189938.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221190000 +0100" stop="20261221194500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">JT 20h</title>
-    <desc lang="fr">Le journal télévisé met en lumière de nombreux reportages, documentaires et duplex informant les Français sur les sujets sociétaux, environnementaux et économiques. La rédaction décrypte l'actualité française et internationale afin de proposer un condensé exhaustif de l'actualité.</desc>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/5/9/15189959.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221194500 +0100" stop="20261221195000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221195000 +0100" stop="20261221195500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Tirage du Loto</title>
-    <desc lang="fr">Découvrez les résultats du LOTO® trois fois par semaine. Les lundis, mercredis et samedis, vers 20h50, des animateurs renommés dévoilent les tirages officiels du jeu populaire.</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/0/15190057.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221195500 +0100" stop="20261221200000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Météo</title>
-    <category lang="fr">Météo</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/9/15189938.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221200000 +0100" stop="20261221201000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221201000 +0100" stop="20261221210000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Le Noël sans fin de la famille Berger</title>
-    <desc lang="fr">Un homme qui accueille ses enfants pour la première fois depuis deux ans à l'occasion des fêtes de Noël voit le séjour prendre une tournure des plus inattendues.</desc>
-    <category lang="fr">Téléfilm humoristique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/9/16806917.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221210000 +0100" stop="20261221220500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Le Noël sans fin de la famille Berger</title>
-    <desc lang="fr">Alors qu'il accueille ses enfants pour la première fois depuis deux ans à l'occasion des fêtes de Noël, un homme voit le séjour de ces derniers prendre une tournure inattendue.</desc>
-    <category lang="fr">Téléfilm humoristique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/9/16806917.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261221220500 +0100" stop="20261221230000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Le Noël de Monsieur Hubert</title>
-    <desc lang="fr">La vie d'Hubert, un vieil acariâtre qui déteste Noël, est bouleversée quand il est forcé de cohabiter avec Nora, une mère célibataire, et son fils.</desc>
-    <category lang="fr">Téléfilm humoristique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/7/16779797.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
   <programme start="20261221230000 +0100" stop="20261222001000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Le Noël de Monsieur Hubert</title>
     <desc lang="fr">Dans le joli village alsacien de Hochpfeiferheim, à l'approche des fêtes, Nora et son fils parviendront-il à adoucir le caractère acariâtre de Hubert ?</desc>
@@ -1108,139 +884,223 @@
     <title lang="fr">Tirage de l'EuroMillions</title>
     <desc lang="fr">Découvrez les 5 numéros gagnants, les deux bonnes étoiles ainsi que le code gagnant de ce tirage du loto Euro Millions de la Française des Jeux. La carte EuroMillions va-t-elle livrer un gagnant du jackpot ?</desc>
     <category lang="fr">Jeu</category>
-    <icon src="https://images.voomotion.be/Events/2020/11/07/06/1675264_A.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/9/15189944.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261226001500 +0100" stop="20261226045000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Programmes de la nuit</title>
+    <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
+    <category lang="fr">Programme indéterminé</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226045000 +0100" stop="20261226104500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">TFou</title>
-    <desc lang="fr">Une émission jeunesse qui propose les meilleures séries de dessins animés du moment.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/12/04/2626053_A.jpg" />
+    <category lang="fr">Magazine jeunesse</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/9/15189930.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226104500 +0100" stop="20261226105000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
     <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <category lang="fr">Magazine de l'art de vivre</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226105000 +0100" stop="20261226115000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Les douze coups de midi</title>
     <desc lang="fr">Chaque jour, quatre candidats s'affrontent pour empocher les 30 000 euros de la cagnotte et décrocher l'étoile mystérieuse et ses cadeaux. Seule condition, bien répondre aux questions de culture générale posées par Jean-Luc Reichmann.</desc>
     <category lang="fr">Jeu</category>
-    <icon src="https://images.voomotion.be/Events/2025/10/11/02/1726981_A.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/4/9/15189947.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226115000 +0100" stop="20261226115500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
     <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <category lang="fr">Magazine de l'art de vivre</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226115500 +0100" stop="20261226120000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Météo</title>
-    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
     <category lang="fr">Météo</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/9/15189938.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226120000 +0100" stop="20261226124000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">JT 13h (La Une)</title>
-    <desc lang="fr">Tous les jours, à 13h, la rédaction propose un point sur l'actualité. Les informations nationales et internationales sont passées à la loupe et mises en perspective.</desc>
-    <category lang="fr">Infos</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/05/2763894_A.jpg" />
+    <title lang="fr">JT 13h</title>
+    <category lang="fr">Journal</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/9/15189942.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226124000 +0100" stop="20261226135000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Grands reportages</title>
-    <desc lang="fr">Remplies de souvenirs d'enfance, de rires et de larmes, les maisons de famille ne sont pas des lieux comme les autres. Chaque pierre raconte l'histoire des ancêtres et les murs sont les témoins privilégiés des grands et petits événements. Elles tiennent une place à part dans nos vies. Près de 20 % des Français ont ainsi le projet de racheter la demeure de leur enfance. Pendant plusieurs mois, une équipe a suivi ces familles qui se battent pour les faire vivre ou qui doivent s'en séparer le coeur gros.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/04/30/29/2701237_A.jpg" />
+    <sub-title lang="fr">Maisons de famille : pour le meilleur et pour le pire</sub-title>
+    <desc lang="fr">Remplies de souvenirs d'enfance, de rires et de larmes, les maisons de famille ne sont pas des lieux comme les autres. Chaque pierre raconte l'histoire des ancêtres et les murs sont les témoins privilégiés des grands et petits événements. Pendant plusieurs mois, une équipe a suivi des familles qui se battent pour les faire vivre ou qui doivent s'en séparer le coeur gros.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/9/15201922.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226135000 +0100" stop="20261226151000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Grands reportages</title>
-    <desc lang="fr">Après Nice, Lille, Nantes ou Marseille, une équipe a arpenté les rues de Lyon la nuit, découvrant sous un autre angle la presqu'île et ses bouchons, la cuisine généreuse, le Vieux Lyon et ses rues pavées ou encore les collines de la Croix-Rousse. Tandis que la plupart des habitants rentrent chez eux, des noctambules partent braver l'obscurité pour travailler, créer ou réaliser leurs rêves car les grandes villes ne s'endorment jamais. Découverte de la face cachée de la capitale des Gaules, au clair de lune.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/11/51/2763693_A.jpg" />
+    <sub-title lang="fr">Lyon la mystérieuse</sub-title>
+    <desc lang="fr">Après Nice, Lille, Nantes ou Marseille, une équipe a arpenté les rues de Lyon la nuit, découvrant sous un autre angle la presqu'île et ses bouchons, la cuisine généreuse, le Vieux Lyon et ses rues pavées ou encore les collines de la Croix-Rousse. Découverte de la face cachée de la capitale des Gaules, au clair de lune.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/9/15201922.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226151000 +0100" stop="20261226161500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Les Docs du week-end</title>
-    <desc lang="fr">Avec ses illuminations, ses repas en famille, le sapin et les cadeaux, Noël est la fête préférée des Français. La plupart des commerces réalisent plus de 20 % de leur chiffre d'affaires en décembre. Pendant plusieurs semaines, une équipe a plongé dans les coulisses de ces temples du shopping. En première ligne, les grands magasins parisiens qui font tout pour émerveiller parents et enfants avec leurs vitrines. Mais décembre est aussi le mois où fleurissent les marchés de Noël. Le plus célèbre d'entre eux est celui de Strasbourg, avec environ 3 millions de visiteurs. C'est également la cohue chez Truffaut, l'enseigne numéro un en jardinage et décoration, qui mise tout sur son produit phare, le sapin. Enfin, certaines familles curieuses découvrent Noël ailleurs, comme à Londres, la destination préférée des Français pour passer les fêtes.</desc>
-    <category lang="fr">Mag Société</category>
-    <icon src="https://images.voomotion.be/Events/2023/07/06/19/1677338_A.jpg" />
+    <sub-title lang="fr">Marchés de Noël et grands magasins : dans les préparatifs du plus gros business de l'année</sub-title>
+    <desc lang="fr">Les grands magasins parisiens rivalisent d'imagination pour décorer leurs vitrines de Noël, transformées en une nuit par leurs équipes. Les marchés de Noël accueillent de nombreux visiteurs, dont celui de Strasbourg, le plus populaire. Les boutiques spécialisées et leurs décoration festives s'animent tandis que certaines familles, curieuses, découvrent la magie des commerces français à Londres.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/6/15201623.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226161500 +0100" stop="20261226170000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Star Academy, la quotidienne S14</title>
+    <title lang="fr">Star Academy, la quotidienne</title>
     <desc lang="fr">La Quotidienne permettra de suivre les élèves au fil de leur semaine : cours, répétitions, évaluations, moments de vie et préparation du prochain prime. Chaque mercredi, après l'annonce des nommés par Mosimann, les téléspectateurs pourront soutenir leur candidat préféré en participant aux votes.</desc>
-    <category lang="fr">Télé-Réalité</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/08/21/2755573_A.jpg" />
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/9/16475915.jpg" />
+    <episode-num system="xmltv_ns">13.75.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226170000 +0100" stop="20261226184500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">50mn Inside le mag</title>
+    <sub-title lang="fr">La rétro 2026</sub-title>
     <desc lang="fr">Rendez-vous avec Isabelle Ithurburu pour la rétro de l'année de 50' Inside.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2023/09/04/22/1677332_A.jpg" />
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/6/15201619.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226184500 +0100" stop="20261226185000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Entrepreneurs, nouvelle génération</title>
+    <sub-title lang="fr">Pierre-Alexis</sub-title>
     <desc lang="fr">Pierre-Alexis s'est lancé dans l'aventure entrepreneuriale avec audace. Focus sur son parcours inspirant et sa passion qui l'anime au quotidien dans son projet.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/09/04/19/2736800_A.jpg" />
+    <category lang="fr">Magazine d'information</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/16762539.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226185000 +0100" stop="20261226185500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
     <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <category lang="fr">Magazine de l'art de vivre</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226185500 +0100" stop="20261226190000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Météo</title>
     <desc lang="fr">Découvrez les prévisions météo du jour, la météo de demain ainsi que les bulletins météorologiques des prochains jours en France métropolitaine et en Corse.</desc>
     <category lang="fr">Météo</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/9/15189938.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226190000 +0100" stop="20261226194500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">JT 20h</title>
-    <desc lang="fr">Le journal télévisé présente les faits marquants et les événements essentiels de l'actualité nationale et internationale, tout en mettant en valeur l'actualité régionale.</desc>
-    <category lang="fr">Infos</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/15/03/2619411_A.jpg" />
+    <category lang="fr">Journal</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/5/9/15189959.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226194500 +0100" stop="20261226195000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Tirage du Loto</title>
     <desc lang="fr">Découvrez les résultats du LOTO® trois fois par semaine. Les lundis, mercredis et samedis, vers 20h50, des animateurs renommés vous dévoilent les tirages officiels du jeu populaire.</desc>
     <category lang="fr">Jeu</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/10/59/2626069_A.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/0/15190057.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226195000 +0100" stop="20261226195500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Entrepreneurs, nouvelle génération S1</title>
+    <title lang="fr">Entrepreneurs, nouvelle génération</title>
+    <sub-title lang="fr">Augustin et Jean-Chrysostome</sub-title>
     <desc lang="fr">Gros plan sur deux entrepreneurs nouvelle génération : Augustin et Jean-Chrysostome Dumont, dirigeants de L'escale Royale.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/09/04/19/2736800_A.jpg" />
+    <category lang="fr">Magazine d'information</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/16762539.jpg" />
+    <episode-num system="xmltv_ns">0.17.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226195500 +0100" stop="20261226200000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
     <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <category lang="fr">Magazine de l'art de vivre</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226200000 +0100" stop="20261226201000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Météo</title>
-    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
     <category lang="fr">Météo</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/9/15189938.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226201000 +0100" stop="20261226213000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Star Academy S14</title>
-    <desc lang="fr">Jeunes et ambitieux, les talents en herbe qui prennent part à cette quatorzième saison ont intégré le château de Dammarie-les-Lys, où un nouveau directeur les a accueillis, en la personne de Mosimann, gagnant de la saison 7. A ses côtés, une équipe de professeurs composée de Sofia Morgavi, Jonathan Jenvrin, Fanny Delaigue et Philippine Lavrey, nouvelle venue au sein du château. Vianney, quant à lui, succède à Ed Sheeran et Charlotte Cardin et se glisse dans la peau du parrain pour accompagner la promotion 2026. Accompagnés sur scène par des artistes français et internationaux, les élèves vont faire de leur mieux pour mettre en application chaque samedi, en direct, tout ce qui leur aura été enseigné dans la semaine.</desc>
-    <category lang="fr">Télé-Réalité</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/11/51/2763694_A.jpg" />
+    <title lang="fr">Star Academy</title>
+    <desc lang="fr">Jeunes et ambitieux, les talents en herbe qui prennent part à cette quatorzième saison ont intégré le château de Dammarie-les-Lys, où un nouveau directeur les a accueillis, en la personne de Mosimann, gagnant de la saison 7. A ses côtés, une équipe de professeurs composée de Sofia Morgavi, Jonathan Jenvrin, Fanny Delaigue et Philippine Lavrey, nouvelle venue au sein du château.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/3/16273326.jpg" />
+    <episode-num system="xmltv_ns">13.11.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226213000 +0100" stop="20261226224500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Star Academy S14</title>
+    <title lang="fr">Star Academy</title>
     <desc lang="fr">Direction le château de Dammarie-les-Lys, lieu emblématique de l'aventure Star Academy situé au sud de la capitale, pour suivre au quotifdien de jeunes et ambitieux talents en herbe qui s'apprêtent à vivre et suivre une formation dans laquelle rigueur et discipline permettent à chacun d'entre eux de développer leur sens artistique. Sur place, les cours sont dispensés par les meilleurs professeurs de chant, de danse et d'expression scénique.</desc>
-    <category lang="fr">Télé-Réalité</category>
-    <icon src="https://images.voomotion.be/Events/2026/10/16/33/2749848_A.jpg" />
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/3/16273326.jpg" />
+    <episode-num system="xmltv_ns">13.11.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261226224500 +0100" stop="20261226235500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Star Academy, retour au château S14</title>
-    <desc lang="fr">Une fois le rideau du prime baissé, les académiciens rentrent au château en bus en compagnie de Karima Charni, visage bien connu de la famille de la "Star Academy". Tandis que Karima recueille leurs premières réactions, Nikos et le corps professoral débriefent sur le plateau les performances des uns et des autres. Après la tension du direct, ce retour au château promet des moments riches en émotions, avec force confidences et déclarations sur le vif. La bonne humeur est également au programme de cette deuxième partie de soirée où les élèves pourront enfin faire retomber la pression après leur prestation hebdomadaire. Ils tirent profit de cette ambiance détendue afin d'analyser leurs performances respectives entre eux, à tête reposée.</desc>
-    <category lang="fr">Télé-Réalité</category>
-    <icon src="https://images.voomotion.be/Events/2026/10/16/33/2749848_A.jpg" />
+    <title lang="fr">Star Academy, retour au château</title>
+    <desc lang="fr">Une fois le rideau du prime baissé, les académiciens rentrent au château en bus en compagnie de Karima Charni, visage bien connu de la famille de la "Star Academy". Après la tension du direct, ce retour au château promet des moments riches en émotions, avec force confidences et déclarations sur le vif.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/0/16003002.jpg" />
+    <episode-num system="xmltv_ns">13.11.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261227045000 +0100" stop="20261227084000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">TFou</title>
@@ -1805,5 +1665,137 @@
     <desc lang="fr">La moitié de l'univers a été anéantie. Cinq années plus tard, les Avengers qui ont survécu s'unissent pour tenter de faire revenir les disparus.</desc>
     <category lang="fr">Fantastique</category>
     <icon src="https://images.voomotion.be/Events/2026/12/07/09/2762316_A.jpg" />
+  </programme>
+  <programme start="20261231045000 +0100" stop="20261231055500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">TFou</title>
+    <desc lang="fr">Une émission jeunesse qui propose les meilleures séries de dessins animés du moment.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/04/2626053_A.jpg" />
+  </programme>
+  <programme start="20261231055500 +0100" stop="20261231090000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Bonjour ! La Matinale TF1</title>
+    <desc lang="fr">"Bonjour ! La Matinale TF1" est le premier rendez-vous de la journée à l'antenne de TF1 du lundi au vendredi, présenté par Bruce Toussaint et sa bande chroniqueurs.</desc>
+    <category lang="fr">Magazine d'information</category>
+    <icon src="https://images.voomotion.be/Events/2026/10/16/10/2749844_A.jpg" />
+  </programme>
+  <programme start="20261231090000 +0100" stop="20261231104500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">TFou</title>
+    <desc lang="fr">Une émission jeunesse qui propose les meilleures séries de dessins animés du moment.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/04/2626053_A.jpg" />
+  </programme>
+  <programme start="20261231104500 +0100" stop="20261231105000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20261231105000 +0100" stop="20261231115500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Les douze coups de midi</title>
+    <desc lang="fr">Chaque jour, quatre candidats s'affrontent pour empocher les 30 000 euros de la cagnotte et décrocher l'étoile mystérieuse et ses cadeaux. Seule condition, bien répondre aux questions de culture générale posées par Jean-Luc Reichmann.</desc>
+    <category lang="fr">Jeu</category>
+    <icon src="https://images.voomotion.be/Events/2025/10/11/02/1726981_A.jpg" />
+  </programme>
+  <programme start="20261231115500 +0100" stop="20261231120000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231125000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">JT 13h (La Une)</title>
+    <desc lang="fr">L'actualité régionale, nationale et internationale décryptée chaque jour. Depuis près de 50 ans, le journal valorise les territoires français à travers des initiatives comme "Votre Plus Beau Marché" et "SOS Village".</desc>
+    <category lang="fr">Infos</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/05/2763894_A.jpg" />
+  </programme>
+  <programme start="20261231125000 +0100" stop="20261231125500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20261231125500 +0100" stop="20261231130000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Au coeur des Restos du coeur</title>
+    <desc lang="fr">Ce programme court montre l'étendue des actions des Restos du Coeur sur tout le territoire et le rôle des bénévoles sur le terrain.</desc>
+    <category lang="fr">Mag Société</category>
+    <icon src="https://images.voomotion.be/Events/2025/11/24/13/2619434_A.jpg" />
+  </programme>
+  <programme start="20261231130000 +0100" stop="20261231130500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Météo</title>
+    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
+    <category lang="fr">Météo</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+  </programme>
+  <programme start="20261231130500 +0100" stop="20261231150500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Paddington au Pérou</title>
+    <desc lang="fr">Paddington et la famille Brown vivent de folles aventures lorsqu'ils se lancent à la recherche de tante Lucy qui a disparu dans la jungle péruvienne.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2025/09/24/44/2558138_A.jpg" />
+  </programme>
+  <programme start="20261231150500 +0100" stop="20261231163000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Hôtel Transylvanie 4 : Changements monstres</title>
+    <desc lang="fr">Une nouvelle machine créée par Van Helsing se détraque, et les effets s'avèrent pour le moins inattendus. Drac doit rapidement trouver une solution.</desc>
+    <category lang="fr">Animation</category>
+    <icon src="https://images.voomotion.be/Events/2026/07/24/02/2725747_A.jpg" />
+  </programme>
+  <programme start="20261231163000 +0100" stop="20261231173000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Star Academy, la quotidienne S14</title>
+    <desc lang="fr">\"La Quotidienne\" sera l'occasion de revenir sur les moments forts de la journée des académiciens avec : débrief des prestations en direct, cours, évaluations, moments de vie... Sans oublier les évaluations tant redoutées du mardi ! Trois académiciens seront nommés et devront défendre leur place au sein de la \"Star Academy\" lors du prime du samedi soir : l'un sera sauvé par les téléspectateurs ; le deuxième par ses camarades ; le troisième quittera l'aventure.</desc>
+    <category lang="fr">Télé-Réalité</category>
+    <icon src="https://images.voomotion.be/Events/2026/11/08/21/2755573_A.jpg" />
+  </programme>
+  <programme start="20261231173000 +0100" stop="20261231181000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Ici tout commence S7 (n°1601)</title>
+    <desc lang="fr">Avec le couple de son frère, Léonard se lance dans une opération séduction. Pour les dernières heures de 2027, Bakary se lance un défi contre la montre.</desc>
+    <category lang="fr">Série Dramatique</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/12/08/2763722_A.jpg" />
+  </programme>
+  <programme start="20261231181000 +0100" stop="20261231185500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Demain nous appartient S10 (n°2369)</title>
+    <desc lang="fr">L'IA donne un nouvel élan aux recherches. Marianne et Léon voient leurs plans pour le réveillon contrariés. Les bonnes intentions de Philippine tournent à la catastrophe.</desc>
+    <category lang="fr">Série Dramatique</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/11/07/2763176_A.jpg" />
+  </programme>
+  <programme start="20261231185500 +0100" stop="20261231190000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Météo</title>
+    <desc lang="fr">Découvrez les prévisions météo du jour, la météo de demain ainsi que les bulletins météorologiques des prochains jours en France métropolitaine et en Corse.</desc>
+    <category lang="fr">Météo</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+  </programme>
+  <programme start="20261231190000 +0100" stop="20261231194500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">JT 20h</title>
+    <desc lang="fr">Le journal télévisé décrypte l'actualité française et internationale à travers de nombreux reportages, documentaires et duplex. La rédaction met en lumière les sujets sociétaux, environnementaux et économiques pour proposer un condensé exhaustif de l'information.</desc>
+    <category lang="fr">Infos</category>
+    <icon src="https://images.voomotion.be/Events/2026/11/15/03/2619411_A.jpg" />
+  </programme>
+  <programme start="20261231194500 +0100" stop="20261231195000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20261231195000 +0100" stop="20261231195500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Super Loto</title>
+    <desc lang="fr">Vérifiez si vous avez la combinaison heureuse...</desc>
+    <category lang="fr">Jeu</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/11/24/2621358_A.jpg" />
+  </programme>
+  <programme start="20261231195500 +0100" stop="20261231200000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Météo</title>
+    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
+    <category lang="fr">Météo</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231201000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20261231201000 +0100" stop="20261231231500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Le grand bêtisier</title>
+    <desc lang="fr">Pour clôturer l'année 2026 dans la bonne humeur, Anaïs Grangerac et Christophe Beaugrand réunissent une joyeuse galerie d'invités dans le grand bêtisier du 31. Au programme : les fous rires de l'année, les perles des jeux télévisés, des scènes inédites de séries et des surprises, le tout dans une ambiance festive. Invités pour l'occasion, Laurent Baffie, Christophe Willem, Evelyne Dhéliat, Adriana Karembeu et Messmer se prêtent au jeu des surprises et des fous rires. Mélanie Da Cruz, Chocoh, Yann Guillarme et Christophe Licata, participants de "Qui sera le plus nul ?", viennent eux aussi bousculer les habitudes du plateau. Trois enquêteurs de la prochaine saison de Mask Singer sont également de la partie : Michaël Youn, Constance Gay et Elodie Poux.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/16/50/2764754_A.jpg" />
   </programme>
 </tv>
