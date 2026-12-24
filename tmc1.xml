@@ -719,101 +719,389 @@
       <value>Tout public</value>
     </rating>
   </programme>
+  <programme start="20261227233200 +0100" stop="20261228044000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Programmes de la nuit</title>
+    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
+    <date>2027</date>
+    <category lang="fr">Programme indéterminé</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/9802677bfe9d48d3a8cfbadb2cd608e2/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
   <programme start="20261228044000 +0100" stop="20261228053500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Sous le soleil (Double mixte) S14 (8/16)</title>
-    <desc lang="fr">«Double mixte»Manuel poursuit son histoire passionnée et compliquée avec Camille, une star de la chanson. Un jour, Stan Lenoir, l'ex-petit ami de Camille, arrive à Saint-Tropez pour tenter de la reconquérir. Manon, qui travaille comme serveuse à la plage, est très discrète sur son passé. Elle raconte que ses parents sont morts dans un accident de voiture. Or, un jour, son père arrive sur son lieu de travail après l'avoir longuement recherchée... Manon avoue la vérité : entre onze et seize ans, elle était l'un des jeunes espoirs du tennis français. A seize ans, son coach a abusé d'elle. Manon a alors arrêté le tennis sans donner d'explication à son père, qu'elle a cessé de voir. Sarah et Renault poussent la jeune fille à affronter son ancien coach, à le poursuivre en justice et à rendre l'affaire publique.</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/12/08/2763723_A.jpg" />
+    <title lang="fr">Sous le soleil</title>
+    <sub-title lang="fr">Double mixte</sub-title>
+    <desc lang="fr">Manuel poursuit son histoire passionnée et compliquée avec Camille, une star de la chanson. Un jour, Stan Lenoir, l'ex-petit ami de Camille, arrive à Saint-Tropez pour tenter de la reconquérir. Manon, qui travaille comme serveuse à la plage, est très discrète sur son passé. Elle raconte que ses parents sont morts dans un accident de voiture. Or, un jour, son père arrive sur son lieu de travail après l'avoir longuement recherchée... Manon avoue la vérité : entre onze et seize ans, elle était l'un des jeunes espoirs du tennis français. A seize ans, son coach a abusé d'elle. Manon a alors arrêté le tennis sans donner d'explication à son père, qu'elle a cessé de voir. Sarah et Renault poussent la jeune fille à affronter son ancien coach, à le poursuivre en justice et à rendre l'affaire publique.</desc>
+    <credits>
+      <director>Christophe Salachas</director>
+      <actor>Bénédicte Delmas</actor>
+      <actor>Tonya Kinzinger</actor>
+      <actor>Junior Rondinaud</actor>
+      <actor>Roméo Sarfati</actor>
+      <actor>Sandra Lou</actor>
+      <actor>Marc-Antoine Alphonse</actor>
+      <actor>Stéphane Slima</actor>
+      <actor>Frédéric Deban</actor>
+      <actor>Sébastien Le Dorven</actor>
+      <actor>Gaëlle Gauthier</actor>
+      <actor>Laurent Moreau</actor>
+      <actor>Céline Bossu</actor>
+      <composer>Olivier Aussudre</composer>
+      <editor>Olivier Brémond</editor>
+      <editor>Pascal Breton</editor>
+      <guest>Brigitte Leclef</guest>
+      <guest>Société Française de Production</guest>
+    </credits>
+    <date>2008</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/eaaef44b61ea419a8b4f2acb475df589/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <episode-num system="xmltv_ns">13.7.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228053500 +0100" stop="20261228063000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Sous le soleil (Au coeur du passé) S14 (9/16)</title>
-    <desc lang="fr">«Au coeur du passé»Eva sort avec Patrick Saint-Val, au grand dam de Jessica. A l'insu de tous, Eva poursuit son enquête pour élucider les circonstances de la mort de sa mère.</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/12/08/2763723_A.jpg" />
+    <title lang="fr">Sous le soleil</title>
+    <sub-title lang="fr">Au coeur du passé</sub-title>
+    <desc lang="fr">Eva est devenue la petite amie de Patrick Saint-Val, au grand dam de Jessica qui n'apprécie guère sa personnalité. A l'insu de tous, Eva poursuit son enquête dans l'univers et l'entourage de Patrick pour élucider les circonstances de la mort de sa mère. Alors qu'elle touche au but et qu'elle hésite à commettre l'irréparable, Emilien, un ami de Patrick, découvre qu'elle est la fille de celle qu'ils ont assassinés des années plus tôt. Celle-ci avait été témoin d'une conversation compromettante. Patrick, qui ne fut que le complice passif de ce terrible meurtre, se résout malheureusement à ce que lui impose Emilien : supprimer Eva, comme ils ont supprimé sa mère. Ils la droguent et la séquestrent. Jessica, inquiète de ne plus avoir de nouvelles de sa demi-soeur, va voir Patrick.</desc>
+    <credits>
+      <director>Pascale Dallet</director>
+      <actor>Bénédicte Delmas</actor>
+      <actor>Tonya Kinzinger</actor>
+      <actor>Bernard Montiel</actor>
+      <actor>Eva Di Battista</actor>
+      <actor>Junior Rondinaud</actor>
+      <actor>Roméo Sarfati</actor>
+      <actor>Sandra Lou</actor>
+      <actor>Stéphane Slima</actor>
+      <composer>Olivier Aussudre</composer>
+      <composer>Max Braun</composer>
+      <composer>David Dahan</composer>
+      <editor>Pascal Breton</editor>
+      <editor>Olivier Brémond</editor>
+      <guest>Malika Ferdjoukh</guest>
+      <guest> Marathon</guest>
+      <guest>Société Française de Production</guest>
+      <guest> TF1</guest>
+    </credits>
+    <date>2008</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/eaaef44b61ea419a8b4f2acb475df589/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <episode-num system="xmltv_ns">13.8.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
+    </rating>
   </programme>
   <programme start="20261228063000 +0100" stop="20261228081000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Un Noël rock !</title>
-    <desc lang="fr">Une mère et sa fille, fâchées depuis des années, se retrouvent pour enregistrer un disque de Noël. Il va leur falloir beaucoup de magie pour se réconcilier.</desc>
+    <desc lang="fr">Ashlyn Rose et sa mère Bonnie, fâchées depuis dix ans, se retrouvent pour enregistrer un album de Noël après qu'une vidéo d'elles en train de chanter est devenue virale sur la Toile. Les vieilles rancoeurs les poussent à se disputer en permanence, au grand dam de Bret, le manager du groupe, de Smith, le producteur artistique, et de Riley, la fille d'Ashlyn, qui rêve d'une famille unie...</desc>
+    <credits>
+      <director>Max McGuire</director>
+      <actor>Beverley Mitchell</actor>
+      <actor>Catherine Mary Stewart</actor>
+      <actor>Michael Dickson</actor>
+      <actor>Risa Cohen</actor>
+      <actor>Kwaku Adu-Poku</actor>
+      <actor>Bukola Ayoka</actor>
+      <actor>David Pinard</actor>
+      <actor>Kelaiah Guiel</actor>
+      <actor>River Waterstone</actor>
+      <actor>Gordon Finley</actor>
+      <actor>Darcy Ryan</actor>
+      <actor>Desiree Skylar</actor>
+      <producer>Shane Boucher</producer>
+      <producer>Suzanne L. Berger</producer>
+      <producer>Hannah Pillemer</producer>
+      <producer>Fernando Szew</producer>
+      <producer>Megan Ellstrom</producer>
+      <composer>Adam Damelin</composer>
+      <guest>Paula Rahn</guest>
+    </credits>
+    <date>2019</date>
     <category lang="fr">Comédie</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/26/07/2759990_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ce4a35941c104a888efc5534e8367bc3/version/0/width/640/height/360" />
+    <country lang="fr">canadien</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228081000 +0100" stop="20261228095000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Sur la piste de Noël</title>
-    <desc lang="fr">Une journaliste est envoyée par son patron pour faire un reportage sur un film de Noël datant de 1955. Elle découvre un secret qui se révèle être une belle histoire d'amour.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/11/47/2643657_A.jpg" />
+    <desc lang="fr">Alli Blakeman, journaliste, est chargée de couvrir la projection d'un film de Noël datant de 1955 dans une petite ville du Nord. Au cours de son reportage, elle découvre un secret qui ne tarde pas à se transformer en belle histoire d'amour...</desc>
+    <credits>
+      <director>Robert Vaughn</director>
+      <actor>Holly Deveaux</actor>
+      <actor>Drew Seeley</actor>
+      <actor>Jill Frappier</actor>
+      <actor>Jennifer Gibson</actor>
+      <actor>Georgia Vaughn</actor>
+      <actor>Robin Dunne</actor>
+      <actor>Jackie Richardson</actor>
+      <actor>Pam Hyatt</actor>
+      <actor>Marcia Bennett</actor>
+      <actor>Patrick Rose</actor>
+      <actor>Tanisha Thammavongsa</actor>
+      <actor>Roy Lewis</actor>
+      <producer>Tiffany Swears</producer>
+      <producer>Pierre-Andre Rochat</producer>
+      <composer>Stacey Hersh</composer>
+      <guest>Sayer Roberts</guest>
+      <guest>Rickie Castaneda</guest>
+      <guest>Megan Hocking</guest>
+      <guest>Sarah Nicole Lang</guest>
+    </credits>
+    <date>2021</date>
+    <category lang="fr">Drame</category>
+    <country lang="fr">canadien</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228095000 +0100" stop="20261228113000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">A Christmas Spark</title>
-    <desc lang="fr">Depuis qu'elle a perdu son mari, une femme, qui n'a plus goût à la vie, a renoncé à retrouver l'amour. Mais le concours de Noël de sa ville change la donne.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/17/30/2648421_A.jpg" />
+    <desc lang="fr">Depuis qu'elle est veuve, Molly a perdu sa joie de vivre et renoncé à retrouver l'amour. A l'approche des fêtes de fin d'année, elle décide de rendre visite à sa fille. Ancienne professeur de théâtre, Molly décide, sans en avoir vraiment envie, d'assister au concours de Noël de la ville. Elle tombe sous le charme de Hank, le célibataire le plus convoité de la ville...</desc>
+    <credits>
+      <director>Rhonda Baraka</director>
+      <actor>Jane Seymour</actor>
+      <actor>Joe Lando</actor>
+      <actor>Sarah Smyth</actor>
+      <actor>Jason Tremblay</actor>
+      <actor>Frances Flanagan</actor>
+      <actor>Adil Zaidi</actor>
+      <actor>Jaxon Jensen</actor>
+      <actor>Tosca Baggoo</actor>
+      <actor>Shawna Clarke</actor>
+      <actor>Sophia Biling</actor>
+      <actor>Susan Hanson</actor>
+      <actor>Shanique H. Brown</actor>
+      <producer>Toni Braxton</producer>
+      <producer>Stephen Bulka</producer>
+      <producer>Jamie Goehring</producer>
+      <producer>Shawn Williamson</producer>
+      <composer>Brent Belke</composer>
+      <guest>Eirene Donohue</guest>
+      <guest>Koraleen Jarvis</guest>
+    </credits>
+    <date>2022</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/4a79ace800294b67b67fd4bf0969b26e/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228113000 +0100" stop="20261228131500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Noël sous les flocons</title>
-    <desc lang="fr">Venue promouvoir une collection dans le village où elle a grandi, une créatrice de mode ne peut pas cacher son émotion lorsqu'elle y retrouve son amour de jeunesse.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/13/14/2756978_A.jpg" />
+    <desc lang="fr">Emily Winters est une créatrice de mode new-yorkaise, qui s'apprête à lancer une collection inspirée de l'univers du Far West et de l'équitation, en hommage à ses racines dans le Montana. Pour la promouvoir, sa patronne exige qu'elle collabore avec deux influenceurs très médiatisés : Travis et Laura Gunner, un frère et une soeur célèbres pour leurs exploits en ski-joëring. Le destin ramène alors Emily à Bozeman, sa ville natale, où se déroule une grande compétition de ski-joëring. Une collaboration qui mènera à des retrouvailles avec sa mère, mais également avec Jake Hollis, son amour de jeunesse. Emily doit alors jongler entre ses ambitions professionnelles et les émotions que ce retour aux sources réveille en elle...</desc>
+    <credits>
+      <director>Max McGuire</director>
+      <actor>Natalie Hall</actor>
+      <actor>Joey Scarpellino</actor>
+      <actor>Liv Nelson</actor>
+      <actor>Susan Hamann</actor>
+      <actor>Frederick Roy</actor>
+      <actor>Maxine Denis</actor>
+      <actor>Alison Brooks</actor>
+      <actor>Brittany Drisdelle</actor>
+      <actor>Bruno Jacques</actor>
+      <actor>Kreg Weiss</actor>
+      <actor>Russell Yuen</actor>
+      <producer>Tom Berry</producer>
+      <producer>Lex Emanuel</producer>
+      <producer>Sebastian Battro</producer>
+      <producer>Oliver De Caigny</producer>
+      <producer>Maura Dunbar</producer>
+      <producer>Andrew C. Erin</producer>
+      <producer>Shannon Minogue</producer>
+      <guest>Keith Hemstreet</guest>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/f095b730edf644f0a07ee6c5cbd7a770/version/0/width/640/height/360" />
+    <country lang="fr">canadien</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228131500 +0100" stop="20261228132000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/da43a5e18740479a81fb97be5e619b8c/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228132000 +0100" stop="20261228145500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le big bêtisier</title>
+    <sub-title lang="fr">Le big bêtisier de Noël</sub-title>
     <desc lang="fr">Rendez-vous incontournable de la fin d'année ce "Big Bêtisier de Noël" offre une sélection de séquences encore plus déjanté que les années précédentes.</desc>
+    <date>2026</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/07/09/2646219_A.jpg" />
+    <category lang="fr">Humour</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/d2d85c6cfcb34030a66480297c266066/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228145500 +0100" stop="20261228163000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le grand bêtisier</title>
-    <desc lang="fr">En cette soirée de fête, retour sur le meilleur des dérapages de la télévision, les plus grands moments de solitude des célébrités et les images les plus folles du web pour un rendez-vous où l'imprévu est roi. Gilles Lellouche aux prises avec la langue de Shakespeare, Cyril Féraud qui perd son français ou encore Kad Merad, victime d'une vanne capillaire à lui faire perdre la boule sont parmi les séquences les plus insolites de cette compilation. Découverte également des coulisses des séries "Ici tout commence", "Plus belle la vie" et "La Stagiaire".</desc>
+    <desc lang="fr">En cette soirée de fête, retour sur le meilleur des dérapages de la télévision, les plus grands moments de solitude des célébrités et les images les plus folles du web pour un rendez-vous où l'imprévu est roi. Découverte également des coulisses des séries "Ici tout commence", "Plus belle la vie" et "La Stagiaire".</desc>
+    <date>2026</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/06/28/2621606_A.jpg" />
+    <category lang="fr">Humour</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/4dfd02fe44fd410d86673c47e4875600/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228163000 +0100" stop="20261228181000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le big bêtisier S8</title>
-    <desc lang="fr">Rendez-vous pour une nouvelle édition placée sous le signe du rire et de la bonne humeur. Au programme : le bêtisier des animaux, toujours prêts à voler la vedette avec leurs facéties irrésistibles, les rois du bricolage, ces génies du DIY dont les projets ne se passent jamais comme prévu, les sales gosses du big bêtisier, le casting des pires chanteurs du web, de la graine d'imitateurs, mais aussi de futurs (ou pas) champions, dans la ligue des champions du big bêtisier. La famille Boulet fait également son grand retour, toujours accompagnée de sa dose de malchance. Sans oublier des chats à mourir de rire, des chutes mémorables et des idées de canulars à reproduire entre amis ou en famille.</desc>
+    <title lang="fr">Le big bêtisier</title>
+    <desc lang="fr">Au programme de ce big bêtisier : le bêtisier des animaux, les rois du bricolage, les sales gosses du big bêtisier, le casting des pires chanteurs du web, de la graine d'imitateurs, mais aussi de futurs (ou pas) champions. La famille Boulet fait également son grand retour, sans oublier des chats à mourir de rire, des chutes mémorables et des idées de canulars à reproduire.</desc>
+    <date>2025</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/07/09/2646219_A.jpg" />
+    <category lang="fr">Humour</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/d2d85c6cfcb34030a66480297c266066/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228181000 +0100" stop="20261228181500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/da43a5e18740479a81fb97be5e619b8c/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228181500 +0100" stop="20261228191000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Quotidien, première partie S11</title>
+    <title lang="fr">Quotidien, première partie</title>
     <desc lang="fr">Une grande session d'information qui mêle humour et impertinence. Politique française et internationale, médias, culture, sport : tous les sujets sont passés en revue. A chaque émission, l'équipe a carte blanche pour traiter l'actualité à sa façon.</desc>
+    <credits>
+      <presenter>Yann Barthès</presenter>
+    </credits>
+    <date>2026</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/03/06/2759541_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7aa0e6b809284f39abf2091185d1a7a9/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228191000 +0100" stop="20261228194500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Quotidien, deuxième partie S11</title>
-    <desc lang="fr">Yann Barthès et son équipe vous proposent un rendez-vous incontournable mêlant information, culture, sport et humour. Cette émission dynamique offre un panorama complet de l'actualité, abordant des sujets variés avec un ton à la fois sérieux et léger. Un moment de divertissement intelligent pour rester informé tout en se détendant.</desc>
+    <title lang="fr">Quotidien, deuxième partie</title>
+    <desc lang="fr">Dans cette deuxième partie, Yann Barthès et toute son équipe reviennent sur l'actualité et la présentent souvent de manière impertinente et drôle.</desc>
+    <credits>
+      <presenter>Yann Barthès</presenter>
+    </credits>
+    <date>2026</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/03/06/2759541_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7aa0e6b809284f39abf2091185d1a7a9/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228194500 +0100" stop="20261228202500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Quotidien S11</title>
-    <desc lang="fr">Une grande session d'information qui mêle humour et impertinence. Politique française et internationale, médias, culture, sport : tous les sujets sont passés en revue par Yann Barthès et son équipe de journalistes et de chroniqueurs. A chaque émission, l'équipe a carte blanche pour traiter l'actualité à sa façon : rencontre avec des stars internationales, invités en rapport avec l'actualité, reportages en France ou à l'étranger, analyses et lives plein d'humour, tout ce qui fait le succès de l'émission.</desc>
+    <title lang="fr">Quotidien</title>
+    <desc lang="fr">Une grande session d'information qui mêle humour et impertinence. Politique française et internationale, médias, culture, sport : tous les sujets sont passés en revue. A chaque émission, l'équipe a carte blanche pour traiter l'actualité à sa façon.</desc>
+    <credits>
+      <presenter>Yann Barthès</presenter>
+    </credits>
+    <date>2026</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/01/2763833_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7aa0e6b809284f39abf2091185d1a7a9/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228202500 +0100" stop="20261228223500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Red One</title>
-    <desc lang="fr">Le chef de la sécurité du pôle Nord doit s'associer avec un chasseur de primes roublard pour retrouver le Père Noël qui a été kidnappé à quelques jours des fêtes.</desc>
-    <category lang="fr">Action/Aventures</category>
-    <icon src="https://images.voomotion.be/Events/2025/11/26/38/2636927_A.jpg" />
+    <desc lang="fr">A quelques jours des fêtes de fin d'année, le Père Noël dirige avec poigne les opérations de fabrication et de distribution de cadeaux depuis son QG situé dans le pôle Nord. Malheureusement, les préparatifs sont mis à l'arrêt lorsque l'homme en rouge est kidnappé par Gryla, une sorcière démoniaque. Callum Drift, le chef de la sécurité du pôle Nord, doit s'associer avec le chasseur de primes le plus célèbre et roublard du monde, Jack O'Malley, pour retrouver le Père Noël...</desc>
+    <credits>
+      <director>Jake Kasdan</director>
+      <actor>Dwayne Johnson</actor>
+      <actor>Chris Evans</actor>
+      <actor>Lucy Liu</actor>
+      <actor>J.K. Simmons</actor>
+      <actor>Bonnie Hunt</actor>
+      <actor>Kristofer Hivju</actor>
+      <actor>Kiernan Shipka</actor>
+      <actor>Mary Elizabeth Ellis</actor>
+      <actor>Wesley Kimmel</actor>
+      <actor>Nick Kroll</actor>
+      <actor>Wyatt Hunt</actor>
+      <actor>Clayton Cooper</actor>
+      <guest>David Kruger</guest>
+      <guest>Alexandre Gillet</guest>
+      <guest>Laëtitia Godès</guest>
+      <guest>Jean Barney</guest>
+      <guest>Marie-Eve Dufresne</guest>
+      <guest>Boris Rehlinger</guest>
+      <guest>Camille Donda</guest>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Action</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/8255a738f7114d7d9612c0cda60227a7/version/0/width/640/height/360" />
+    <country lang="fr">canadien</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
+    </rating>
   </programme>
   <programme start="20261228223500 +0100" stop="20261229000900 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">90' Enquêtes S14</title>
-    <desc lang="fr">A Marseille, on le surnomme "le bataillon". Le corps d'élite des marins-pompiers a fêté ses 80 ans en 2019. Les équipes de l'émission ont partagé leur quotidien exceptionnel. Ils sont plus de 2400 hommes et femmes répartis dans 17 centres à travers toute la ville. Ces militaires appartiennent à la marine nationale. Chaque jour, 24h sur 24, ils assurent plus de 350 interventions, soit une toutes les 4 minutes. Ils sont en première ligne face aux drames du quotidien : accidents de la route, blessures graves, incendies, bagarres, ou excès en tout genre. Dans cette ville parfois violente, ils sont régulièrement amenés à secourir des blessés par balles. Ces marins-pompiers interviennent aussi bien sur terre qu'en mer, avec leur unité spécialisée dans les interventions aquatiques.</desc>
-    <category lang="fr">Mag Société</category>
-    <icon src="https://images.voomotion.be/Events/2024/04/11/07/1728180_A.jpg" />
+    <title lang="fr">90' Enquêtes</title>
+    <sub-title lang="fr">Immersion avec les marins-pompiers de Marseille</sub-title>
+    <desc lang="fr">A Marseille, on le surnomme "le bataillon". Le corps d'élite des marins-pompiers a fêté ses 80 ans en 2019. Les équipes de l'émission ont partagé leur quotidien. Ils sont plus de 2400 hommes et femmes répartis dans 17 centres à travers toute la ville. Ces militaires appartiennent à la marine nationale.</desc>
+    <credits>
+      <presenter>Tatiana Silva</presenter>
+    </credits>
+    <date>2019</date>
+    <category lang="fr">Société</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/4aae9ce70d314e90a12b1ca4a20bcdfb/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229044000 +0100" stop="20261229053500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Sous le soleil (Au coeur du passé) S14 (9/16)</title>

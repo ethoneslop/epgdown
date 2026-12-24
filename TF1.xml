@@ -266,6 +266,7 @@
   </programme>
   <programme start="20261224090000 +0100" stop="20261224104500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">TFou</title>
+    <desc lang="fr">Après une tempête de neige, Charlie et la Pat' Patrouille aident le père Noël au pôle Nord.</desc>
     <category lang="fr">Magazine jeunesse</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/9/15189930.jpg" />
     <rating system="CSA">
@@ -1087,155 +1088,534 @@
       <value>Tout public</value>
     </rating>
   </programme>
+  <programme start="20261228002000 +0100" stop="20261228045000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Programmes de la nuit</title>
+    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
+    <date>2026</date>
+    <category lang="fr">Programme indéterminé</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/989c3b1cefc748208256562a3237aa24/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
   <programme start="20261228045000 +0100" stop="20261228055500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">TFou</title>
     <desc lang="fr">Une émission jeunesse qui propose les meilleures séries de dessins animés du moment.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/12/04/2626053_A.jpg" />
+    <date>2026</date>
+    <category lang="fr">Jeunesse</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a36a167c596b45dd9be76649d0ee1a0a/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228055500 +0100" stop="20261228090000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Bonjour ! La Matinale TF1</title>
-    <desc lang="fr">"Bonjour ! La Matinale TF1" est le premier rendez-vous de la journée à l'antenne de TF1 du lundi au vendredi, présenté par Bruce Toussaint et sa bande chroniqueurs.</desc>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="https://images.voomotion.be/Events/2026/10/16/10/2749844_A.jpg" />
+    <desc lang="fr">"Bonjour ! La Matinale TF1" est le premier rendez-vous d'information de la journée. Bruce Toussaint fait aussi intervenir les correspondants en direct en région.</desc>
+    <credits>
+      <presenter>Maud Descamps</presenter>
+      <guest>Adrien Gindre</guest>
+      <guest>Alba Ventura</guest>
+      <guest>Anaïs Grangerac</guest>
+      <guest>Ange Noiret</guest>
+      <guest>Candice Mahout</guest>
+      <guest>Christophe Beaugrand</guest>
+      <guest>Garance Pardigon</guest>
+      <guest>Jean-Marc Sène</guest>
+      <guest>Karim Bennani</guest>
+      <guest>Laetitia Barlerin</guest>
+      <guest>Maud Descamps</guest>
+      <guest>Monique Younès</guest>
+      <guest>Pierre Berghof</guest>
+      <guest>Stefan Etcheverry</guest>
+      <guest>Vincent Valinducq</guest>
+      <guest>Elizabeth Martichoux</guest>
+      <guest>Karima Charni</guest>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Information</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/f8ccce6ec38140a698b0522e7fd30fec/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228090000 +0100" stop="20261228104500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">TFou</title>
     <desc lang="fr">Une émission jeunesse qui propose les meilleures séries de dessins animés du moment.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/12/04/2626053_A.jpg" />
+    <date>2026</date>
+    <category lang="fr">Jeunesse</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a36a167c596b45dd9be76649d0ee1a0a/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228104500 +0100" stop="20261228105000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ee899fb3a03e4d6ea5f0e61b995de118/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228105000 +0100" stop="20261228115500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Les douze coups de midi</title>
-    <desc lang="fr">Chaque jour, quatre candidats s'affrontent pour empocher les 30 000 euros de la cagnotte et décrocher l'étoile mystérieuse et ses cadeaux. Seule condition, bien répondre aux questions de culture générale posées par Jean-Luc Reichmann.</desc>
+    <desc lang="fr">Emission du 28 décembre 2026 - Chaque jour, quatre candidats s'affrontent pour empocher les 30 000 euros de la cagnotte et décrocher l'étoile mystérieuse et ses cadeaux. Seule condition, bien répondre aux questions de culture générale posées par...</desc>
+    <credits>
+      <presenter>Jean-Luc Reichmann</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Divertissement</category>
     <category lang="fr">Jeu</category>
-    <icon src="https://images.voomotion.be/Events/2025/10/11/02/1726981_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/de91aa2bbf0e44ae9469c2e797ff668a/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228115500 +0100" stop="20261228120000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ee899fb3a03e4d6ea5f0e61b995de118/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228120000 +0100" stop="20261228125000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">JT 13h (La Une)</title>
-    <desc lang="fr">Actualité régionale, nationale et internationale du jour. Depuis près de 50 ans, le journal met en valeur les régions à travers des initiatives comme "Votre Plus Beau Marché" et "SOS Village".</desc>
-    <category lang="fr">Infos</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/05/2763894_A.jpg" />
+    <title lang="fr">JT 13h</title>
+    <desc lang="fr">Retrouvez en replay l'émission " JT 13h Semaine " du lundi 28 décembre 2026.</desc>
+    <credits>
+      <presenter>Marie-Sophie Lacarrau</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Information</category>
+    <category lang="fr">Journal</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/b04359b01c6f4101b80144c8c980f77c/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228125000 +0100" stop="20261228125500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ee899fb3a03e4d6ea5f0e61b995de118/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228125500 +0100" stop="20261228130000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Au coeur des Restos du coeur</title>
-    <desc lang="fr">Ce programme court montre l'étendue des actions des Restos du Coeur sur tout le territoire et le rôle des bénévoles sur le terrain.</desc>
-    <category lang="fr">Mag Société</category>
-    <icon src="https://images.voomotion.be/Events/2025/11/24/13/2619434_A.jpg" />
+    <desc lang="fr">Pour lutter contre la précarité, Les Restos du Coeur agissent sur tous les fronts. Ce rendez-vous brosse les portraits de bénévoles et de bénéficiaires.</desc>
+    <date>2026</date>
+    <category lang="fr">Société</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/63f027697e69461eac584aeda017dfa2/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228130000 +0100" stop="20261228130500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Météo</title>
-    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
+    <desc lang="fr">Météo du lundi 28 décembre 2026 à 13h50 sur TF1 présentée par Tatiana Silva ou Evelyne Dheliat. Consultez sans plus attendre les prévisions météorologiques du lundi 28 décembre 2026 à 13h50 et découvrez les températures du jour, du lendemain et...</desc>
+    <date>2026</date>
+    <category lang="fr">Services</category>
     <category lang="fr">Météo</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/547b9b825fb64b4d87c2f0fa332f8f84/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228130500 +0100" stop="20261228142500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Love story à Noël</title>
-    <desc lang="fr">Engagé dans une belle idylle avec une célèbre chanteuse, un jeune homme discret s'inquiète pour l'avenir de cette relation en raison de l'exposition médiatique qu'il subit.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/13/00/2649782_A.jpg" />
+    <desc lang="fr">Bowyn, une célèbre chanteuse pop, s'apprête à sortir un album de Noël et affirme vouloir rester célibataire lorsqu'elle croise la route de Drew, un footballeur devenu fan d'elle grâce à sa nièce. L'entente est parfaite entre eux, mais Bowyn veut garder la relation secrète alors que Drew souffre de devoir mentir à sa famille et à ses amis. Puis un ancien compagnon de Bowyn décide de venir mettre son grain de sel en diffusant une conversation déformant les propos de la chanteuse. Alors que les médias épient ses moindres faits et gestes, Drew, qui vit depuis toujours dans l'ombre de son frère, doute sans cesse d'être à la hauteur de la star...</desc>
+    <credits>
+      <director>Michelle Ouellet</director>
+      <actor>Jessica Lord</actor>
+      <actor>Laith Wallschleger</actor>
+      <actor>David Pinard</actor>
+      <actor>Haley Kalil</actor>
+      <actor>Brian Sills</actor>
+      <actor>Jeannie Mai</actor>
+      <actor>Stacey Bernstein</actor>
+      <actor>Madeleine Cox</actor>
+      <actor>Dennis Andres</actor>
+      <actor>Carlisle J. Williams</actor>
+      <actor>Rob Stewart</actor>
+      <actor>Deepak Mathews</actor>
+      <producer>Jessica Reis</producer>
+      <producer>Stephanie Slack</producer>
+      <producer>Chet Fenster</producer>
+      <producer>Richard Foster</producer>
+      <composer>Steph Copeland</composer>
+      <guest>Eirene Donohue</guest>
+      <guest>Amir Kiani</guest>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/5a57960164774a1aa6cc9bb1a26f6226/version/0/width/640/height/360" />
+    <country lang="fr">américano-indien</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228142500 +0100" stop="20261228163000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">The Amazing Spider-Man</title>
-    <desc lang="fr">En enquêtant sur la disparition de ses parents, un adolescent est mordu par une araignée génétiquement modifiée. Il se retrouve doté de pouvoirs hors du commun.</desc>
+    <desc lang="fr">Peter Parker, un lycéen, n'a pas vu ses parents depuis son plus jeune âge. Le jour de leur disparition, ceux-ci l'ont confié à son oncle Ben et à sa tante May qui, depuis, se sont occupés de lui comme de leur propre fils. Peter, qui n'est guère apprécié de ses camarades, est secrètement amoureux de la belle Gwen, la fille d'un haut gradé de la police. Un jour, Peter trouve une mallette ayant appartenu à son père. Elle le guide sur la piste du docteur Curt Connors, l'ancien associé de son père, qui mène des recherches au sein des industries Oscorp. Peter s'introduit dans le laboratoire de Connors. La piqûre d'une araignée scelle bientôt son destin : Peter Parker devient Spider-Man. Ses étranges pouvoirs lui valent d'abord bien des déboires...</desc>
+    <credits>
+      <director>Marc Webb</director>
+      <actor>Andrew Garfield</actor>
+      <actor>Emma Stone</actor>
+      <actor>Rhys Ifans</actor>
+      <actor>Denis Leary</actor>
+      <actor>Martin Sheen</actor>
+      <actor>Sally Field</actor>
+      <actor>Irrfan Khan</actor>
+      <actor>Campbell Scott</actor>
+      <actor>Embeth Davidtz</actor>
+      <actor>Chris Zylka</actor>
+      <actor>Max Charles</actor>
+      <actor>Jake Keiffer</actor>
+      <guest>Donald Reignoux</guest>
+      <guest>Elisabeth Ventura</guest>
+      <guest>Christian Gonon</guest>
+      <guest>François Dunoyer</guest>
+      <guest>Richard Leblond</guest>
+      <guest>Catherine Davenier</guest>
+      <guest>Stéphane Fourreau</guest>
+    </credits>
+    <date>2012</date>
+    <category lang="fr">Science-fiction</category>
     <category lang="fr">Fantastique</category>
-    <icon src="https://images.voomotion.be/Events/2025/12/31/33/2655472_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/f9dd01d0b4b64da98606a3afe80fca37/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228163000 +0100" stop="20261228173000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Star Academy, la quotidienne S14</title>
-    <desc lang="fr">\"La Quotidienne\" sera l'occasion de revenir sur les moments forts de la journée des académiciens avec : débrief des prestations en direct, cours, évaluations, moments de vie... Sans oublier les évaluations tant redoutées du mardi ! Trois académiciens seront nommés et devront défendre leur place au sein de la \"Star Academy\" lors du prime du samedi soir : l'un sera sauvé par les téléspectateurs ; le deuxième par ses camarades ; le troisième quittera l'aventure.</desc>
-    <category lang="fr">Télé-Réalité</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/08/21/2755573_A.jpg" />
+    <title lang="fr">Star Academy, la quotidienne</title>
+    <desc lang="fr">Cette quotidienne propose de revenir sur les moments forts de la journée des académiciens avec un débrief des prestations en direct, des cours et des moments de vie, sans oublier les évaluations tant redoutées du mardi. Trois académiciens seront nommés et devront défendre leur place au sein de la "Star Academy" lors du prime du samedi soir. L'un d'eux quittera l'aventure.</desc>
+    <credits>
+      <presenter>Karima Charni</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Téléréalité</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/3457443da42148e09df66c0ac213d6ef/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228173000 +0100" stop="20261228181000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Ici tout commence S7 (n°1598)</title>
+    <title lang="fr">Ici tout commence</title>
     <desc lang="fr">Avec Billie, Ferdinand craint d'être asynchrone. Avec le BDE, Maya fait le recyclage de cadeaux pourris. De retour à Calvières, Inès remet Teyssier au goût du jour.</desc>
-    <category lang="fr">Série Dramatique</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/12/08/2763722_A.jpg" />
+    <credits>
+      <director>Céline Guerraz</director>
+      <director>Thierry Peythieu</director>
+      <director>Jérôme Navarro</director>
+      <director>Liam Engle</director>
+      <director>Laurent de Vismes</director>
+      <actor>Benjamin Baroche</actor>
+      <actor>Elsa Lunghini</actor>
+      <actor>Catherine Marchal</actor>
+      <actor>Azize Diabaté Abdoulaye</actor>
+      <actor>Catherine Davydzenka</actor>
+      <actor>Vanessa Demouy</actor>
+      <actor>Frédéric Diefenthal</actor>
+      <actor>Stéphane Blancafort</actor>
+      <producer>Sarah Farahmand</producer>
+      <guest>ITC Prod</guest>
+      <guest> TF1</guest>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/91affb7adae54419a4707dc006653623/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228181000 +0100" stop="20261228185500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Demain nous appartient S10 (n°2366)</title>
-    <desc lang="fr">Benny découvre de vieux secrets de famille. Daniel aide Maé à voir l'effet qu'elle fait aux autres. Adam propose une idée choc à Gloria pour leur couple.</desc>
-    <category lang="fr">Série Dramatique</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/11/07/2763176_A.jpg" />
+    <title lang="fr">Demain nous appartient</title>
+    <desc lang="fr">En fouillant dans les affaires de ses parents, Benny déterre de vieux secrets de famille. Grâce à Daniel, Maé ouvre les yeux sur les émois qu'elle suscite. Pour sauver son couple, Adam pense à une solution qui déstabilise Gloria...</desc>
+    <credits>
+      <director>Martin Day</director>
+      <director>Nicolas Herdt</director>
+      <director>Alexis Charrier</director>
+      <director>David Lanzmann</director>
+      <director>Yann Elmosnino</director>
+      <director>Sophie Vigneu</director>
+      <director>Dyna Gauzy</director>
+      <director>Marc Atgé</director>
+      <actor>Ingrid Chauvin</actor>
+      <actor>Alexandre Brasseur</actor>
+      <actor>Jennifer Lauret</actor>
+      <actor>Solène Hébert</actor>
+      <actor>Franck Monsigny</actor>
+      <actor>Xavier Deluc</actor>
+      <actor>Samy Gharbi</actor>
+      <actor>Emmanuel Moire</actor>
+      <actor>Charlotte Gaccio</actor>
+      <guest>Lise Barembaum</guest>
+      <guest> Telsète</guest>
+      <guest>TF1 Production</guest>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/5b727bfe9350438daad4ad6dc04e9a3b/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228185500 +0100" stop="20261228190000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Météo</title>
-    <desc lang="fr">Découvrez les prévisions météo du jour, la météo de demain ainsi que les bulletins météorologiques des prochains jours en France métropolitaine et en Corse.</desc>
+    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
+    <date>2026</date>
+    <category lang="fr">Services</category>
     <category lang="fr">Météo</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/547b9b825fb64b4d87c2f0fa332f8f84/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228190000 +0100" stop="20261228194500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">JT 20h</title>
-    <desc lang="fr">Le journal télévisé met en lumière de nombreux reportages, documentaires et duplex informant les Français sur les sujets sociétaux, environnementaux et économiques. La rédaction décrypte l'actualité française et internationale afin de proposer un condensé exhaustif de l'information quotidienne.</desc>
-    <category lang="fr">Infos</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/15/03/2619411_A.jpg" />
+    <desc lang="fr">" JT 20h Semaine " du lundi 28 décembre 2026 à 19h58. Grand rendez-vous de l'actualité, le " LE 20H " est le journal diffusé chaque jour en direct à 19h58 sur TF1. Présenté par Gilles Bouleau, Jean-Baptiste Boursier, Anne-Claire Coudray ou encore...</desc>
+    <credits>
+      <presenter>Gilles Bouleau</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Information</category>
+    <category lang="fr">Journal</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/662fc199d92943a386a04b6102f7c6ac/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228194500 +0100" stop="20261228195000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ee899fb3a03e4d6ea5f0e61b995de118/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228195000 +0100" stop="20261228195500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Tirage du Loto</title>
-    <desc lang="fr">Découvrez les résultats du LOTO® trois fois par semaine. Les lundis, mercredis et samedis, vers 20h50, des animateurs renommés dévoilent les tirages officiels du jeu populaire.</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/10/59/2626069_A.jpg" />
+    <desc lang="fr">Les derniers résultats des Loto. Tous les lundi, mercredi et samedi vers 20h35, Jean-Pierre Foucault, Elsa Fayer, Christophe Beaugrand, Karine Ferri ou Iris Mittenaere présentent les résultats des tirages officiels du Loto avec les cinq numéros gagnants ainsi que le numéro chance des derniers tirages.</desc>
+    <date>2026</date>
+    <category lang="fr">Services</category>
+    <category lang="fr">Loterie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/9e323bfc6b114d45ae48d16d889c31cc/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228195500 +0100" stop="20261228200000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Météo</title>
-    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
+    <desc lang="fr">Météo du lundi 28 décembre 2026 à 20h55 sur TF1 présentée par Tatiana Silva ou Evelyne Dheliat. Consultez sans plus attendre les prévisions météorologiques du lundi 28 décembre 2026 à 20h55 et découvrez les températures du jour, du lendemain et...</desc>
+    <date>2026</date>
+    <category lang="fr">Services</category>
     <category lang="fr">Météo</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/547b9b825fb64b4d87c2f0fa332f8f84/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228200000 +0100" stop="20261228201000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ee899fb3a03e4d6ea5f0e61b995de118/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228201000 +0100" stop="20261228210000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Joséphine, ange gardien (La guerre des papas) S22 (3/5)</title>
-    <desc lang="fr">«La guerre des papas»Une animatrice doit gérer les tensions entre son patron strict et un ex-baroudeur dans une base de loisirs, où la fille de ce dernier sème le trouble.</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2026/04/29/07/2465625_A.jpg" />
+    <title lang="fr">Joséphine, ange gardien</title>
+    <sub-title lang="fr">La guerre des papas</sub-title>
+    <desc lang="fr">Dans une base de loisirs chaotique, Joséphine, la nouvelle responsable des animations, se retrouve malgré elle au coeur d'une guerre de territoire entre Antoine, son patron rigide, et Guillaume, l'ex-aventurier et père de la rebelle Mila. Alors que Joséphine tente de maintenir la paix et de préparer la saison touristique, les conflits familiaux et les secrets du passé menacent de faire capoter sa mission...</desc>
+    <credits>
+      <director>Christophe Barraud</director>
+      <actor>Mimie Mathy</actor>
+      <actor>Bruno Debrandt</actor>
+      <actor>Jeremy Banster</actor>
+      <actor>Shirley Bousquet</actor>
+      <actor>Manon Giraud-Balasuriya</actor>
+      <actor>Lucas Barraud</actor>
+      <editor>Laurent Chouchan</editor>
+      <editor>Michel Lengliney</editor>
+      <editor>Philippe Niang</editor>
+      <guest>Elise Ayrault</guest>
+      <guest>Caroline Franc</guest>
+      <guest> TF1</guest>
+      <guest>DEMD Productions</guest>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/afaa84b2729348c886262c5dc6a30b9e/version/0/width/640/height/360" />
+    <country lang="fr">franco-belgo-suisse</country>
+    <episode-num system="xmltv_ns">21.2.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228210000 +0100" stop="20261228220500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Joséphine, ange gardien (La guerre des papas) S22 (3/5)</title>
-    <desc lang="fr">«La guerre des papas»Joséphine intervient au sein d'une famille recomposée dans laquelle un père décide de partir en guerre contre le nouveau compagnon de sa femme.</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2025/11/24/26/2621476_A.jpg" />
+    <title lang="fr">Joséphine, ange gardien</title>
+    <sub-title lang="fr">La guerre des papas</sub-title>
+    <desc lang="fr">Dans une base de loisirs chaotique, Joséphine, la nouvelle responsable des animations, se retrouve malgré elle au coeur d'une guerre de territoire entre Antoine, son patron rigide, et Guillaume, l'ex-aventurier et père de la rebelle Mila...</desc>
+    <credits>
+      <director>Christophe Barraud</director>
+      <actor>Mimie Mathy</actor>
+      <actor>Shirley Bousquet</actor>
+      <actor>Bruno Debrandt</actor>
+      <actor>Jeremy Banster</actor>
+      <actor>Manon Giraud-Balasuriya</actor>
+      <actor>Lucas Barraud</actor>
+      <editor>Laurent Chouchan</editor>
+      <editor>Michel Lengliney</editor>
+      <editor>Philippe Niang</editor>
+      <guest>Elise Ayrault</guest>
+      <guest>Caroline Franc</guest>
+      <guest> TF1</guest>
+      <guest>DEMD Productions</guest>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/afaa84b2729348c886262c5dc6a30b9e/version/0/width/640/height/360" />
+    <country lang="fr">franco-belgo-suisse</country>
+    <episode-num system="xmltv_ns">21.2.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228220500 +0100" stop="20261228225500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Joséphine, ange gardien (Chanter sa vie) S22 (1/5)</title>
-    <desc lang="fr">«Chanter sa vie»Alors que Joséphine débarque dans un très charmant centre de vacances, sa cliente est en mauvaise posture, dépassée par des adolescents dont elle a la charge.</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2026/04/29/45/2321830_A.jpg" />
+    <title lang="fr">Joséphine, ange gardien</title>
+    <sub-title lang="fr">Chanter sa vie</sub-title>
+    <desc lang="fr">Alors que Joséphine débarque dans un très charmant centre de vacances, sa cliente, Nora Lamy, est en mauvaise posture. Dépassée par ses ados, elle ne contrôle plus du tout sa colo et se fait marcher dessus. C'est à ce moment précis qu'une inspectrice du ministère débarque pour contrôler la bonne tenue du centre. Pire, l'inspectrice est accompagnée par un ancien ami de Nora, Gilles, qu'elle n'a pas vu depuis vingt ans, et avec qui elle était fâchée. Joséphine persuade Nora de rejoindre un concours de chorale pour révéler ses talents cachés. Elle rallie également Gilles pour les aider, réveillant des sentiments oubliés...</desc>
+    <credits>
+      <director>Stephan Kopecky</director>
+      <actor>Mimie Mathy</actor>
+      <actor>Vanessa Demouy</actor>
+      <actor>Franck Monsigny</actor>
+      <actor>Marie Le Cam</actor>
+      <actor>Bastiaan van Leeuwen</actor>
+      <actor>Etan Simon</actor>
+      <actor>Bénédicte-Lala Ernoult</actor>
+      <actor>Hugo Fabbri</actor>
+      <actor>Isabella Moutou</actor>
+      <editor>Laurent Chouchan</editor>
+      <editor>Michel Lengliney</editor>
+      <editor>Philippe Niang</editor>
+      <guest> TF1</guest>
+      <guest>DEMD Productions</guest>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/afaa84b2729348c886262c5dc6a30b9e/version/0/width/640/height/360" />
+    <country lang="fr">franco-belgo-suisse</country>
+    <episode-num system="xmltv_ns">21.0.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228225500 +0100" stop="20261228234500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Joséphine, ange gardien (Chanter sa vie) S22 (1/5)</title>
-    <desc lang="fr">«Chanter sa vie»Alors que Joséphine débarque dans un très charmant centre de vacances, sa cliente Nora Lamy est dépassée par ses ados, elle ne contrôle plus du tout sa colo.</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2026/01/30/21/2665676_A.jpg" />
+    <title lang="fr">Joséphine, ange gardien</title>
+    <sub-title lang="fr">Chanter sa vie</sub-title>
+    <desc lang="fr">Alors que Joséphine débarque dans un très charmant centre de vacances, sa cliente, Nora Lamy, est en mauvaise posture. Dépassée par ses ados, elle ne contrôle plus du tout sa colo et se fait marcher dessus. C'est à ce moment précis qu'une inspectrice du ministère débarque pour contrôler la bonne tenue du centre. Pire, l'inspectrice est accompagnée par un ancien ami de Nora, Gilles, qu'elle n'a pas vu depuis vingt ans, et avec qui elle était fâchée. Joséphine persuade Nora de rejoindre un concours de chorale pour révéler ses talents cachés. Elle rallie également Gilles pour les aider, réveillant des sentiments oubliés...</desc>
+    <credits>
+      <director>Stephan Kopecky</director>
+      <actor>Mimie Mathy</actor>
+      <actor>Vanessa Demouy</actor>
+      <actor>Franck Monsigny</actor>
+      <actor>Marie Le Cam</actor>
+      <actor>Bastiaan van Leeuwen</actor>
+      <actor>Etan Simon</actor>
+      <actor>Bénédicte-Lala Ernoult</actor>
+      <actor>Hugo Fabbri</actor>
+      <editor>Laurent Chouchan</editor>
+      <editor>Michel Lengliney</editor>
+      <editor>Philippe Niang</editor>
+      <guest> TF1</guest>
+      <guest>DEMD Productions</guest>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/afaa84b2729348c886262c5dc6a30b9e/version/0/width/640/height/360" />
+    <country lang="fr">franco-belgo-suisse</country>
+    <episode-num system="xmltv_ns">21.0.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229045000 +0100" stop="20261229055500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">TFou</title>
