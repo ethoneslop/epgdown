@@ -528,78 +528,110 @@
   <programme start="20261228000000 +0100" stop="20261228030000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">ONE Championship</title>
     <sub-title lang="fr">Les meilleurs combats, partie 2</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6b2ae12aee91eaea.jpeg/640x360/quality/80/one-championship.jpg" />
-    <previously-shown />
+    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/0/16839045.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228030000 +0100" stop="20261228060000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'année du Zuffa Boxing</title>
     <sub-title lang="fr">Partie 2</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~54bde98c7d0183d3.jpeg/640x360/quality/80/l-annee-du-zuffa-boxing.jpg" />
-    <previously-shown />
+    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228060000 +0100" stop="20261228070000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format Boxe</title>
     <sub-title lang="fr">Zuffa Boxing 12. Poids moyens : Denzel Bentley - Shane Mosley Jr</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6abd63b63427d7e8.jpeg/640x360/quality/80/format-boxe.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228070000 +0100" stop="20261228100000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'année du Zuffa Boxing</title>
     <sub-title lang="fr">Partie 3</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~54bde98c7d0183d3.jpeg/640x360/quality/80/l-annee-du-zuffa-boxing.jpg" />
-    <previously-shown />
+    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228100000 +0100" stop="20261228130000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">ONE Championship</title>
     <sub-title lang="fr">Les meilleurs combats, partie 1</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6b2ae12aee91eaea.jpeg/640x360/quality/80/one-championship.jpg" />
-    <previously-shown />
+    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/0/16839045.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228130000 +0100" stop="20261228160000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">ONE Championship</title>
     <sub-title lang="fr">Les meilleurs combats, partie 2</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6b2ae12aee91eaea.jpeg/640x360/quality/80/one-championship.jpg" />
-    <previously-shown />
+    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/0/16839045.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228160000 +0100" stop="20261228180000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : Ligue des champions par équipes</title>
-    <sub-title lang="fr">Paris Saint-Germain - Etoile Rouge de Belgrade. Ligue des champions par équipes. Finale.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~dd9b4949512c1e00.jpeg/640x360/quality/80/judo-ligue-des-champions-par-equipes.jpg" />
-    <previously-shown />
+    <title lang="fr">Judo : Ligue des champions par équipes | Paris Saint-Germain / Etoile Rouge de Belgrade</title>
+    <sub-title lang="fr">Champions League</sub-title>
+    <desc lang="fr">Le Paris Saint-Germain a remporté la finale de la Ligue des champions 2026 par équipes mixtes en s'imposant (4-3) face à l'Etoile Rouge de Belgrade, le 24 octobre au Dojo de Paris. Pour la troisième finale consécutive opposant les deux clubs, le PSG Judo, emmené par Joan-Benjamin Gaba, a décroché son troisième titre européen d'affilée dans le format mixte.</desc>
+    <category lang="fr">Arts martiaux</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228180000 +0100" stop="20261228190000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Baba Versus</title>
     <sub-title lang="fr">Patrick Habirora</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~648b9484db3b8118.jpeg/640x360/quality/80/baba-versus.jpg" />
-    <previously-shown />
+    <desc lang="fr">Découvrez l'interview sans filtre de Patrick Habirora, le prodige belge du MMA dans l'émission "Baba Versus". Surnommé "The Belgian Bomber" ou encore "Mugiwara", Patrick Habirora, invaincu en professionnel, se confie à Baba sur son ascension fulgurante.</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/3/16336373.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228190000 +0100" stop="20261228203000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Baba Versus</title>
     <sub-title lang="fr">Greg MMA</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~f93c0410c1a7e6f8.jpeg/640x360/quality/80/baba-versus.jpg" />
-    <previously-shown />
+    <desc lang="fr">Dans cet épisode de "Baba Versus", Greg MMA (47 ans) explique sa longévité dans la cage. Pionnier du MMA français, il détaille sa diète stricte, ses entraînements intenses et ses sparrings musclés face à la nouvelle génération, tout en revenant avec franchise et humour sur son parcours personnel.</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/3/16336373.jpg" />
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228203000 +0100" stop="20261228210000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261228210000 +0100" stop="20261229000000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'année du Zuffa Boxing</title>
     <sub-title lang="fr">Partie 1</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~54bde98c7d0183d3.jpeg/640x360/quality/80/l-annee-du-zuffa-boxing.jpg" />
-    <previously-shown />
+    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229000000 +0100" stop="20261229023000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
