@@ -4,113 +4,6 @@
     <display-name>RMC Sport Access</display-name>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~504383ed5d72c2ed.png/480x480/quality/100/rmc-sport-access-1.png" />
   </channel>
-  <programme start="20261223034500 +0100" stop="20261223044500 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 12. Poids moyens : Denzel Bentley - Shane Mosley Jr</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261223044500 +0100" stop="20261223054500 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 12. Poids lourds-légers : Chris Billam-Smith - Cheavon Clarke</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261223054500 +0100" stop="20261223060000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261223060000 +0100" stop="20261223070000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 6. Poids mi-lourds : Raphaël Monny - Suray Mahmutovic</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261223070000 +0100" stop="20261223093000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Kickboxing : ONE Friday Fights</title>
-    <desc lang="fr">L'Ecossais Nico Carrillo et le Franco-Thaïlandais Nabil Anane s'affrontent lors d'une revanche très attendue pour le titre mondial ONE Featherweight Muay Thai, au Lumpinee Stadium de Bangkok, en Thaïlande.</desc>
-    <category lang="fr">Boxe</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/8/15969808.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261223093000 +0100" stop="20261223123000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ | Brianna Ste-Marie / Aurelie Le Vern</title>
-    <sub-title lang="fr">Jitsu</sub-title>
-    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261223123000 +0100" stop="20261223130000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261223130000 +0100" stop="20261223153000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261223153000 +0100" stop="20261223180000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261223180000 +0100" stop="20261223203000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261223203000 +0100" stop="20261223210000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261223210000 +0100" stop="20261224000000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ | Brianna Ste-Marie / Aurelie Le Vern</title>
-    <sub-title lang="fr">Jitsu</sub-title>
-    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
   <programme start="20261224000000 +0100" stop="20261224030000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
     <sub-title lang="fr">Jitsu</sub-title>
@@ -293,7 +186,7 @@
     <title lang="fr">L'Or des tricolores</title>
     <desc lang="fr">Retour sur les titres décrochés par les judokas et judokates français, lors de cette année 2026.</desc>
     <category lang="fr">Documentaire sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/7/15187744.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/6/15187619.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -1042,5 +935,31 @@
     <category lang="fr">Sport</category>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6b2ae12aee91eaea.jpeg/640x360/quality/80/one-championship.jpg" />
     <previously-shown />
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102030000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">ONE Championship</title>
+    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,
+
+</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxBDoMgEADAv-y5ClgWqm_hssDSmko0LiZNmv69XOcwX4gkDAu8WjtkCSqotdKTZaycVxqOk0UGkW1M237loJDznaPjgvNsMfo4uWwcJms8acMFblBJ3n00erIffOguhVLbz24e4fcH.jpg" />
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxtDkAwDADQu_Q3pugWzrI_ndVHWIiSSMTdeQd4DwRWgQ6m89y188abOfEoWiSJM-f7Iaq56lr063ZFb0hiLcHKQG3bUHChshEt9Q06LlEGyCCxLv-IWN6O4P0A.jpg" />
+    <rating system="CSA">
+      <value>-16</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Moins16.svg/250px-Moins16.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20270102030000 +0100" stop="20270102031000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
+    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat innovante en forme de bol, "The Bowl".
+
+</desc>
+    <category lang="fr">Arts martiaux</category>
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/Dcw7DsMgDADQu3huAqaYfM7C4hjSRg1KFFOpUtW7l_UN7wsLa4YZnrWeOkcTzVb4kbUvOW3cnVdW7VT3XvbjnaIJARdkIZHp7m3miQKuIm5wLhH6EW5QWF9tROv8h0bbZGWpx9VsIPj9AQ.jpg" />
+    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxRDoMgDADQu_RbwaLg9Cz81FIdmWTGumSJ8e76DvBOmEgFRngfx6ZjtNHmQouoKZIy1dsuqrXqanj9_lK0IeCExJ55aLtGaPABZ2bXO5c8di-ooJB-nhGx-fcerhs.jpg" />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
+    </rating>
   </programme>
 </tv>
