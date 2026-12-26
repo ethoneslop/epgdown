@@ -4,158 +4,6 @@
     <display-name>TMC</display-name>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~b2c9618d914140d0.png/480x480/quality/100/tmc.png" />
   </channel>
-  <programme start="20261223231000 +0100" stop="20261224003200 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Harry Potter : aux origines de la magie</title>
-    <desc lang="fr">Retour sur l'histoire de la saga littéraire "Harry Potter", la désormais classiques suite de low fantasy de J.K. Rowling, dont le premier des 7 volumes est paru en 1997.</desc>
-    <category lang="fr">Documentaire culturel</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/3/16845323.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224003200 +0100" stop="20261224044000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Programmes de la nuit</title>
-    <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
-    <category lang="fr">Programme indéterminé</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224044000 +0100" stop="20261224053500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Sous le soleil</title>
-    <sub-title lang="fr">Le fan</sub-title>
-    <desc lang="fr">Manuel continue d'exercer son métier de professeur de philosophie et vit une histoire d'amour avec Camille, une star de la chanson. Il doit composer avec les paparazzi et avec ses élèves, qui sont au courant de sa relation avec la jeune femme...</desc>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/9/16248964.jpg" />
-    <episode-num system="xmltv_ns">13.5.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224053500 +0100" stop="20261224063000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Sous le soleil</title>
-    <sub-title lang="fr">Maman est folle</sub-title>
-    <desc lang="fr">Depuis sa rupture avec Mathias, Laure vit seule avec sa fille. Elle se renferme sur elle-même et refuse toutes les sorties que lui propose Jessica...</desc>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/9/16248964.jpg" />
-    <episode-num system="xmltv_ns">13.6.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224063000 +0100" stop="20261224081000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le train de Noël</title>
-    <desc lang="fr">Un journaliste cynique, monté à bord d'un train Washington-Los Angeles pour tenter de trouver l'inspiration pour écrire sur son père, retrouve un ancien amour.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/9/16463979.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224081000 +0100" stop="20261224095000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Coup de foudre à l'hôtel de Noël</title>
-    <desc lang="fr">Débordée de travail à l'approche de Noël, une directrice d'hôtel voit sa tâche encore se compliquer lorsque deux hommes se mettent simultanément à la courtiser.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/4/16431483.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224095000 +0100" stop="20261224113000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">En route pour Noël</title>
-    <desc lang="fr">Neuf inconnus, bloqués à l'aéroport pendant les fêtes, et pris d'une solidarité festive, décident d'embarquer pour un "road trip" à destination de Denver.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/7/16232793.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224113000 +0100" stop="20261224131500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">La nuit avant Noël</title>
-    <desc lang="fr">Une célèbre actrice se tourne vers la mise en scène et décide de monter une pièce autour d'un poème de Noël. L'esprit des auteurs se matérialisent devant elle.</desc>
-    <category lang="fr">Téléfilm dramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/5/3/16761359.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224131500 +0100" stop="20261224132000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224132000 +0100" stop="20261224145500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le grand bêtisier</title>
-    <desc lang="fr">Au programme notamment : les vidéos les plus drôles de Noël qui circulent sur internet, des ouvertures de cadeaux, des chutes à la montagne mais aussi dans les salles de sport.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/5/16596550.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224145500 +0100" stop="20261224163000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le big bêtisier</title>
-    <sub-title lang="fr">Le big bêtisier de Noël</sub-title>
-    <desc lang="fr">Rendez-vous incontournable de la fin d'année ce "Big Bêtisier de Noël" offre une sélection de séquences encore plus déjanté que les années précédentes.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/6/15190693.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224163000 +0100" stop="20261224181500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le grand bêtisier de l'été</title>
-    <desc lang="fr">Un concentré hilarant du meilleur de la télévision et d'internet de ces derniers mois. Au programme : détente et bonne humeur avec les meilleurs fous rires de la saison.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/3/16555392.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224181500 +0100" stop="20261224200000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le grand bêtisier</title>
-    <desc lang="fr">Au programme : des candidats de jeux TV complètement dingues, Stéphane Bern en galère dans "Fort Boyard", des séquences culte, les plus gros fous rires de l'année, les lapsus qui dérapent, des vannes hilarantes avec Dany Boon, Manu Payet, Jérôme Commandeur et Gilles Lellouche, et bien sûr, des boulettes de Noël inoubliables.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/5/16596550.jpg" />
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224200000 +0100" stop="20261224214500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le grand bêtisier</title>
-    <desc lang="fr">En cette soirée de fête, retour sur le meilleur des dérapages de la télévision, les plus grands moments de solitude des célébrités et les images les plus folles du web pour un rendez-vous où l'imprévu est roi. Découverte également des coulisses des séries "Ici tout commence", "Plus belle la vie" et "La Stagiaire".</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/5/16596550.jpg" />
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224214500 +0100" stop="20261224225500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le grand bêtisier</title>
-    <desc lang="fr">Le "Journal du Bêtisier" est cette année présenté par un journaliste pas tout à fait comme les autres : une IA, chargée de décrypter le meilleur de l'absurdité humaine. Des bricoleurs aux idées douteuses, des cascadeurs malgré eux, des mariages mouvementés et des animaux incontrôlables complètent le tableau. Des célébrités aux anonymes, des plateaux de télévision aux quatre coins de la planète, cette soirée à partager en famille réserve des fous rires garantis.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/0/7/15190705.jpg" />
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261224225500 +0100" stop="20261225004500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Messe de minuit</title>
-    <desc lang="fr">Quelques mois après sa première visite pastorale en France, placée sous le thème "Pour que le monde ait la vie", le pape Léon XIV célèbre la traditionnelle messe de la nuit de Noël en la basilique Saint-Pierre de Rome, en communion avec les catholiques du monde entier.</desc>
-    <category lang="fr">Emission religieuse</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/1/16854132.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
   <programme start="20261225004500 +0100" stop="20261225044000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Programmes de la nuit</title>
     <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
@@ -477,9 +325,12 @@
   </programme>
   <programme start="20261225233900 +0100" stop="20261226050000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Programmes de la nuit</title>
-    <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
+    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
+    <date>2027</date>
     <category lang="fr">Programme indéterminé</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/9802677bfe9d48d3a8cfbadb2cd608e2/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -487,9 +338,16 @@
   <programme start="20261226050000 +0100" stop="20261226061500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
     <sub-title lang="fr">Mao, Lulu et Fanou</sub-title>
-    <category lang="fr">Documentaire</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/1/15184156.jpg" />
-    <episode-num system="xmltv_ns">5.3.</episode-num>
+    <desc lang="fr">Après un été encore dramatique, atteignant des records d'abandons, l'émission porte un regard poignant dans les coulisses de quatre refuges de la SPA et dévoile comment salariés et bénévoles aident au quotidien ces laissés pour compte. </desc>
+    <credits>
+      <guest>Coyote Conseil</guest>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Nature</category>
+    <category lang="fr">Animalier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/c67850fb1bb2437690cefece6202ab40/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -497,9 +355,16 @@
   <programme start="20261226061500 +0100" stop="20261226073500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
     <sub-title lang="fr">Sid et Justin</sub-title>
-    <category lang="fr">Documentaire</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/1/15184156.jpg" />
-    <episode-num system="xmltv_ns">5.4.</episode-num>
+    <desc lang="fr">Sandrine Arcizet et Elodie Ageron nous emmènent dans les coulisses des refuges de la SPA. Salariés et bénévoles s'efforcent de sauver et faire adopter les animaux recueillis. Chats, chiens, chiots et chatons maltraités ou abandonnés attendent une nouvelle famille. La série retrace leur parcours, de l'arrivée au refuge à l'adoption, source d'espoir et d'inspiration.</desc>
+    <credits>
+      <guest>Coyote Conseil</guest>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Nature</category>
+    <category lang="fr">Animalier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/c67850fb1bb2437690cefece6202ab40/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -508,9 +373,19 @@
     <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
     <sub-title lang="fr">Sky, Justin, Agatha et Léon</sub-title>
     <desc lang="fr">Dans les refuges de la SPA, des équipes dévouées accompagnent des animaux abandonnés, de leur arrivée à leur adoption par une nouvelle famille aimante.</desc>
-    <category lang="fr">Documentaire</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/1/15184156.jpg" />
-    <episode-num system="xmltv_ns">5.6.</episode-num>
+    <credits>
+      <director>Antonella Latus Dupont</director>
+      <director>Fanny Raybaud</director>
+      <director>Romane Mélis</director>
+      <director>Veronica Cozzo</director>
+      <guest>Coyote Conseil</guest>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Nature</category>
+    <category lang="fr">Animalier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/c67850fb1bb2437690cefece6202ab40/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -518,81 +393,252 @@
   <programme start="20261226090000 +0100" stop="20261226102900 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
     <sub-title lang="fr">Nimbus, Ziléane et Massira</sub-title>
-    <category lang="fr">Documentaire</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/1/15184156.jpg" />
-    <episode-num system="xmltv_ns">5.9.</episode-num>
+    <desc lang="fr">La série suit le quotidien des refuges de la SPA, où salariés et bénévoles s'efforcent de sauver et faire adopter les animaux recueillis. Chats, chiens et leurs petits sont au cœur d'histoires émouvantes, de leur arrivée au refuge jusqu'à leur adoption. Cette immersion sincère révèle les défis et les joies de ceux qui œuvrent pour offrir une nouvelle vie à ces animaux abandonnés ou maltraités.</desc>
+    <credits>
+      <guest>Coyote Conseil</guest>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Nature</category>
+    <category lang="fr">Animalier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/c67850fb1bb2437690cefece6202ab40/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
   <programme start="20261226102900 +0100" stop="20261226103500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/da43a5e18740479a81fb97be5e619b8c/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
   <programme start="20261226103500 +0100" stop="20261226121000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Les invitées de Noël</title>
-    <desc lang="fr">Deux jeunes femmes qui prennent par à diverses fêtes après avoir volé des invitations se retrouvent prises au piège et doivent subir les conséquences de leurs actes.</desc>
-    <category lang="fr">Téléfilm humoristique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/8/2/16196287.jpg" />
+    <desc lang="fr">Antonia et Sabrina, deux amies d'enfance qui travaillent dans une imprimerie, décident de voler des invitations de Noël qui vont leur permettre de s'inviter à toutes les soirées de fin d'année en s'imaginant de nouvelles identités. Au fil des rencontres, des histoires d'amours s'invitent à leur tour et se heurtent bientôt aux mensonges des deux jeunes femmes...</desc>
+    <credits>
+      <director>Michael Robison</director>
+      <actor>Lyndsy Fonseca</actor>
+      <actor>Chris McNally</actor>
+      <actor>Daniella Monet</actor>
+      <actor>Daylin Willis</actor>
+      <actor>Jag Bal</actor>
+      <actor>Andy Nez</actor>
+      <actor>Keith MacKechnie</actor>
+      <actor>Heather-Claire Nortey</actor>
+      <actor>Luvia Petersen</actor>
+      <actor>Laura Soltis</actor>
+      <actor>Patti Allan</actor>
+      <actor>David Beairsto</actor>
+      <producer>Charles Cooper</producer>
+      <composer>James Gelfand</composer>
+      <guest>Paul Becker</guest>
+      <guest>Ryan Maw</guest>
+      <guest>Tracy Andreen</guest>
+      <guest>Lee Friedlander</guest>
+      <guest>Grace Alvarez</guest>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/fb9f72ca782f488ca300f59097a072e9/version/0/width/640/height/360" />
+    <country lang="fr">canadien</country>
+    <subtitles type="teletext" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
   <programme start="20261226121000 +0100" stop="20261226134500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Les champions de Noël</title>
-    <desc lang="fr">Une professeur d'astronomie et l'entraîneur de football américain de l'université font équipe pour s'aligner dans le grand tournoi de quiz traditionnellement organisé pour Noël.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/7/16763715.jpg" />
+    <desc lang="fr">Céleste est professeur d'astronomie à l'université ; son autre passion, après les étoiles, ce sont les quiz ! Chaque année, elle participe au grand tournoi de Noël organisé au bar de Nick. Cette fois, à contrecoeur, elle doit admettre Max, l'entraîneur de l'équipe de football américain de l'université dans son équipe. Alors que tout les oppose, Max et Céleste font appel à tous leurs savoirs durant le tournoi, en visant la première place...</desc>
+    <credits>
+      <director>Marlo Hunter</director>
+      <actor>Tammin Sursok</actor>
+      <actor>Brant Daugherty</actor>
+      <actor>Kathleen Elizabeth Monteleone</actor>
+      <actor>Ari Brand</actor>
+      <actor>Bekah Zornosa</actor>
+      <actor>Brian McCarthy</actor>
+      <actor>Ashley Weismantel</actor>
+      <actor>Ricardo Alzate</actor>
+      <actor>Elizabeth Keifer</actor>
+      <actor>Amanda Mooney</actor>
+      <actor>Willie C. Carpenter</actor>
+      <actor>Denis Ooi</actor>
+      <producer>Colin Theys</producer>
+      <producer>Andrew Gernhard</producer>
+      <producer>Molly M. Mayeux</producer>
+      <producer>Jennifer Aspen</producer>
+      <composer>Christopher Guglick</composer>
+      <guest>Christine Garver</guest>
+      <guest>Stephanie Jackson</guest>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/97ea7b4dd8bd41a898ea2ee05b21129d/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <subtitles type="teletext" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
   <programme start="20261226134500 +0100" stop="20261226152000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Joyeux Noël</title>
-    <desc lang="fr">Prise au piège de la célébrité, une jeune femme se résout à continuer de mentir après s'être fait passer pour une autre pour les besoins d'un concours.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/8/16755856.jpg" />
+    <desc lang="fr">Jen s'occupe d'une boutique de décorations avec sa soeur Ali. Celle-ci la pousse à participer à un concours qui est organisé par deux influenceurs, Charlie et Zoé. D'abord réticente à l'idée d'exposer son intimité sur les réseaux, Jen se laisse finalement convaincre. Elle prend un pseudo, Jen T, demande à son meilleur ami Max, secrètement amoureux d'elle, de jouer le rôle de son mari, et fait passer le bébé de sa soeur pour leur fils. Sa première vidéo fait un carton, ce qui va obliger Jen à continuer à jouer le jeu et à mentir. La situation se complique lorsque la mère de Jen, avec qui elle ne s'entend pas, débarque avec son nouveau mari pour passer Noël avec eux...</desc>
+    <credits>
+      <director>Heather Hawthorn Doyle</director>
+      <actor>Clare Bowen</actor>
+      <actor>Brant Daugherty</actor>
+      <actor>Anna van Hooft</actor>
+      <actor>Karen Kruper</actor>
+      <actor>Sebastian Stewart</actor>
+      <actor>Lillian Doucet-Roche</actor>
+      <actor>Greg Kean</actor>
+      <actor>Matt Clarke</actor>
+      <actor>Preston James Rocha</actor>
+      <actor>William MacDonald</actor>
+      <actor>Donia Kash</actor>
+      <actor>Erin Aubrey</actor>
+      <composer>Kirby James Fairchild</composer>
+      <composer>Jacob Snider</composer>
+      <composer>Siân O"Byrne</composer>
+      <composer>Kyla O'Donovan</composer>
+      <composer>Hollie Sanders</composer>
+      <guest>Emily Baer</guest>
+      <guest>Joie Botkin</guest>
+    </credits>
+    <date>2022</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/f5609011fcb64f62947665bff9ef089c/version/0/width/640/height/360" />
+    <country lang="fr">canado-américain</country>
+    <subtitles type="teletext" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
   <programme start="20261226152000 +0100" stop="20261226165500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">La proposition de Noël</title>
-    <desc lang="fr">De retour chez ses parents, en Louisiane, pour les fêtes de Noël, une jeune femme fait passer le frère d'une amie pour son fiancé. Bientôt, tout dérape.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/4/16800402.jpg" />
+    <desc lang="fr">Jolie redoute de rentrer chez ses parents en Louisiane pour Noël car elle ne veut pas croiser son ex-petit ami, Foster, et sa nouvelle compagne. Sa meilleure amie, Naomi, demande alors à son frère, Jack, de se faire passer pour le fiancé de Jolie. D'abord réticent, Jack accepte lorsque son agent lui demande d'écrire un roman d'amour qui se passe en Louisiane. Il profite de la situation pour trouver l'inspiration, mais plus le temps passe, plus il tombe vraiment sous le charme de Jolie et réciproquement. Tout bascule lorsque Foster, jaloux, révèle à tout le monde que Jolie et Jack vivent une fausse relation...</desc>
+    <credits>
+      <director>Monika Mitchell</director>
+      <actor>Hilarie Burton</actor>
+      <actor>Robert Buckley</actor>
+      <actor>Danneel Ackles</actor>
+      <actor>Antwon Tanner</actor>
+      <actor>Jordan Ladd</actor>
+      <actor>Tyler Hilton</actor>
+      <actor>Jason London</actor>
+      <actor>Hunter Burke</actor>
+      <actor>Teri Wyble</actor>
+      <actor>Ritchie Montgomery</actor>
+      <actor>Susan Gallagher</actor>
+      <actor>Presley Richardson</actor>
+      <producer>Kenneth M. Badish</producer>
+      <producer>Daniel Lewis</producer>
+      <producer>Micah Haley</producer>
+      <producer>R. Bryan Wright</producer>
+      <composer>Andrew Morgan Smith</composer>
+      <guest>Cassie Doyle</guest>
+      <guest>Active Entertainment</guest>
+    </credits>
+    <date>2018</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/582614b736db45d8afa1680335241676/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <subtitles type="teletext" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
   <programme start="20261226165500 +0100" stop="20261226183000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Noël chez les Mitchell !</title>
-    <desc lang="fr">Alors qu'ils doivent prendre des décisions difficiles, une mère et un père convient leurs deux fils chez eux pour les vacances de Noël.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/4/5/16766548.jpg" />
+    <desc lang="fr">Cela fait des années que Bill et Phylis sont mariés, et que les enfants ont pris leur envol et ont déserté la maison. Ils décident d'inviter leurs deux fils Mike et Brandon afin de passer les deux semaines précédant Noël ensemble. Ils ont décidé de transformer la maison en "maison de Noël", et de la vendre. Ils vivent tous des situations compliquées. Mike est un acteur dont l'émission télévisée n'a pas été renouvelée par sa chaîne tandis que Brandon et son compagnon tentent d'adopter sans y arriver. Mais tous font le nécessaire pour faire revivre cette ambiance des fêtes...</desc>
+    <credits>
+      <director>Michael Grossman</director>
+      <actor>Robert Buckley</actor>
+      <actor>Ana Ayora</actor>
+      <actor>Treat Williams</actor>
+      <actor>Sharon Lawrence</actor>
+      <actor>Jonathan Bennett</actor>
+      <actor>Brad Harder</actor>
+      <actor>Mattia Castrillo</actor>
+      <actor>Gabriela Reynoso</actor>
+      <actor>Michelle Harrison</actor>
+      <actor>Chris Gauthier</actor>
+      <actor>Aidan Wright</actor>
+      <actor>Ashley Hart</actor>
+      <producer>Charles Cooper</producer>
+      <producer>Lance H. Robbins</producer>
+      <producer>Robert Buckley</producer>
+      <producer>Sunta Izzicupo</producer>
+      <composer>Mikel Hurwitz</composer>
+      <guest>Erin Rodman</guest>
+      <guest>Will Gendemann</guest>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/45b7859480ae4929b22714630e85b74c/version/0/width/640/height/360" />
+    <country lang="fr">canado-américain</country>
+    <subtitles type="teletext" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
   <programme start="20261226183000 +0100" stop="20261226200900 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Duel à Noël chez les Mitchell</title>
-    <desc lang="fr">A l'occasion des fêtes de fin d'année, un comédien est contraint de participer à une émission de décoration et doit y affronter son frère.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/6/16548678.jpg" />
+    <desc lang="fr">L'année dernière, pour Noël, Mike a voulu voir les choses en grand, se sentant obligé de garder la tradition intacte, mais cela a été un désastre. Cette année, il ne veut rien faire, simplement rester au calme, en petit comité. Mais c'est sans compter sur Kathleen, qui obtient sa participation à "Décos de stars", une émission dans laquelle deux célébrités doivent décorer leur maison pour Noël, suivies de près par les caméras. Une célèbre décoratrice désigne le grand gagnant. Toute la famille meurt d'envie de participer, excepté Mike, et tous doivent fortement insister pour le convaincre. Tout va bien jusqu'à ce que la deuxième célébrité déclare forfait. Kathleen a alors l'idée de faire concourir Mike contre Brandon, pour faire une belle rivalité entre frères...</desc>
+    <credits>
+      <director>Rich Newey</director>
+      <actor>Robert Buckley</actor>
+      <actor>Ana Ayora</actor>
+      <actor>Treat Williams</actor>
+      <actor>Sharon Lawrence</actor>
+      <actor>Jonathan Bennett</actor>
+      <actor>Brad Harder</actor>
+      <actor>Mattia Castrillo</actor>
+      <actor>Michelle Harrison</actor>
+      <actor>Matthew James Dowden</actor>
+      <actor>Teryl Rothery</actor>
+      <actor>Jamie Wrightson</actor>
+      <actor>Teague Wrightson</actor>
+      <producer>Charles Cooper</producer>
+      <producer>Robert Buckley</producer>
+      <producer>Ryan M. Murphy</producer>
+      <composer>Mikel Hurwitz</composer>
+      <guest>Erin Rodman</guest>
+      <guest>Will Gendemann</guest>
+      <guest>Front Street Pictures</guest>
+    </credits>
+    <date>2021</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/5becec9465c54546a9bd3817a16d3b88/version/0/width/640/height/360" />
+    <country lang="fr">américano-canadien</country>
+    <subtitles type="teletext" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
   <programme start="20261226200900 +0100" stop="20261226201500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/da43a5e18740479a81fb97be5e619b8c/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -600,45 +646,149 @@
   <programme start="20261226201500 +0100" stop="20261226210000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">New York Unité Spéciale</title>
     <sub-title lang="fr">#Balance ton prod</sub-title>
-    <desc lang="fr">Une actrice accuse un magnat des médias de tentative de viol. Benson mène l'enquête et tente d'en savoir plus. Carisi est confronté à un dilemme.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/1/16137176.jpg" />
+    <desc lang="fr">Pilar Reyes, une jeune actrice, accuse Tobias Moore, un magnat des médias, de tentative de viol. Benson, chargée de l'enquête, se retrouve à jouer au jeu du chat et de la souris avec le suspect. En l'absence de témoin, la policière a plus que jamais besoin de preuves matérielles. L'équipe de l'unité spéciale connaît de profonds changements. Carisi abandonne ses coéquipiers pour rejoindre le bureau du procureur. Benson, quant à elle, est promue au grade de capitaine...</desc>
+    <credits>
+      <director>Norberto Barba</director>
+      <director>Jean de Segonzac</director>
+      <actor>Mariska Hargitay</actor>
+      <actor>Ian McShane</actor>
+      <actor>Kelli Giddish</actor>
+      <actor>Carmen Berkeley</actor>
+      <actor> Ice-T</actor>
+      <actor>Peter Gallagher</actor>
+      <actor>Jamie Gray Hyder</actor>
+      <actor>Peter Scanavino</actor>
+      <actor>Zuleikha Robinson</actor>
+      <actor>Jenna Stern</actor>
+      <actor>Elizabeth A. Davis</actor>
+      <actor>Frances Eve</actor>
+      <producer>Kenneth G. Brown</producer>
+      <composer>Mike Post</composer>
+      <editor>Dick Wolf</editor>
+      <guest>Dick Wolf</guest>
+      <guest>Warren Leight</guest>
+      <guest>Peter Blauner</guest>
+    </credits>
+    <date>2019</date>
+    <category lang="fr">Policier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/e6f72d2a19ef40c8b1676aa41e2d718d/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">20.0.</episode-num>
+    <subtitles type="teletext" />
     <rating system="CSA">
-      <value>Tout public</value>
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
     </rating>
   </programme>
   <programme start="20261226210000 +0100" stop="20261226215500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">New York Unité Spéciale</title>
     <sub-title lang="fr">Témoin auriculaire</sub-title>
-    <desc lang="fr">Le cas d'une adolescente agressée mène à une découverte surprenante. Benson place toute sa confiance dans quelqu'un qu'elle a autrefois bien connu.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/4/15190438.jpg" />
+    <desc lang="fr">Une adolescente a été agressée. Cette affaire mène l'équipe à une découverte pour le moins surprenante. Benson, de son côté, place toute sa confiance dans une personne qu'elle a bien connue, quelques années plus tôt. Mais ne se fait-elle pas finalement des illusions ?</desc>
+    <credits>
+      <director>Michael Smith</director>
+      <actor>Mariska Hargitay</actor>
+      <actor>Kelli Giddish</actor>
+      <actor> Ice-T</actor>
+      <actor>Peter Scanavino</actor>
+      <actor>Guillermo Díaz</actor>
+      <actor>Larry Bryggman</actor>
+      <actor>Jamie Gray Hyder</actor>
+      <actor>Michael Weston</actor>
+      <actor>Happy Anderson</actor>
+      <actor>Lenny Venito</actor>
+      <actor>Deja Monique Cruz</actor>
+      <actor>Lou Martini jr.</actor>
+      <producer>Kenneth G. Brown</producer>
+      <composer>Mike Post</composer>
+      <editor>Dick Wolf</editor>
+      <editor>Denis Hamill</editor>
+      <editor>Julie Martin</editor>
+      <editor>Warren Leight</editor>
+      <guest>Denis Hamill</guest>
+    </credits>
+    <date>2019</date>
+    <category lang="fr">Policier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/e6f72d2a19ef40c8b1676aa41e2d718d/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">20.5.</episode-num>
+    <subtitles type="teletext" />
     <rating system="CSA">
-      <value>Tout public</value>
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
     </rating>
   </programme>
   <programme start="20261226215500 +0100" stop="20261226224500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">New York Unité Spéciale</title>
     <sub-title lang="fr">Corruption à tous les étages</sub-title>
-    <desc lang="fr">Kim, la soeur de Rollins, signale les pratiques d'un médecin, qui délivre des ordonnances d'analgésiques en contrepartie de relations sexuelles.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/4/15190438.jpg" />
+    <desc lang="fr">Amanda Rollins reçoit un message de sa soeur, qui a besoin d'aide. Les analyses toxicologiques auxquelles elle est soumise en tant qu'ancienne droguée et dans le cadre de sa liberté conditionnelle ne sont pas bonnes. Elle a peur de retourner en prison et de perdre la garde de son fils, âgé de 2 ans. Rollins ignorait que Kim avait un petit garçon. Amanda appelle Kim, mais celle-ci a fait une overdose dans les toilettes d'un restaurant. Hospitalisée, son fils a été confié aux services d'aide à l'enfance...</desc>
+    <credits>
+      <director>Jean de Segonzac</director>
+      <actor>Mariska Hargitay</actor>
+      <actor>Kelli Giddish</actor>
+      <actor> Ice-T</actor>
+      <actor>Peter Scanavino</actor>
+      <actor>Jamie Gray Hyder</actor>
+      <actor>Zuleikha Robinson</actor>
+      <actor>Josh Hamilton</actor>
+      <actor>Lindsay Pulsipher</actor>
+      <actor>Kecia Lewis</actor>
+      <actor>Stephanie Flanagan</actor>
+      <actor>Scott Drummond</actor>
+      <actor>Lou Martini jr.</actor>
+      <producer>Kenneth G. Brown</producer>
+      <producer>Dick Wolf</producer>
+      <producer>Norberto Barba</producer>
+      <producer>Arthur W. Forney</producer>
+      <producer>Mariska Hargitay</producer>
+      <editor>Dick Wolf</editor>
+      <guest>Peter Blauner</guest>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">Policier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/e6f72d2a19ef40c8b1676aa41e2d718d/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">20.15.</episode-num>
+    <subtitles type="teletext" />
     <rating system="CSA">
-      <value>Tout public</value>
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
     </rating>
   </programme>
   <programme start="20261226224500 +0100" stop="20261226233400 +0100" channel="tmcplus1.ethone">
     <title lang="fr">New York Unité Spéciale</title>
     <sub-title lang="fr">Danse, mensonges et vidéo</sub-title>
-    <desc lang="fr">Une vidéo montrant une ballerine en plein ébats amoureux se retrouve sur un site spécialisé. N'ayant donné son accord, la jeune femme contacte les autorités.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/4/4/15190449.jpg" />
+    <desc lang="fr">Delia, une jeune danseuse classique venant d'être désignée première danseuse pour un nouveau ballet, passe la nuit avec un des danseurs de la troupe sans savoir que leurs ébats sont filmés. La vidéo se retrouve partout sur Internet et par peur de voir sa carrière brisée, elle décide d'aller voir l'unité spéciale. Rapidement, l'équipe comprend que le chorégraphe et le directeur de l'académie de danse ont mis en place un système leur permettant de prostituer les danseuses pour obtenir des subventions. Le système est bien rodé et les danseuses, à qui on promet une belle carrière si elles acceptent ces conditions, se laissent faire et n'osent pas les dénoncer...</desc>
+    <credits>
+      <director>Leslie Hope</director>
+      <director>Jean de Segonzac</director>
+      <actor>Mariska Hargitay</actor>
+      <actor>Kelli Giddish</actor>
+      <actor> Ice-T</actor>
+      <actor>Peter Scanavino</actor>
+      <actor>Rick Anthony</actor>
+      <actor>Jamie Gray Hyder</actor>
+      <actor>Laila Drew</actor>
+      <actor>Scott Drummond</actor>
+      <actor>Miguel Fana</actor>
+      <actor>Gene Gabriel</actor>
+      <actor>Patrick Page</actor>
+      <actor>Alex Ross</actor>
+      <composer>Mike Post</composer>
+      <editor>Dick Wolf</editor>
+      <editor>Brendan Feeney</editor>
+      <editor>Julie Martin</editor>
+      <guest>Micharne Cloughley</guest>
+      <guest>Brendan Feeney</guest>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">Policier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/e6f72d2a19ef40c8b1676aa41e2d718d/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">20.16.</episode-num>
+    <subtitles type="teletext" />
     <rating system="CSA">
-      <value>Tout public</value>
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
     </rating>
   </programme>
   <programme start="20261226233400 +0100" stop="20261227045500 +0100" channel="tmcplus1.ethone">
@@ -1163,107 +1313,387 @@
       <value>Tout public</value>
     </rating>
   </programme>
+  <programme start="20261229000900 +0100" stop="20261229044000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Programmes de la nuit</title>
+    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
+    <date>2027</date>
+    <category lang="fr">Programme indéterminé</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/9802677bfe9d48d3a8cfbadb2cd608e2/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
   <programme start="20261229044000 +0100" stop="20261229053500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Sous le soleil (Au coeur du passé) S14 (9/16)</title>
-    <desc lang="fr">«Au coeur du passé»Eva sort avec Patrick Saint-Val, au grand dam de Jessica. A l'insu de tous, Eva poursuit son enquête pour élucider les circonstances de la mort de sa mère.</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/12/08/2763723_A.jpg" />
+    <title lang="fr">Sous le soleil</title>
+    <sub-title lang="fr">Au coeur du passé</sub-title>
+    <desc lang="fr">Eva est devenue la petite amie de Patrick Saint-Val, au grand dam de Jessica qui n'apprécie guère sa personnalité. A l'insu de tous, Eva poursuit son enquête dans l'univers et l'entourage de Patrick pour élucider les circonstances de la mort de sa mère. Alors qu'elle touche au but et qu'elle hésite à commettre l'irréparable, Emilien, un ami de Patrick, découvre qu'elle est la fille de celle qu'ils ont assassinés des années plus tôt. Celle-ci avait été témoin d'une conversation compromettante. Patrick, qui ne fut que le complice passif de ce terrible meurtre, se résout malheureusement à ce que lui impose Emilien : supprimer Eva, comme ils ont supprimé sa mère. Ils la droguent et la séquestrent. Jessica, inquiète de ne plus avoir de nouvelles de sa demi-soeur, va voir Patrick.</desc>
+    <credits>
+      <director>Pascale Dallet</director>
+      <actor>Bénédicte Delmas</actor>
+      <actor>Tonya Kinzinger</actor>
+      <actor>Bernard Montiel</actor>
+      <actor>Eva Di Battista</actor>
+      <actor>Junior Rondinaud</actor>
+      <actor>Roméo Sarfati</actor>
+      <actor>Sandra Lou</actor>
+      <actor>Stéphane Slima</actor>
+      <composer>Olivier Aussudre</composer>
+      <composer>Max Braun</composer>
+      <composer>David Dahan</composer>
+      <editor>Pascal Breton</editor>
+      <editor>Olivier Brémond</editor>
+      <guest>Malika Ferdjoukh</guest>
+      <guest> Marathon</guest>
+      <guest>Société Française de Production</guest>
+      <guest> TF1</guest>
+    </credits>
+    <date>2008</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/eaaef44b61ea419a8b4f2acb475df589/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <episode-num system="xmltv_ns">13.8.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
+    </rating>
   </programme>
   <programme start="20261229053500 +0100" stop="20261229063000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Sous le soleil (Amour complexe) S14 (10/16)</title>
-    <desc lang="fr">«Amour complexe»Manuel, professeur de philosophie, et Sarah, danseuse et gérante de la plage, filent le parfait amour. Mais un jour, Manuel critique le manque de culture de Sarah.</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/12/08/2763723_A.jpg" />
+    <title lang="fr">Sous le soleil</title>
+    <sub-title lang="fr">Amour complexe</sub-title>
+    <desc lang="fr">Manuel, professeur de philosophie, et Sarah, danseuse et gérante de la plage, filent le parfait amour. Mais un jour, Manuel, agacé par une broutille, fait une réflexion blessante à Sarah, mettant en avant son manque de culture. La jeune femme entreprend alors de se cultiver un peu plus. Elle rencontre, par hasard, Florian Rivière à la plage, un intellectuel et écrivain renommé qui lui dédicace son dernier ouvrage tout en acceptant de lui servir de mentor. Quand Manuel découvre cette dédicace, il est fou de jalousie, d'autant plus que Florian ne s'intéresse pas qu'à l'esprit de Sarah... Manon songe sérieusement à reprendre la compétition. Renaud l'y encourage et s'engage à l'aider.</desc>
+    <credits>
+      <director>Adeline Darraux</director>
+      <actor>Céline Bossu</actor>
+      <actor>Junior Rondinaud</actor>
+      <actor>Bénédicte Delmas</actor>
+      <actor>Tonya Kinzinger</actor>
+      <actor>Bernard Montiel</actor>
+      <actor>Roméo Sarfati</actor>
+      <actor>Sandra Lou</actor>
+      <actor>Stéphane Slima</actor>
+      <actor>Sébastien Le Dorven</actor>
+      <actor>Gaëlle Gauthier</actor>
+      <actor>Mélissa Djaouzi</actor>
+      <actor> Passi</actor>
+      <composer>Olivier Aussudre</composer>
+      <editor>Pascal Breton</editor>
+      <editor>Olivier Brémond</editor>
+      <guest>Stéphane Keller</guest>
+      <guest>Société Française de Production</guest>
+    </credits>
+    <date>2008</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/eaaef44b61ea419a8b4f2acb475df589/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <episode-num system="xmltv_ns">13.9.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229063000 +0100" stop="20261229081000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le livre de Noël</title>
-    <desc lang="fr">Une femme quitte New York pour s'installer dans une petite bourgade où elle reprend une librairie. Grâce à son dynamisme, le magasin reprend vie.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/29/07/2760580_A.jpg" />
+    <desc lang="fr">Après un échec professionnel, Claire décide de s'éloigner de New York, quelques semaines avant Noël. Elle choisit Glastenbury, une petite ville du Vermont connue pour ses festivités de Noël, dont sa mère parlait souvent quand Claire était enfant. Elle pose ses valises à Fortenbury, une librairie poussiéreuse qui offre une formule aux touristes : gérer la librairie et habiter l'appartement à l'étage. Déception à l'arrivée : les festivités de Noël ont été annulées à cause des inondations. Claire donne un nouveau souffle à la librairie au côté de madame Tumulty, la tante du propriétaire, Andrew, qui ne s'intéresse pas à son commerce. Les clients reviennent, les ventes reprennent...</desc>
+    <credits>
+      <director>Megan Follows</director>
+      <actor>Alexandra Breckenridge</actor>
+      <actor>Jamie Spilchuk</actor>
+      <actor>Jane Alexander</actor>
+      <actor>Nick Burden</actor>
+      <actor>Maya Harris-Harb</actor>
+      <actor>Kate Hurman</actor>
+      <actor>Stefan Keyes</actor>
+      <actor>Scott MacDonald</actor>
+      <actor>Michael Mancini</actor>
+      <actor>Brennan Martin</actor>
+      <actor>Florence Moore</actor>
+      <actor>Tara Spencer-Nairn</actor>
+      <producer>Shane Boucher</producer>
+      <producer>Larry Grimaldi</producer>
+      <producer>Fernando Szew</producer>
+      <producer>Danielle Von Zerneck</producer>
+      <producer>Arnie Zipursky</producer>
+      <composer>Stacey Hersh</composer>
+      <guest>Michael J. Murray</guest>
+    </credits>
+    <date>2018</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/af602bc30e1a4f45bc32421daccf13d4/version/0/width/640/height/360" />
+    <country lang="fr">américano-canadien</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229081000 +0100" stop="20261229095000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Un ex-fiancé en cadeau</title>
-    <desc lang="fr">De retour en Louisiane, dans sa ville natale, pour les fêtes de fin d'année, une jeune femme retrouve son ex-petit ami. Bientôt, la flamme renaît.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2025/11/24/25/2618426_A.jpg" />
+    <desc lang="fr">De retour en Louisiane pour les fêtes de fin d'année, Noëlle projette de mettre en scène un spectacle de la Nativité, une pièce que sa défunte mère montait tous les ans. Mais les choses se compliquent lorsqu'elle retrouve son ex-petit ami, Nick, une star montante du base-ball, également de retour en ville à cause d'une blessure à l'épaule. Noëlle fait tout ce qu'elle peut pour organiser le spectacle, mais le sort semble s'acharner contre elle et les difficultés s'accumulent. Nick se propose de l'aider. Peu à peu, l'amour renaît entre eux...</desc>
+    <credits>
+      <director>Emily Moss Wilson</director>
+      <actor>Beverley Mitchell</actor>
+      <actor>Stephen Colletti</actor>
+      <actor>Erin Cahill</actor>
+      <actor>Brian McNamara</actor>
+      <actor>Christopher Berry</actor>
+      <actor>Donny Boaz</actor>
+      <actor>Melissa Gilbert</actor>
+      <actor>Robert Goodson</actor>
+      <actor>Lara Grice</actor>
+      <actor>Austin Highsmith</actor>
+      <actor>Isaiah LaBorde</actor>
+      <actor>Christian Mann</actor>
+      <producer>Kenneth M. Badish</producer>
+      <producer>Daniel Lewis</producer>
+      <producer>Micah Haley</producer>
+      <producer>R. Bryan Wright</producer>
+      <composer>Andrew Morgan Smith</composer>
+      <guest>Marcy Holland</guest>
+      <guest>Emily Moss Wilson</guest>
+    </credits>
+    <date>2018</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/0e6ff20c0ae74605950db33fdfcd0c97/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229095000 +0100" stop="20261229113000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Noël, mon ex et moi</title>
-    <desc lang="fr">D'anciens amants se retrouvent de manière inattendue à Noël. Le couple se chamaille pour savoir qui la famille choisira pour rester jusqu'au jour de Noël, et qui devra partir.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2025/11/28/59/2640581_A.jpg" />
+    <desc lang="fr">Ali s'est séparée de son fiancé, Graham, depuis six mois. Si elle n'a plus aucun contact avec lui, elle est restée très proche de sa famille. Lorsque Graham prévient ses parents qu'il ne pourra pas fêter Noël avec eux, ces derniers décident d'inviter Ali, qu'ils considèrent comme leur propre fille. Mais au dernier moment, alors qu'Ali est déjà chez ses parents, Graham change d'avis et rejoint sa famille pour les fêtes. A son arrivée, Graham est furieux d'apprendre qu'Ali a été invitée par ses parents. Malgré tout, ils vont devoir se supporter et essayer de ne pas gâcher les fêtes de Noël...</desc>
+    <credits>
+      <director>Jonah Feingold</director>
+      <actor>Leighton Meester</actor>
+      <actor>Robbie Amell</actor>
+      <actor>Michael Hitchcock</actor>
+      <actor>Kathryn Greenwood</actor>
+      <actor>Veronika Slowikowska</actor>
+      <actor>Steven Huynh</actor>
+      <actor>Thomas Cadrot</actor>
+      <actor>Donna Benedicto</actor>
+      <actor>Daniel Bacon</actor>
+      <actor>Emily Schoen</actor>
+      <actor>Brittany Hobson</actor>
+      <actor>Spencer Borgeson</actor>
+      <producer>Jason Moring</producer>
+      <producer>Michael Philip</producer>
+      <producer>Richard Alan Reid</producer>
+      <producer>Kristina Sorensen</producer>
+      <composer>Grant Fonda</composer>
+      <guest>Dan Steele</guest>
+      <guest>Buzzfeed Studios</guest>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/200257a5367f4240b60a8d28024d4655/version/0/width/640/height/360" />
+    <country lang="fr">américano-canadien</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229113000 +0100" stop="20261229131500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">La proposition de Noël</title>
-    <desc lang="fr">De retour chez ses parents, en Louisiane, pour les fêtes de Noël, une jeune femme fait passer le frère d'une amie pour son fiancé. Bientôt, tout dérape.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/11/26/2763218_A.jpg" />
+    <desc lang="fr">Jolie redoute de rentrer chez ses parents en Louisiane pour Noël car elle ne veut pas croiser son ex-petit ami, Foster, et sa nouvelle compagne. Sa meilleure amie, Naomi, demande alors à son frère, Jack, de se faire passer pour le fiancé de Jolie. D'abord réticent, Jack accepte lorsque son agent lui demande d'écrire un roman d'amour qui se passe en Louisiane. Il profite de la situation pour trouver l'inspiration, mais plus le temps passe, plus il tombe vraiment sous le charme de Jolie et réciproquement. Tout bascule lorsque Foster, jaloux, révèle à tout le monde que Jolie et Jack vivent une fausse relation...</desc>
+    <credits>
+      <director>Monika Mitchell</director>
+      <actor>Hilarie Burton</actor>
+      <actor>Robert Buckley</actor>
+      <actor>Danneel Ackles</actor>
+      <actor>Antwon Tanner</actor>
+      <actor>Jordan Ladd</actor>
+      <actor>Tyler Hilton</actor>
+      <actor>Jason London</actor>
+      <actor>Hunter Burke</actor>
+      <actor>Teri Wyble</actor>
+      <actor>Ritchie Montgomery</actor>
+      <actor>Susan Gallagher</actor>
+      <actor>Presley Richardson</actor>
+      <producer>Kenneth M. Badish</producer>
+      <producer>Daniel Lewis</producer>
+      <producer>Micah Haley</producer>
+      <producer>R. Bryan Wright</producer>
+      <composer>Andrew Morgan Smith</composer>
+      <guest>Cassie Doyle</guest>
+      <guest>Active Entertainment</guest>
+    </credits>
+    <date>2018</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/582614b736db45d8afa1680335241676/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229131500 +0100" stop="20261229132000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/da43a5e18740479a81fb97be5e619b8c/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229132000 +0100" stop="20261229145500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le grand bêtisier</title>
-    <desc lang="fr">Au programme : des candidats de jeux TV complètement dingues, Stéphane Bern en galère dans "Fort Boyard", des séquences culte, les plus gros fous rires de l'année, les lapsus qui dérapent, des vannes hilarantes avec Dany Boon, Manu Payet, Jérôme Commandeur et Gilles Lellouche, et bien sûr, des boulettes de Noël inoubliables. A revoir également : le meilleur des réseaux sociaux; avec des enfants trop craquants, des animaux pas si bêtes et des influenceurs en difficulté, avec, au passage, quelques belles surprises.</desc>
+    <desc lang="fr">Au programme : des candidats de jeux TV complètement dingues, Stéphane Bern en galère dans "Fort Boyard", des séquences culte, les plus gros fous rires de l'année, les lapsus qui dérapent, des vannes hilarantes avec Dany Boon, Manu Payet, Jérôme Commandeur et Gilles Lellouche, et bien sûr, des boulettes de Noël inoubliables.</desc>
+    <date>2026</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/04/32/2761444_A.jpg" />
+    <category lang="fr">Humour</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/4dfd02fe44fd410d86673c47e4875600/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229145500 +0100" stop="20261229163000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le grand bêtisier</title>
     <desc lang="fr">Au programme dans ce calendrier de l'avent 100% bonne humeur : les fous rires des stars, les lapsus des animateurs mais aussi le meilleur de "Quotidien", avec Yann Barthès.</desc>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/04/33/2761445_A.jpg" />
+    <category lang="fr">Humour</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/4dfd02fe44fd410d86673c47e4875600/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229163000 +0100" stop="20261229181000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le grand bêtisier</title>
     <desc lang="fr">Du parquet de "Danse avec les stars" aux plateaux d'info, en passant par le tournage de "Léo Mattéï", les images les plus drôles sont rassemblées dans ce "Grand Bêtisier".</desc>
+    <credits>
+      <presenter>Jean-Baptiste Goupil</presenter>
+    </credits>
+    <date>2026</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/04/32/2761444_A.jpg" />
+    <category lang="fr">Humour</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/4dfd02fe44fd410d86673c47e4875600/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229181000 +0100" stop="20261229181500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/da43a5e18740479a81fb97be5e619b8c/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229181500 +0100" stop="20261229191000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Quotidien, première partie S11</title>
+    <title lang="fr">Quotidien, première partie</title>
     <desc lang="fr">Une grande session d'information qui mêle humour et impertinence. Politique française et internationale, médias, culture, sport : tous les sujets sont passés en revue. A chaque émission, l'équipe a carte blanche pour traiter l'actualité à sa façon.</desc>
+    <credits>
+      <presenter>Yann Barthès</presenter>
+    </credits>
+    <date>2026</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/03/06/2759541_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7aa0e6b809284f39abf2091185d1a7a9/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229191000 +0100" stop="20261229194500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Quotidien, deuxième partie S11</title>
-    <desc lang="fr">Yann Barthès et son équipe vous proposent un rendez-vous incontournable mêlant information, culture, sport et humour. Cette émission dynamique offre un panorama complet de l'actualité, abordant des sujets variés avec un ton à la fois sérieux et léger. Un moment de divertissement intelligent pour rester informé tout en se détendant.</desc>
+    <title lang="fr">Quotidien, deuxième partie</title>
+    <desc lang="fr">Dans cette deuxième partie, Yann Barthès et toute son équipe reviennent sur l'actualité et la présentent souvent de manière impertinente et drôle.</desc>
+    <credits>
+      <presenter>Yann Barthès</presenter>
+    </credits>
+    <date>2026</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/03/06/2759541_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7aa0e6b809284f39abf2091185d1a7a9/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229194500 +0100" stop="20261229202500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Quotidien S11</title>
-    <desc lang="fr">Une grande session d'information qui mêle humour et impertinence. Politique française et internationale, médias, culture, sport : tous les sujets sont passés en revue par Yann Barthès et son équipe de journalistes et de chroniqueurs. A chaque émission, l'équipe a carte blanche pour traiter l'actualité à sa façon : rencontre avec des stars internationales, invités en rapport avec l'actualité, reportages en France ou à l'étranger, analyses et lives plein d'humour, tout ce qui fait le succès de l'émission.</desc>
+    <title lang="fr">Quotidien</title>
+    <desc lang="fr">Une grande session d'information qui mêle humour et impertinence. Politique française et internationale, médias, culture, sport : tous les sujets sont passés en revue. A chaque émission, l'équipe a carte blanche pour traiter l'actualité à sa façon.</desc>
+    <credits>
+      <presenter>Yann Barthès</presenter>
+    </credits>
+    <date>2026</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/01/2763833_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7aa0e6b809284f39abf2091185d1a7a9/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229202500 +0100" stop="20261229210000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le grand top 20 du Petit Q</title>
-    <desc lang="fr">La chronique emblématique de l'émission Quotidien est de retour en version XXL. Willy Papa retrace l'année 2026 en images à travers vingt histoires qui ont marqué ces douze derniers mois. Il revient notamment sur le retour sur Terre de Sophie Adenot après plus de 200 jours passés dans l'espace à bord de l'ISS et sur le scandale Jensen Huang qui a secoué la planète. Egalement au programme la chanteuse Shakira, qui a rassemblé 2 millions de fans au Brésil lors d'un concert gratuit sur la plage de Copacabana. Au mois d'octobre, Elon Musk a dévoilé sa nouvelle voiture volante, une sportive à deux places équipée de propulseurs à gaz froid.</desc>
-    <category lang="fr">Mag Société</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/14/07/2763958_A.jpg" />
+    <desc lang="fr">La chronique emblématique de l'émission Quotidien est de retour en version XXL. Willy Papa retrace l'année 2026 en images à travers vingt histoires marquantes. Il revient notamment sur le retour sur Terre de Sophie Adenot après plus de 200 jours passés dans l'espace à bord de l'ISS, Shakira qui a rassemblé 2 millions de fans au Brésil, la nouvelle voiture volante d'Elon Musk et le scandale Jensen Huang.</desc>
+    <credits>
+      <presenter>Willy Papa</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Société</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a69ac3fb049f4decbb87325b6f0ded28/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229210000 +0100" stop="20261229220000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Le grand top 20 du Petit Q</title>
     <desc lang="fr">Dans sa chronique de Quotidien en version XXL, Willy Papa retrace l'année 2026 en images à travers vingt histoires qui ont marqué ces douze derniers mois.</desc>
-    <category lang="fr">Mag Société</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/14/07/2763960_A.jpg" />
+    <credits>
+      <presenter>Willy Papa</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Société</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/9f038c0185b94b8fbc34c4043f6d2f1c/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20261229220000 +0100" stop="20261229233500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">90' Enquêtes S13</title>
-    <desc lang="fr">On les surnomme les "super-flics" de Belgique. Ces unités spéciales sont chargées de traquer les criminels les plus endurcis, Belges ou Français, juste de l'autre côté de la frontière. La force 101, surnommée "RAGO" dans le jargon de la police fédérale belge, est composée de policiers équipés d'hélicoptères surpuissants. Rencontre également avec la bridage anti-banditisme, qui effectue les interventions les plus spectaculaires et tente de résoudre les affaires les plus difficiles. Entre règlements de comptes, braquages et trafic de drogue, d'autres policiers sont en première ligne : les "Bikers" de la police de Bruxelles. Avec leurs vélos, ils se faufilent partout. Une équipe les a suivis dans l'un des quartiers les plus sensibles, Molenbeek, devenu célèbre pour avoir servi de refuge à certains terroristes des attentats du Bataclan.</desc>
-    <category lang="fr">Mag Société</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/14/09/2763961_A.jpg" />
+    <title lang="fr">90' Enquêtes</title>
+    <sub-title lang="fr">Braquages et courses-poursuites : immersion avec les super-flics de Belgique</sub-title>
+    <desc lang="fr">On les surnomme les "super-flics" de Belgique. La force 101, surnommée "RAGO" dans le jargon de la police fédérale belge, est composée de policiers équipés d'hélicoptères surpuissants. Rencontre également avec les policiers de la bridage anti-banditisme et les "Bikers" de la police de Bruxelles.</desc>
+    <credits>
+      <presenter>Tatiana Silva</presenter>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">Société</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/4aae9ce70d314e90a12b1ca4a20bcdfb/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
+    </rating>
   </programme>
   <programme start="20261230044000 +0100" stop="20261230053500 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Sous le soleil (Amour complexe) S14 (10/16)</title>
@@ -1630,5 +2060,95 @@
     <desc lang="fr">«Baptême du feu»Lorsqu'un membre de l'église de Garland est arrêté pour détournement de fonds, Garland, Benson et toute l'équipe prennent l'affaire en main.</desc>
     <category lang="fr">Série Policière</category>
     <icon src="https://images.voomotion.be/Events/2026/12/04/03/2761438_A.jpg" />
+  </programme>
+  <programme start="20270103051000 +0100" stop="20270103061500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie (Nimbus, Ziléane et Massira) S6 (n°10)</title>
+    <desc lang="fr">«Nimbus, Ziléane et Massira»Plongez dans l'émotion avec cette série du réel qui porte un regard poignant sur les coulisses des refuges de la SPA et dévoile comment salariés et bénévoles sauvent, soignent et tentent de faire adopter leurs pensionnaires au plus vite ! Tous sont animés d'une même passion et d'un seul credo : trouver le meilleur foyer pour chacun d'eux. Chats, chiens, chiots, chatons... Chaque épisode vous emmène au coeur des histoires bouleversantes de ces animaux recueillis, maltraités, abandonnés... qui n'attendent que l'amour d'une nouvelle famille. De leur arrivée au refuge à leur adoption, la série du réel retrace leur parcours, entre soins, espoir, joies et doutes. Une immersion sincère et pleine d'émotion dans un univers où chaque adoption est une victoire, chaque histoire une source d'espoir et d'inspiration.</desc>
+    <category lang="fr">Doc Animalier</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/17/07/2764760_A.jpg" />
+  </programme>
+  <programme start="20270103061500 +0100" stop="20270103075500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Noël chez les Mitchell !</title>
+    <desc lang="fr">Alors qu'ils doivent prendre des décisions difficiles, une mère et un père convient leurs deux fils chez eux pour les vacances de Noël.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2025/11/07/05/2097107_A.jpg" />
+  </programme>
+  <programme start="20270103075500 +0100" stop="20270103093300 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Duel à Noël chez les Mitchell</title>
+    <desc lang="fr">A l'occasion des fêtes de fin d'année, un comédien est contraint de participer à une émission de décoration et doit y affronter son frère.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/03/05/2761413_A.jpg" />
+  </programme>
+  <programme start="20270103093300 +0100" stop="20270103093500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20270103093500 +0100" stop="20270103111000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Un scoop pour Noël</title>
+    <desc lang="fr">Bien décidée à décrocher une promotion, une jeune journaliste de Détroit se donne tous les moyens pour obtenir une interview exclusive lors du match de basket-ball de Noël.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/18/27/2765203_A.jpg" />
+  </programme>
+  <programme start="20270103111000 +0100" stop="20270103125000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Love story à Noël</title>
+    <desc lang="fr">Engagé dans une belle idylle avec une célèbre chanteuse, un jeune homme discret s'inquiète pour l'avenir de cette relation en raison de l'exposition médiatique qu'il subit.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2026/11/13/00/2649782_A.jpg" />
+  </programme>
+  <programme start="20270103125000 +0100" stop="20270103142500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Une victoire pour Noël</title>
+    <desc lang="fr">Peu sociable et bougon, le directeur d'un club de supporters voit sa vie basculer après sa rencontre avec une famille qu'il doit mener à la victoire dans un concours.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/18/28/2765204_A.jpg" />
+  </programme>
+  <programme start="20270103142500 +0100" stop="20270103160000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Une victoire pour Noël : miracle en équipe</title>
+    <desc lang="fr">Une femme et un de ses voisins, amis de longue date, se rapprochent alors qu'un concours de circonstances les pousse à mener une enquête côte à côte.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/17/50/2765032_A.jpg" />
+  </programme>
+  <programme start="20270103160000 +0100" stop="20270103165000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Le Noël sans fin de la famille Berger</title>
+    <desc lang="fr">Un homme qui accueille ses enfants pour la première fois depuis deux ans à l'occasion des fêtes de Noël voit le séjour prendre une tournure des plus inattendues.</desc>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/10/24/2763115_A.jpg" />
+  </programme>
+  <programme start="20270103165000 +0100" stop="20270103174500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Le Noël sans fin de la famille Berger</title>
+    <desc lang="fr">Alors qu'il accueille ses enfants pour la première fois depuis deux ans à l'occasion des fêtes de Noël, un homme voit le séjour de ces derniers prendre une tournure inattendue.</desc>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/10/24/2763115_A.jpg" />
+  </programme>
+  <programme start="20270103174500 +0100" stop="20270103183500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Coup de foudre à Noël</title>
+    <desc lang="fr">A l'approche des fêtes de Noël, une jeune administratrice judiciaire est envoyée en Suède pour fermer une société de fabrication de jouets en bois.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2025/12/31/37/2648094_A.jpg" />
+  </programme>
+  <programme start="20270103183500 +0100" stop="20270103193500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Coup de foudre à Noël</title>
+    <desc lang="fr">Charlotte, qui ne croyait plus en l'amour depuis longtemps, a été charmée par Martial. Mais elle sait qu'elle est en Suède pour briser ses rêves.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2025/12/31/17/2647075_A.jpg" />
+  </programme>
+  <programme start="20270103193500 +0100" stop="20270103194000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20270103194000 +0100" stop="20270103212500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">4 zéros</title>
+    <desc lang="fr">Déterminés à prendre en main la carrière d'un jeune footballeur talentueux, des agents multiplient les coups bas pour tenter de parvenir à leurs fins.</desc>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.voomotion.be/Events/2025/11/25/41/2629314_A.jpg" />
+  </programme>
+  <programme start="20270103212500 +0100" stop="20270103231600 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">En tongs au pied de l'Himalaya</title>
+    <desc lang="fr">Mère célibataire d'un petit garçon autiste, une femme se démène pour le soutenir alors qu'il se trouve dans une période décisive pour son avenir.</desc>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.voomotion.be/Events/2025/11/25/15/2629550_A.jpg" />
   </programme>
 </tv>
