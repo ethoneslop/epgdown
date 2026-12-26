@@ -13,96 +13,128 @@
     <title>Melbourne Cup '25 H/L: Melbourne Cup '25 Horse Racing</title>
     <desc>2025 Melbourne Cup captures the excitement and atmosphere of Australia's most prestigious horse race</desc>
   </programme>
-  <programme start="20261226080000 +0300" stop="20261226103500 +0300" channel="w-sport">
-    <title>WSWC '27 Gr. B: Japan v Puerto Rico</title>
-    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group B from Lima, Peru throughout the stage</desc>
-  </programme>
-  <programme start="20261226103500 +0300" stop="20261226132500 +0300" channel="w-sport">
+  <programme start="20261226080000 +0300" stop="20261226105000 +0300" channel="w-sport">
     <title>USL Superleague '26: GF – Lexington SC v Sporting Jax</title>
     <desc>The 2026 season of the USL Super league will be the 3rd season of US's second tier football league. Watch Grand Final: Lexington SC v Sporting Jax</desc>
   </programme>
-  <programme start="20261226132500 +0300" stop="20261226142500 +0300" channel="w-sport">
-    <title>BWSL H/L Show '26/27: BWSL H/L Show '26/27 EP13</title>
-    <desc>Relive the Barclays WSL's thrilling Gameweek! Experience the drama and intensity of top-tier women's football action</desc>
-  </programme>
-  <programme start="20261226142500 +0300" stop="20261226172500 +0300" channel="w-sport">
-    <title>Malaga Marathon '26</title>
-    <desc>The 2026 GENERALI Málaga Marathon returns on 8 November 2026, offering athletes a notoriously fast, flat and scenic coastal road course through the historic Spanish city</desc>
-  </programme>
-  <programme start="20261226172500 +0300" stop="20261226192500 +0300" channel="w-sport">
-    <title>Barclay's WSL '26/27: Crystal Palace v Manchester City</title>
-    <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Crystal Palace v Manchester City</desc>
-  </programme>
-  <programme start="20261226192500 +0300" stop="20261226230000 +0300" channel="w-sport">
-    <title>WBWC '26 Gr. Rockford: Canada v Australia</title>
-    <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
-  </programme>
-  <programme start="20261226230000 +0300" stop="20261227010000 +0300" channel="w-sport">
-    <title>Frauen Bundesliga '26/27: Wolfsburg v Bayern Munich</title>
-    <desc>The Frauen-Bundesliga is the top level of league competition for women's association football in Germany. Watch Wolfsburg v Bayern Munich</desc>
-  </programme>
-  <programme start="20261227010000 +0300" stop="20261227013000 +0300" channel="w-sport">
-    <title>Titan World Series '26: Titan Desert Morocco '26</title>
-    <desc>The Titan Desert Morocco '26 returns riders to the raw beauty and brutality of the Moroccan Sahara and Atlas Mountains for six days of endurance, navigation and survival</desc>
-  </programme>
-  <programme start="20261227013000 +0300" stop="20261227033000 +0300" channel="w-sport">
-    <title>WSWC '27 Gr. C: Mexico v Netherlands</title>
+  <programme start="20261226105000 +0300" stop="20261226130000 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. C: Mexico v Brazil</title>
     <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
   </programme>
-  <programme start="20261227033000 +0300" stop="20261227040000 +0300" channel="w-sport">
+  <programme start="20261226130000 +0300" stop="20261226140000 +0300" channel="w-sport">
+    <title>⋗ Cricket WTPL: WTPL: Karachi v Faisalabad</title>
+    <desc>The Women Tape Ball Premier League (WTPL) Season 2 is a 7 match cricket tournament featuring four Pakistani city teams</desc>
+  </programme>
+  <programme start="20261226140000 +0300" stop="20261226143000 +0300" channel="w-sport">
     <title>Heroines (S4): Heroines (S4E6)</title>
     <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport</desc>
   </programme>
-  <programme start="20261227040000 +0300" stop="20261227060000 +0300" channel="w-sport">
+  <programme start="20261226143000 +0300" stop="20261226153000 +0300" channel="w-sport">
+    <title>BWSL H/L Show '26/27: BWSL H/L Show '26/27 EP13</title>
+    <desc>Relive the Barclays WSL's thrilling Gameweek! Experience the drama and intensity of top-tier women's football action</desc>
+  </programme>
+  <programme start="20261226153000 +0300" stop="20261226180500 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. B: Japan v Puerto Rico</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group B from Lima, Peru throughout the stage</desc>
+  </programme>
+  <programme start="20261226180500 +0300" stop="20261226200500 +0300" channel="w-sport">
+    <title>Barclay's WSL '26/27: Crystal Palace v Manchester City</title>
+    <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Crystal Palace v Manchester City</desc>
+  </programme>
+  <programme start="20261226200500 +0300" stop="20261226203500 +0300" channel="w-sport">
+    <title>WTPL Season2 H/L: WTPL Karachi v Faisalabad H/L</title>
+    <desc>WTPL Season 2 Highlights features highlights from a 7-match cricket tournament with four Pakistani city teams</desc>
+  </programme>
+  <programme start="20261226203500 +0300" stop="20261227001000 +0300" channel="w-sport">
+    <title>WBWC '26 Gr. Rockford: Canada v Australia</title>
+    <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
+  </programme>
+  <programme start="20261227001000 +0300" stop="20261227021000 +0300" channel="w-sport">
+    <title>Frauen Bundesliga '26/27: Wolfsburg v Bayern Munich</title>
+    <desc>The Frauen-Bundesliga is the top level of league competition for women's association football in Germany. Watch Wolfsburg v Bayern Munich</desc>
+  </programme>
+  <programme start="20261227021000 +0300" stop="20261227041000 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. C: Mexico v Netherlands</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
+  </programme>
+  <programme start="20261227041000 +0300" stop="20261227061000 +0300" channel="w-sport">
     <title>USL Superleague '26: Lexington SC v Sporting Jax</title>
     <desc>The 2026 season of the USL Super league will be the 3rd season of US's second tier football league</desc>
   </programme>
-  <programme start="20261227060000 +0300" stop="20261227080000 +0300" channel="w-sport">
-    <title>WSWC '27 Gr. C: Mexico v Brazil</title>
-    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
+  <programme start="20261227061000 +0300" stop="20261227080000 +0300" channel="w-sport">
+    <title>Global Champions League '26: GCL '26 St Tropez R1</title>
+    <desc>Global Champions League: Premier show jumping at iconic venues worldwide, featuring the world's finest horses and riders</desc>
   </programme>
   <programme start="20261227080000 +0300" stop="20261227093000 +0300" channel="w-sport">
     <title>Malaysian NSL '26: Pahang Tulips v Selangor Angels</title>
     <desc>The Netball Super League (NSL) is Malaysia's top netball competition with eight teams competing throughout the season</desc>
   </programme>
-  <programme start="20261227093000 +0300" stop="20261227100000 +0300" channel="w-sport">
-    <title>Heroines (S3E): Heroines (S3E8)</title>
-    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport</desc>
-  </programme>
-  <programme start="20261227100000 +0300" stop="20261227124000 +0300" channel="w-sport">
+  <programme start="20261227093000 +0300" stop="20261227121000 +0300" channel="w-sport">
     <title>Supertri Final Jersey '26</title>
     <desc>The world's best triathletes descend on Jersey for the Supertri Pro Series Final 2026. High-stakes racing, electric energy, and $800k on the line</desc>
   </programme>
-  <programme start="20261227124000 +0300" stop="20261227131000 +0300" channel="w-sport">
-    <title>MP '26: Cardiff Half Marathon, MP '26</title>
+  <programme start="20261227121000 +0300" stop="20261227124000 +0300" channel="w-sport">
+    <title>MP '26: Trans Sahara Marathon, MP '26</title>
     <desc>Mass Participation celebrates the energy, passion, and spirit of athletes, covering multiple endurance sports from marathons to trail running</desc>
   </programme>
-  <programme start="20261227131000 +0300" stop="20261227161500 +0300" channel="w-sport">
-    <title>Serie A Women's Cup '26: FINAL Juventus v Roma</title>
-    <desc>The Serie A Women's Cup will take place prior to the start of the SERIE A Women season. Watch the Final</desc>
-  </programme>
-  <programme start="20261227161500 +0300" stop="20261227171500 +0300" channel="w-sport">
-    <title>Paris Marathon 2026 '26 H/L</title>
-    <desc>The Paris Marathon on 12 April 2026 brings 55,000+ runners to the 42.195 km race. Starting at the Champs-Élysées, the scenic course passes the Louvre and the Eiffel Tower</desc>
-  </programme>
-  <programme start="20261227171500 +0300" stop="20261227191500 +0300" channel="w-sport">
-    <title>Barclay's WSL '26/27: Brighton v Chelsea</title>
-    <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Brighton v Chelsea</desc>
-  </programme>
-  <programme start="20261227191500 +0300" stop="20261227213000 +0300" channel="w-sport">
-    <title>WBWC '26 Gr. Rockford: Hong Kong v USA</title>
-    <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
-  </programme>
-  <programme start="20261227213000 +0300" stop="20261227214500 +0300" channel="w-sport">
+  <programme start="20261227124000 +0300" stop="20261227130000 +0300" channel="w-sport">
     <title>World Climbing Series '26 H/L: WCS '26 Innsbruck H/L 2</title>
     <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
   </programme>
-  <programme start="20261227214500 +0300" stop="20261227220000 +0300" channel="w-sport">
-    <title>World Climbing Series '26 H/L: WCS '26 Innsbruck H/L 3</title>
-    <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
+  <programme start="20261227130000 +0300" stop="20261227140000 +0300" channel="w-sport">
+    <title>⋗ Cricket WTPL: WTPL: Multan v Lahore</title>
+    <desc>The Women Tape Ball Premier League (WTPL) Season 2 is a 7 match cricket tournament featuring four Pakistani city teams</desc>
   </programme>
-  <programme start="20261227220000 +0300" stop="20261228000000 +0300" channel="w-sport">
+  <programme start="20261227140000 +0300" stop="20261227143000 +0300" channel="w-sport">
+    <title>Heroines (S3E): Heroines (S3E8)</title>
+    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport</desc>
+  </programme>
+  <programme start="20261227143000 +0300" stop="20261227173500 +0300" channel="w-sport">
+    <title>Serie A Women's Cup '26: FINAL Juventus v Roma</title>
+    <desc>The Serie A Women's Cup will take place prior to the start of the SERIE A Women season. Watch the Final</desc>
+  </programme>
+  <programme start="20261227173500 +0300" stop="20261227192500 +0300" channel="w-sport">
+    <title>Barclay's WSL '26/27: Brighton v Chelsea</title>
+    <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Brighton v Chelsea</desc>
+  </programme>
+  <programme start="20261227192500 +0300" stop="20261227213500 +0300" channel="w-sport">
+    <title>WBWC '26 Gr. Rockford: Hong Kong v USA</title>
+    <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
+  </programme>
+  <programme start="20261227213500 +0300" stop="20261227220500 +0300" channel="w-sport">
+    <title>WTPL Season2 H/L: WTPL Multan v Lahore H/L</title>
+    <desc>WTPL Season 2 Highlights features highlights from a 7-match cricket tournament with four Pakistani city teams</desc>
+  </programme>
+  <programme start="20261227220500 +0300" stop="20261228000500 +0300" channel="w-sport">
     <title>Frauen Bundesliga '26/27: Eintracht Frankfurt v Hamburg</title>
     <desc>The Frauen-Bundesliga is the top level of league competition for women's association football in Germany. Watch Eintracht Frankfurt v Hamburg</desc>
+  </programme>
+  <programme start="20261228000500 +0300" stop="20261228003500 +0300" channel="w-sport">
+    <title>Titan Desert Almeria '26</title>
+    <desc>Mountain Bike: Nearly 600 Titans from 27 nationalities, including 60 women, took on four days of endurance, across Mojácar, the Tabernas Desert and the Sierra de Cabrera</desc>
+  </programme>
+  <programme start="20261228003500 +0300" stop="20261228020500 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. C: Netherlands v USA</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
+  </programme>
+  <programme start="20261228020500 +0300" stop="20261228030000 +0300" channel="w-sport">
+    <title>MP '26: Cape to Cape, MP '26</title>
+    <desc>Mass Participation celebrates the energy, passion, and spirit of athletes, covering multiple endurance sports from marathons to trail running</desc>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228045500 +0300" channel="w-sport">
+    <title>USL Superleague '26: Carolina Ascent FC v Lexington</title>
+    <desc>The 2026 season of the USL Super league will be the 3rd season of US's second tier football league. Watch Carolina Ascent FC v Lexington SC</desc>
+  </programme>
+  <programme start="20261228045500 +0300" stop="20261228073000 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. C: Netherlands v China</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228080000 +0300" channel="w-sport">
+    <title>Sports Woman '24</title>
+    <desc>A series of programs highlighting the achievements and challenges facing Women in sport and highlighting the journeys endured on the path to success!</desc>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228100000 +0300" channel="w-sport">
+    <title>Barclay's WSL '26/27: Manchester City v Everton</title>
+    <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Manchester City v Everton</desc>
   </programme>
 </tv>
