@@ -4,618 +4,6 @@
     <display-name>Arirang TV HD</display-name>
     <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/arirang-int.png" />
   </channel>
-  <programme start="20261224225000 +0000" stop="20261224230000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Heritage Walks With Little Friend</title>
-    <desc lang="en">A cultural heritage walk accompanied by Maltese Byeol-yi and Yorkshire Terrier Kka-mi.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/af0a8eb2-2049-4f4d-860a-b20ba3845d5f/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/af0a8eb2-2049-4f4d-860a-b20ba3845d5f/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Moo No Plan</title>
-    <desc lang="en">Moo No Plan is a real-life food and travel documentary series, hosted by Jun Hyun-moo and Kwak Joon-bin (KwakTube).</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Cookery</category>
-    <icon src="https://images.metadata.sky.com/pd-image/43d7e546-78b9-45ad-86ab-52deec1a3bcf/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/43d7e546-78b9-45ad-86ab-52deec1a3bcf/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261224235000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Culture Minutes: K-Now</title>
-    <desc lang="en">Dive into Korean culture with Arirang TV.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/50f9ec88-5669-46b8-9f1f-e85281ac27b7/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/50f9ec88-5669-46b8-9f1f-e85281ac27b7/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261224235000 +0000" stop="20261225000000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Hello, K-Heritage</title>
-    <desc lang="en">Join two international influencers from different cultural backgrounds as they visit locations featured in K-content and explore Korea's national heritage.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/0bba9728-8ae0-46e9-975d-61d23da2939a/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/0bba9728-8ae0-46e9-975d-61d23da2939a/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">The Making Of K-Pop</title>
-    <desc lang="en">A music talk show that covers the journey from the beginnings of Korean popular music to global K-POP.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/30aa203f-a737-49c2-afd9-f111176af073/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/30aa203f-a737-49c2-afd9-f111176af073/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Countryside Escape</title>
-    <desc lang="en">A reality show that captures the growing trend of 'chon-cance' - a countryside vacation enjoyed by international travellers living in cities across Korea.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Travel</category>
-    <icon src="https://images.metadata.sky.com/pd-image/f597ba71-633c-4f9d-8a42-73b78d69ccdb/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/f597ba71-633c-4f9d-8a42-73b78d69ccdb/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">New Day at Arirang</title>
-    <desc lang="en">A special news programme.</desc>
-    <category lang="en">News</category>
-    <icon src="https://images.metadata.sky.com/pd-image/ff081464-1459-439f-a86e-b9bbcd2aad45/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/ff081464-1459-439f-a86e-b9bbcd2aad45/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">News Generation</title>
-    <desc lang="en">The news talk show covers recent trends and current affairs from people of the Millennium and the Zoomers generation.</desc>
-    <category lang="en">News</category>
-    <icon src="https://images.metadata.sky.com/pd-image/17f993b2-b787-484f-9ee8-7d566a1de343/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/17f993b2-b787-484f-9ee8-7d566a1de343/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Culture Crunch</title>
-    <desc lang="en">Want to know more about K-culture? Crunch on a different flavour of K-culture every day with Su Jung on Culture Crunch!</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Travel</category>
-    <icon src="https://images.metadata.sky.com/pd-image/be92f1ab-db87-4c7d-b9a8-0c66cd7f24a2/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/be92f1ab-db87-4c7d-b9a8-0c66cd7f24a2/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Arirang News</title>
-    <desc lang="en">Arirang News provides up-to-the-minute, objective and in-depth coverage of news.</desc>
-    <category lang="en">News</category>
-    <icon src="https://images.metadata.sky.com/pd-image/efd92908-2348-40f6-ad54-657f84938155/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/efd92908-2348-40f6-ad54-657f84938155/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225035000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Sports Beyond</title>
-    <desc lang="en">Smart sports commentator MC Park Jae-min joins forces with a sports-obsessed guest to visit, experience, and verify the cutting-edge K-Sports companies that have earned global recognition.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://images.metadata.sky.com/pd-image/ce0e75e2-3c7c-4fea-a5f3-782407ecc23f/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/ce0e75e2-3c7c-4fea-a5f3-782407ecc23f/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225035000 +0000" stop="20261225050000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Show K-Pop</title>
-    <desc lang="en">Live chart show hosted by ZEROBASEONE's Seok Matthew.</desc>
-    <category lang="en">Entertainment</category>
-    <icon src="https://images.metadata.sky.com/pd-image/680e062f-b2e7-44c1-90ed-2b456d309a8b/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/680e062f-b2e7-44c1-90ed-2b456d309a8b/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Culture Dive</title>
-    <desc lang="en">Welcome to 'K-Culture Dive', where we dive deeper into the heart of Korean culture with daily K-entertainment issues and AI culture news.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/aa69accc-594b-4253-8082-c162dd4080ae/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/aa69accc-594b-4253-8082-c162dd4080ae/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">News Generation</title>
-    <desc lang="en">The news talk show covers recent trends and current affairs from people of the Millennium and the Zoomers generation.</desc>
-    <category lang="en">News</category>
-    <icon src="https://images.metadata.sky.com/pd-image/113e37dd-1f28-466f-906f-b14cc3e56c45/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/113e37dd-1f28-466f-906f-b14cc3e56c45/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225060000 +0000" stop="20261225063000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Moo No Plan</title>
-    <desc lang="en">Moo No Plan is a real-life food and travel documentary series, hosted by Jun Hyun-moo and Kwak Joon-bin (KwakTube).</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Cookery</category>
-    <icon src="https://images.metadata.sky.com/pd-image/48f58d79-e7b6-4bc0-ade2-e4de0f2a3a9c/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/48f58d79-e7b6-4bc0-ade2-e4de0f2a3a9c/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225063000 +0000" stop="20261225065000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Culture Minutes: K-Now</title>
-    <desc lang="en">Dive into Korean culture with Arirang TV.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/2382a6d0-ce0e-4f6c-bac1-19c0ed1e5f11/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/2382a6d0-ce0e-4f6c-bac1-19c0ed1e5f11/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225065000 +0000" stop="20261225070000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Hello, K-Heritage</title>
-    <desc lang="en">Join two international influencers from different cultural backgrounds as they visit locations featured in K-content and explore Korea's national heritage.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/765398b0-02c6-40c3-9080-8053e8a3a044/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/765398b0-02c6-40c3-9080-8053e8a3a044/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225070000 +0000" stop="20261225072000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Sports Beyond</title>
-    <desc lang="en">Smart sports commentator MC Park Jae-min joins forces with a sports-obsessed guest to visit, experience, and verify the cutting-edge K-Sports companies that have earned global recognition.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://images.metadata.sky.com/pd-image/fa590eb4-0e1e-4f40-84a8-b36ba322ec65/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/fa590eb4-0e1e-4f40-84a8-b36ba322ec65/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225072000 +0000" stop="20261225073000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Arirang Special</title>
-    <desc lang="en">'Arirang Special' features a variety of unique and special programmes produced by Arirang TV.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://images.metadata.sky.com/pd-image/9e492c83-0a7c-4f85-811d-a6a90b44e1a5/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/9e492c83-0a7c-4f85-811d-a6a90b44e1a5/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225073000 +0000" stop="20261225080000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">The Making Of K-Pop</title>
-    <desc lang="en">A music talk show that covers the journey from the beginnings of Korean popular music to global K-POP.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/01bf23ac-2760-48fd-ae51-430599fb59de/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/01bf23ac-2760-48fd-ae51-430599fb59de/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">The Daily Report</title>
-    <desc lang="en">A live programme bringing you the latest news and COVID-19 updates from both home and abroad.</desc>
-    <category lang="en">News</category>
-    <icon src="https://images.metadata.sky.com/pd-image/b82f7aff-1b27-4076-9906-4e09574291d8/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/b82f7aff-1b27-4076-9906-4e09574291d8/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Press Perspective</title>
-    <desc lang="en">Arirang TV presents an unbiased view and reliable information of Korea to the world through a wide range of programmes.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Travel</category>
-    <icon src="https://images.metadata.sky.com/pd-image/6391433c-08af-4af1-aa0a-19d417732bf1/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/6391433c-08af-4af1-aa0a-19d417732bf1/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225090000 +0000" stop="20261225100000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Simply K-Pop Gateway To Korea</title>
-    <desc lang="en">A music programme on Arirang TV.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/41e808ca-3a3e-4ee2-990d-68f76940fad9/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/41e808ca-3a3e-4ee2-990d-68f76940fad9/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225100000 +0000" stop="20261225101500 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Culture Minutes: K-People</title>
-    <desc lang="en">Dive into Korean culture with Arirang TV.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/5c3cd16b-c738-4fc5-b715-9edd7dcc3116/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/5c3cd16b-c738-4fc5-b715-9edd7dcc3116/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225101500 +0000" stop="20261225103000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Culture Minutes: K-People</title>
-    <desc lang="en">Dive into Korean culture with Arirang TV.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/58f1249b-a744-4007-8ae2-181fc5014b27/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/58f1249b-a744-4007-8ae2-181fc5014b27/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Countryside Escape</title>
-    <desc lang="en">A reality show that captures the growing trend of 'chon-cance' - a countryside vacation enjoyed by international travellers living in cities across Korea.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Travel</category>
-    <icon src="https://images.metadata.sky.com/pd-image/4d0d7bc3-123d-4186-8b05-8a59410df1ff/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/4d0d7bc3-123d-4186-8b05-8a59410df1ff/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">News Centre</title>
-    <desc lang="en">News Center provides up-to-the-minute, objective and in-depth coverage of news.</desc>
-    <category lang="en">News</category>
-    <icon src="https://images.metadata.sky.com/pd-image/6db3b2c0-6cd1-4fd6-98bd-f52cb1688c0f/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/6db3b2c0-6cd1-4fd6-98bd-f52cb1688c0f/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Within The Frame</title>
-    <desc lang="en">A news program that analyses issues in Korea and outside of it, such as economy, society, culture and politics, through conversations with experts from related fields.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://images.metadata.sky.com/pd-image/d9160a05-4e85-42da-9dd8-faab925377b3/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/d9160a05-4e85-42da-9dd8-faab925377b3/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Culture Dive</title>
-    <desc lang="en">Welcome to 'K-Culture Dive', where we dive deeper into the heart of Korean culture with daily K-entertainment issues and AI culture news.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/78bbb300-0b63-4bac-8e68-a04cc8cfb067/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/78bbb300-0b63-4bac-8e68-a04cc8cfb067/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225123000 +0000" stop="20261225125000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Culture Minutes: K-Now</title>
-    <desc lang="en">Dive into Korean culture with Arirang TV.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/87a3afe0-63c5-4e42-b1fa-abe2fab63241/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/87a3afe0-63c5-4e42-b1fa-abe2fab63241/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225125000 +0000" stop="20261225130000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Hello, K-Heritage</title>
-    <desc lang="en">Join two international influencers from different cultural backgrounds as they visit locations featured in K-content and explore Korea's national heritage.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/8a9430ec-26db-442c-9981-af95257fa23e/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/8a9430ec-26db-442c-9981-af95257fa23e/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225130000 +0000" stop="20261225132000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Sports Beyond</title>
-    <desc lang="en">Smart sports commentator MC Park Jae-min joins forces with a sports-obsessed guest to visit, experience, and verify the cutting-edge K-Sports companies that have earned global recognition.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://images.metadata.sky.com/pd-image/2b1a3636-4fd5-42f0-9251-666567633cf5/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/2b1a3636-4fd5-42f0-9251-666567633cf5/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225132000 +0000" stop="20261225133000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Arirang Special</title>
-    <desc lang="en">'Arirang Special' features a variety of unique and special programmes produced by Arirang TV.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://images.metadata.sky.com/pd-image/1c846d17-2748-4e3f-a9c0-a17b4dd0c7cc/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/1c846d17-2748-4e3f-a9c0-a17b4dd0c7cc/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">The Making Of K-Pop</title>
-    <desc lang="en">A music talk show that covers the journey from the beginnings of Korean popular music to global K-POP.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/7df62efa-6af4-48d3-818e-9bba280446da/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/7df62efa-6af4-48d3-818e-9bba280446da/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225140000 +0000" stop="20261225143000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Press Perspective</title>
-    <desc lang="en">Arirang TV presents an unbiased view and reliable information of Korea to the world through a wide range of programmes.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Travel</category>
-    <icon src="https://images.metadata.sky.com/pd-image/31d16a11-9e13-4ed4-ad37-f2ca92af133f/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/31d16a11-9e13-4ed4-ad37-f2ca92af133f/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225143000 +0000" stop="20261225145000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Arirang Special</title>
-    <desc lang="en">'Arirang Special' features a variety of unique and special programmes produced by Arirang TV.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://images.metadata.sky.com/pd-image/1a2ff95c-2c0e-4665-9ca8-d613dc97c0a2/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/1a2ff95c-2c0e-4665-9ca8-d613dc97c0a2/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225145000 +0000" stop="20261225150000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">The Grand Heritage</title>
-    <desc lang="en">This programme presents the historical value and hidden stories of Korea's world-famous cultural heritage in an aesthetic format.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://images.metadata.sky.com/pd-image/5014c4f3-18d2-465b-bc5a-a54c768e4205/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/5014c4f3-18d2-465b-bc5a-a54c768e4205/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">News Generation</title>
-    <desc lang="en">The news talk show covers recent trends and current affairs from people of the Millennium and the Zoomers generation.</desc>
-    <category lang="en">News</category>
-    <icon src="https://images.metadata.sky.com/pd-image/6654a833-2d5f-4019-a62b-1e69e31341a9/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/6654a833-2d5f-4019-a62b-1e69e31341a9/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Moo No Plan</title>
-    <desc lang="en">Moo No Plan is a real-life food and travel documentary series, hosted by Jun Hyun-moo and Kwak Joon-bin (KwakTube).</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Cookery</category>
-    <icon src="https://images.metadata.sky.com/pd-image/95e92a8d-808e-4738-9435-550af84fdf37/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/95e92a8d-808e-4738-9435-550af84fdf37/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Stage Pan</title>
-    <desc lang="en">Showcasing Korean music played in various styles, and the history of Gugak music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://images.metadata.sky.com/pd-image/45f8aad6-ad42-4c8d-b63a-49dd7c830763/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/45f8aad6-ad42-4c8d-b63a-49dd7c830763/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-  </programme>
-  <programme start="20261225163000 +0000" stop="20261225165000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Drawing Diary</title>
-    <desc lang="en">Take a relaxed stroll around the neighbourhood with Drawing Diary. Exploring the history of familiar places and uncovering hidden gems, the programme captures the everyday scenery of Korea.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/95624ba0-084c-440c-ac25-63f620316f31/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/95624ba0-084c-440c-ac25-63f620316f31/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-  </programme>
-  <programme start="20261225165000 +0000" stop="20261225170000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Fishing In The Museum</title>
-    <desc lang="en">This programme breaks down the boundaries of museums and brings traditional fishing gears to life by visiting the actual sites where they were once used.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/997289d6-c395-4df4-87c5-bf8edf70cfbe/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/997289d6-c395-4df4-87c5-bf8edf70cfbe/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">SmartBiz Accelerators</title>
-    <desc lang="en">Business documentary series introducing a variety of domestic small and medium-sized companies that have achieved continuous growth based on the smart factory project provided by Samsung Electronics.</desc>
-    <category lang="en">Business</category>
-    <icon src="https://images.metadata.sky.com/pd-image/bf714009-18c8-4415-8eec-3dc5f035d3b9/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/bf714009-18c8-4415-8eec-3dc5f035d3b9/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">I'm Live</title>
-    <desc lang="en">'I'm Live' introduces the authentic beauty of Korean contemporary music to the world by discovering genuine Korean musicians as well as their music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://images.metadata.sky.com/pd-image/bcfc8e6f-9f8f-416a-952d-aed2c1fa3ab4/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/bcfc8e6f-9f8f-416a-952d-aed2c1fa3ab4/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Culture Dive</title>
-    <desc lang="en">Welcome to 'K-Culture Dive', where we dive deeper into the heart of Korean culture with daily K-entertainment issues and AI culture news.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/fa4e74f7-f573-4882-b25f-a6d778d6f529/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/fa4e74f7-f573-4882-b25f-a6d778d6f529/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">The Making Of K-Pop</title>
-    <desc lang="en">A music talk show that covers the journey from the beginnings of Korean popular music to global K-POP.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/7a23a718-45ef-41bb-a224-c3385243680d/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/7a23a718-45ef-41bb-a224-c3385243680d/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Within The Frame</title>
-    <desc lang="en">A news program that analyses issues in Korea and outside of it, such as economy, society, culture and politics, through conversations with experts from related fields.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://images.metadata.sky.com/pd-image/9b17cfbc-fca9-411b-b72c-9f0f756984e9/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/9b17cfbc-fca9-411b-b72c-9f0f756984e9/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225193000 +0000" stop="20261225195000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Culture Minutes: K-Now</title>
-    <desc lang="en">Dive into Korean culture with Arirang TV.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/0b1dd61a-036b-4b2f-8df8-f00a54211606/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/0b1dd61a-036b-4b2f-8df8-f00a54211606/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225195000 +0000" stop="20261225200000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Hello, K-Heritage</title>
-    <desc lang="en">Join two international influencers from different cultural backgrounds as they visit locations featured in K-content and explore Korea's national heritage.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/21e91887-8b63-4a72-ab89-f130bc2b25d5/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/21e91887-8b63-4a72-ab89-f130bc2b25d5/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225200000 +0000" stop="20261225203000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Countryside Escape</title>
-    <desc lang="en">A reality show that captures the growing trend of 'chon-cance' - a countryside vacation enjoyed by international travellers living in cities across Korea.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Travel</category>
-    <icon src="https://images.metadata.sky.com/pd-image/1d3a0858-3f1e-4d94-bb20-85175f02c098/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/1d3a0858-3f1e-4d94-bb20-85175f02c098/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Arirang Special</title>
-    <desc lang="en">'Arirang Special' features a variety of unique and special programmes produced by Arirang TV.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://images.metadata.sky.com/pd-image/4147734c-74c2-4b3e-8ce7-fc7f942d6a57/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/4147734c-74c2-4b3e-8ce7-fc7f942d6a57/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">K-Popcon</title>
-    <desc lang="en">K-pop fans around the world, get up close and personal with this unique music programme!</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/17ea869d-c339-4f0c-8f62-be3396afee61/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/17ea869d-c339-4f0c-8f62-be3396afee61/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
-  <programme start="20261225220000 +0000" stop="20261225223000 +0000" channel="ArirangTV.ethone">
-    <title lang="en">Pocket Soundtrack</title>
-    <desc lang="en">In this programme, music takes centre stage in an engaging blend of memorable melodies.</desc>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Homes and Property</category>
-    <icon src="https://images.metadata.sky.com/pd-image/6791e90d-cfe3-4f08-b217-ac1b98c40f1c/16-9" />
-    <icon src="https://images.metadata.sky.com/pd-image/6791e90d-cfe3-4f08-b217-ac1b98c40f1c/3-4" />
-    <video>
-      <quality>HD</quality>
-    </video>
-    <subtitles type="teletext" />
-  </programme>
   <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="ArirangTV.ethone">
     <title lang="en">The Making Of K-Pop</title>
     <desc lang="en">A music talk show that covers the journey from the beginnings of Korean popular music to global K-POP.</desc>
@@ -4159,6 +3547,617 @@
     <category lang="en">Homes and Property</category>
     <icon src="https://images.metadata.sky.com/pd-image/13c037b0-1856-43ac-a695-8fdbd25490a9/16-9" />
     <icon src="https://images.metadata.sky.com/pd-image/13c037b0-1856-43ac-a695-8fdbd25490a9/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">The Making Of K-Pop</title>
+    <desc lang="en">A music talk show that covers the journey from the beginnings of Korean popular music to global K-POP.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3ad8791a-8dbc-4773-98bb-562ba6c829ef/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/3ad8791a-8dbc-4773-98bb-562ba6c829ef/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Countryside Escape</title>
+    <desc lang="en">A reality show that captures the growing trend of 'chon-cance' - a countryside vacation enjoyed by international travellers living in cities across Korea.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Travel</category>
+    <icon src="https://images.metadata.sky.com/pd-image/a4455264-6935-42aa-97b7-92bee67bc8e7/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/a4455264-6935-42aa-97b7-92bee67bc8e7/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101010000 +0000" stop="20270101013000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">New Day at Arirang</title>
+    <desc lang="en">A special news programme.</desc>
+    <category lang="en">News</category>
+    <icon src="https://images.metadata.sky.com/pd-image/78f223a1-a041-455f-9447-062369eefcb2/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/78f223a1-a041-455f-9447-062369eefcb2/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">News Generation</title>
+    <desc lang="en">The news talk show covers recent trends and current affairs from people of the Millennium and the Zoomers generation.</desc>
+    <category lang="en">News</category>
+    <icon src="https://images.metadata.sky.com/pd-image/fc46f906-d12c-4821-9fc4-4ca4b6307674/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/fc46f906-d12c-4821-9fc4-4ca4b6307674/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Culture Crunch</title>
+    <desc lang="en">Want to know more about K-culture? Crunch on a different flavour of K-culture every day with Su Jung on Culture Crunch!</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Travel</category>
+    <icon src="https://images.metadata.sky.com/pd-image/2d80d2e1-84f1-45eb-9dc5-f34e646c8c01/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/2d80d2e1-84f1-45eb-9dc5-f34e646c8c01/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Arirang News</title>
+    <desc lang="en">Arirang News provides up-to-the-minute, objective and in-depth coverage of news.</desc>
+    <category lang="en">News</category>
+    <icon src="https://images.metadata.sky.com/pd-image/380de76a-d845-4a1a-b441-2aeb2145548f/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/380de76a-d845-4a1a-b441-2aeb2145548f/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101033000 +0000" stop="20270101035000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">K-Sports Beyond</title>
+    <desc lang="en">Smart sports commentator MC Park Jae-min joins forces with a sports-obsessed guest to visit, experience, and verify the cutting-edge K-Sports companies that have earned global recognition.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/c0906c03-3d62-4bee-8bd8-98fcfc52bfe1/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/c0906c03-3d62-4bee-8bd8-98fcfc52bfe1/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101035000 +0000" stop="20270101050000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Show K-Pop</title>
+    <desc lang="en">Live chart show hosted by ZEROBASEONE's Seok Matthew.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://images.metadata.sky.com/pd-image/7ede6666-ac68-450b-b969-d87d933d821a/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/7ede6666-ac68-450b-b969-d87d933d821a/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101050000 +0000" stop="20270101053000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">K-Culture Dive</title>
+    <desc lang="en">Welcome to 'K-Culture Dive', where we dive deeper into the heart of Korean culture with daily K-entertainment issues and AI culture news.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/bf877072-41c8-4721-bd3c-beb8981a6c04/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/bf877072-41c8-4721-bd3c-beb8981a6c04/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101053000 +0000" stop="20270101060000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">News Generation</title>
+    <desc lang="en">The news talk show covers recent trends and current affairs from people of the Millennium and the Zoomers generation.</desc>
+    <category lang="en">News</category>
+    <icon src="https://images.metadata.sky.com/pd-image/273ae3f7-8f25-4f65-9afd-3eb2e6638c07/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/273ae3f7-8f25-4f65-9afd-3eb2e6638c07/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101060000 +0000" stop="20270101063000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Moo No Plan</title>
+    <desc lang="en">Moo No Plan is a real-life food and travel documentary series, hosted by Jun Hyun-moo and Kwak Joon-bin (KwakTube).</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Cookery</category>
+    <icon src="https://images.metadata.sky.com/pd-image/683ec31b-b3b4-4fa9-b1f2-777ac45b4168/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/683ec31b-b3b4-4fa9-b1f2-777ac45b4168/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101063000 +0000" stop="20270101065000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">K-Culture Minutes: K-Now</title>
+    <desc lang="en">Dive into Korean culture with Arirang TV.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1ff81380-ed89-411b-aecf-8daf2aa66729/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1ff81380-ed89-411b-aecf-8daf2aa66729/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101065000 +0000" stop="20270101070000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Hello, K-Heritage</title>
+    <desc lang="en">Join two international influencers from different cultural backgrounds as they visit locations featured in K-content and explore Korea's national heritage.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/a06d711f-7a00-4300-b6a1-6e33f03ce2aa/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/a06d711f-7a00-4300-b6a1-6e33f03ce2aa/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101070000 +0000" stop="20270101072000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">K-Sports Beyond</title>
+    <desc lang="en">Smart sports commentator MC Park Jae-min joins forces with a sports-obsessed guest to visit, experience, and verify the cutting-edge K-Sports companies that have earned global recognition.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/dfa1a389-2556-4b26-82a3-fd6ca3fc75c7/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/dfa1a389-2556-4b26-82a3-fd6ca3fc75c7/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101072000 +0000" stop="20270101073000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Arirang Special</title>
+    <desc lang="en">'Arirang Special' features a variety of unique and special programmes produced by Arirang TV.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://images.metadata.sky.com/pd-image/5958e0c8-5105-41cd-9149-6dc10022beae/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/5958e0c8-5105-41cd-9149-6dc10022beae/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101073000 +0000" stop="20270101080000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">The Making Of K-Pop</title>
+    <desc lang="en">A music talk show that covers the journey from the beginnings of Korean popular music to global K-POP.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/f6f9c82e-0ffd-49e9-b1c2-3c3705adeb3c/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/f6f9c82e-0ffd-49e9-b1c2-3c3705adeb3c/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">The Daily Report</title>
+    <desc lang="en">A live programme bringing you the latest news and COVID-19 updates from both home and abroad.</desc>
+    <category lang="en">News</category>
+    <icon src="https://images.metadata.sky.com/pd-image/f85a0645-e6ea-49de-a8c9-a13062f8f46d/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/f85a0645-e6ea-49de-a8c9-a13062f8f46d/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Press Perspective</title>
+    <desc lang="en">Arirang TV presents an unbiased view and reliable information of Korea to the world through a wide range of programmes.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Travel</category>
+    <icon src="https://images.metadata.sky.com/pd-image/a5c5e43f-0dfa-4b7d-9e46-d61aaf53501a/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/a5c5e43f-0dfa-4b7d-9e46-d61aaf53501a/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Overdose On You</title>
+    <desc lang="en">A story of becoming addicted to the one person stronger than any pill.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/23ba67d0-f94b-4cf1-b2ef-9af6c9cda944/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/23ba67d0-f94b-4cf1-b2ef-9af6c9cda944/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Arirang Special</title>
+    <desc lang="en">'Arirang Special' features a variety of unique and special programmes produced by Arirang TV.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://images.metadata.sky.com/pd-image/2d77dd0d-a08c-41cc-8baf-15aa3af4972b/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/2d77dd0d-a08c-41cc-8baf-15aa3af4972b/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101101500 +0000" channel="ArirangTV.ethone">
+    <title lang="en">K-Culture Minutes: K-People</title>
+    <desc lang="en">Dive into Korean culture with Arirang TV.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/beaad081-6da4-427a-b4bd-85bbcf502624/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/beaad081-6da4-427a-b4bd-85bbcf502624/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101101500 +0000" stop="20270101103000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">K-Culture Minutes: K-People</title>
+    <desc lang="en">Dive into Korean culture with Arirang TV.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/67b64bfb-d465-4ea8-87fe-c5d41dba4aea/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/67b64bfb-d465-4ea8-87fe-c5d41dba4aea/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Countryside Escape</title>
+    <desc lang="en">A reality show that captures the growing trend of 'chon-cance' - a countryside vacation enjoyed by international travellers living in cities across Korea.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Travel</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3b383d16-c04c-4f47-b4cd-882450db0dcb/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/3b383d16-c04c-4f47-b4cd-882450db0dcb/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">News Centre</title>
+    <desc lang="en">News Center provides up-to-the-minute, objective and in-depth coverage of news.</desc>
+    <category lang="en">News</category>
+    <icon src="https://images.metadata.sky.com/pd-image/9859a83c-befd-4302-8371-546c53274e5a/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/9859a83c-befd-4302-8371-546c53274e5a/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Within The Frame</title>
+    <desc lang="en">A news program that analyses issues in Korea and outside of it, such as economy, society, culture and politics, through conversations with experts from related fields.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://images.metadata.sky.com/pd-image/dc2e605b-38d9-45b0-9992-8b35cc5fbefc/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/dc2e605b-38d9-45b0-9992-8b35cc5fbefc/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">K-Culture Dive</title>
+    <desc lang="en">Welcome to 'K-Culture Dive', where we dive deeper into the heart of Korean culture with daily K-entertainment issues and AI culture news.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0c89f2c8-39f6-4578-979b-8254a967e948/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0c89f2c8-39f6-4578-979b-8254a967e948/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101125000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">K-Culture Minutes: K-Now</title>
+    <desc lang="en">Dive into Korean culture with Arirang TV.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/2553605b-06df-4376-9828-c5144114410d/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/2553605b-06df-4376-9828-c5144114410d/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101125000 +0000" stop="20270101130000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Hello, K-Heritage</title>
+    <desc lang="en">Join two international influencers from different cultural backgrounds as they visit locations featured in K-content and explore Korea's national heritage.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/71fb7179-e627-4112-a81d-ed414e3edaf5/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/71fb7179-e627-4112-a81d-ed414e3edaf5/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101132000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">K-Sports Beyond</title>
+    <desc lang="en">Smart sports commentator MC Park Jae-min joins forces with a sports-obsessed guest to visit, experience, and verify the cutting-edge K-Sports companies that have earned global recognition.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/4536d320-077c-453c-b87d-218a9a2fcc35/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/4536d320-077c-453c-b87d-218a9a2fcc35/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101132000 +0000" stop="20270101133000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Arirang Special</title>
+    <desc lang="en">'Arirang Special' features a variety of unique and special programmes produced by Arirang TV.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://images.metadata.sky.com/pd-image/02e2874f-b128-4fc4-95d8-cb66165cceb2/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/02e2874f-b128-4fc4-95d8-cb66165cceb2/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101133000 +0000" stop="20270101140000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">The Making Of K-Pop</title>
+    <desc lang="en">A music talk show that covers the journey from the beginnings of Korean popular music to global K-POP.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/5b969102-382d-47d3-ae26-64f04d0b207c/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/5b969102-382d-47d3-ae26-64f04d0b207c/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Press Perspective</title>
+    <desc lang="en">Arirang TV presents an unbiased view and reliable information of Korea to the world through a wide range of programmes.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Travel</category>
+    <icon src="https://images.metadata.sky.com/pd-image/a63514ba-2707-4a6d-b73a-031880d82a65/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/a63514ba-2707-4a6d-b73a-031880d82a65/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101145000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Arirang Special</title>
+    <desc lang="en">'Arirang Special' features a variety of unique and special programmes produced by Arirang TV.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://images.metadata.sky.com/pd-image/99a06a1b-ea48-46c3-8392-01e1091effd4/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/99a06a1b-ea48-46c3-8392-01e1091effd4/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101145000 +0000" stop="20270101150000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">The Grand Heritage</title>
+    <desc lang="en">This programme presents the historical value and hidden stories of Korea's world-famous cultural heritage in an aesthetic format.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1399671f-abd3-47f8-b6fe-df8cc79b02b1/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1399671f-abd3-47f8-b6fe-df8cc79b02b1/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101153000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">News Generation</title>
+    <desc lang="en">The news talk show covers recent trends and current affairs from people of the Millennium and the Zoomers generation.</desc>
+    <category lang="en">News</category>
+    <icon src="https://images.metadata.sky.com/pd-image/82d1000c-2692-41f9-9204-d9ea1fd9ff5a/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/82d1000c-2692-41f9-9204-d9ea1fd9ff5a/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Moo No Plan</title>
+    <desc lang="en">Moo No Plan is a real-life food and travel documentary series, hosted by Jun Hyun-moo and Kwak Joon-bin (KwakTube).</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Cookery</category>
+    <icon src="https://images.metadata.sky.com/pd-image/c0f74296-0f81-4d73-b1ae-710f407f7100/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/c0f74296-0f81-4d73-b1ae-710f407f7100/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">K-Stage Pan</title>
+    <desc lang="en">Showcasing Korean music played in various styles, and the history of Gugak music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1e9c5afe-0a24-45ef-ab28-8efa4a079b22/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1e9c5afe-0a24-45ef-ab28-8efa4a079b22/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101165000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Drawing Diary</title>
+    <desc lang="en">Take a relaxed stroll around the neighbourhood with Drawing Diary. Exploring the history of familiar places and uncovering hidden gems, the programme captures the everyday scenery of Korea.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/ca1e11b5-2585-4477-9216-afc37846f066/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/ca1e11b5-2585-4477-9216-afc37846f066/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101165000 +0000" stop="20270101170000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Fishing In The Museum</title>
+    <desc lang="en">This programme breaks down the boundaries of museums and brings traditional fishing gears to life by visiting the actual sites where they were once used.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/65827e47-ca07-4156-85a3-52bc283ff8e2/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/65827e47-ca07-4156-85a3-52bc283ff8e2/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">SmartBiz Accelerators</title>
+    <desc lang="en">Business documentary series introducing a variety of domestic small and medium-sized companies that have achieved continuous growth based on the smart factory project provided by Samsung Electronics.</desc>
+    <category lang="en">Business</category>
+    <icon src="https://images.metadata.sky.com/pd-image/bfd3f266-3b30-4158-b791-293751f14915/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/bfd3f266-3b30-4158-b791-293751f14915/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">I'm Live</title>
+    <desc lang="en">'I'm Live' introduces the authentic beauty of Korean contemporary music to the world by discovering genuine Korean musicians as well as their music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://images.metadata.sky.com/pd-image/06c70683-a8a6-490d-a902-bf208a5aebe7/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/06c70683-a8a6-490d-a902-bf208a5aebe7/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">K-Culture Dive</title>
+    <desc lang="en">Welcome to 'K-Culture Dive', where we dive deeper into the heart of Korean culture with daily K-entertainment issues and AI culture news.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/cdef06cd-7fc8-48a3-ad5c-9775e3c93d64/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/cdef06cd-7fc8-48a3-ad5c-9775e3c93d64/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">The Making Of K-Pop</title>
+    <desc lang="en">A music talk show that covers the journey from the beginnings of Korean popular music to global K-POP.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0d5f33cc-7fba-40dc-a8bd-335f677e3101/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0d5f33cc-7fba-40dc-a8bd-335f677e3101/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Within The Frame</title>
+    <desc lang="en">A news program that analyses issues in Korea and outside of it, such as economy, society, culture and politics, through conversations with experts from related fields.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3e54e4b4-95b9-40c7-9fad-384793c7ac6e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/3e54e4b4-95b9-40c7-9fad-384793c7ac6e/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101193000 +0000" stop="20270101195000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">K-Culture Minutes: K-Now</title>
+    <desc lang="en">Dive into Korean culture with Arirang TV.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/426feece-a751-46fc-804b-99cc4e8dbb9c/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/426feece-a751-46fc-804b-99cc4e8dbb9c/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101195000 +0000" stop="20270101200000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Hello, K-Heritage</title>
+    <desc lang="en">Join two international influencers from different cultural backgrounds as they visit locations featured in K-content and explore Korea's national heritage.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/97b90a64-4dfe-481a-be9a-a1ce92a2323c/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/97b90a64-4dfe-481a-be9a-a1ce92a2323c/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Countryside Escape</title>
+    <desc lang="en">A reality show that captures the growing trend of 'chon-cance' - a countryside vacation enjoyed by international travellers living in cities across Korea.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Travel</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0b0a75f8-2f19-4aba-b123-7a0158f3eff0/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0b0a75f8-2f19-4aba-b123-7a0158f3eff0/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Arirang Special</title>
+    <desc lang="en">'Arirang Special' features a variety of unique and special programmes produced by Arirang TV.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://images.metadata.sky.com/pd-image/196a1674-e00b-4979-95f8-e25797ea3e0f/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/196a1674-e00b-4979-95f8-e25797ea3e0f/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">K-Popcon</title>
+    <desc lang="en">K-pop fans around the world, get up close and personal with this unique music programme!</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/ba668181-4299-45fe-ab53-bdb3bb7f39fa/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/ba668181-4299-45fe-ab53-bdb3bb7f39fa/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Pocket Soundtrack</title>
+    <desc lang="en">In this programme, music takes centre stage in an engaging blend of memorable melodies.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/db79c9a0-e0c4-4a88-81e1-fcbdb8b7290e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/db79c9a0-e0c4-4a88-81e1-fcbdb8b7290e/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">The Making Of K-Pop</title>
+    <desc lang="en">A music talk show that covers the journey from the beginnings of Korean popular music to global K-POP.</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Homes and Property</category>
+    <icon src="https://images.metadata.sky.com/pd-image/9c663e42-3526-420d-8b94-2fc6389deef2/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/9c663e42-3526-420d-8b94-2fc6389deef2/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Moo No Plan</title>
+    <desc lang="en">Moo No Plan is a real-life food and travel documentary series, hosted by Jun Hyun-moo and Kwak Joon-bin (KwakTube).</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Cookery</category>
+    <icon src="https://images.metadata.sky.com/pd-image/90e97bb5-60fa-44ff-90c7-9716f65920b9/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/90e97bb5-60fa-44ff-90c7-9716f65920b9/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="ArirangTV.ethone">
+    <title lang="en">Moo No Plan</title>
+    <desc lang="en">Moo No Plan is a real-life food and travel documentary series, hosted by Jun Hyun-moo and Kwak Joon-bin (KwakTube).</desc>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Cookery</category>
+    <icon src="https://images.metadata.sky.com/pd-image/7032c116-2ff0-4e6e-b753-f272acfaf070/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/7032c116-2ff0-4e6e-b753-f272acfaf070/3-4" />
     <video>
       <quality>HD</quality>
     </video>
