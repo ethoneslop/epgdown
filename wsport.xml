@@ -5,58 +5,6 @@
     <display-name>W-Sport HD</display-name>
     <icon src="https://abc.doas.top/picons/w-sport.png" />
   </channel>
-  <programme start="20261225063000 +0300" stop="20261225080000 +0300" channel="w-sport">
-    <title>Malaysia Regional Cup '26: Wildcats v Sneakers</title>
-    <desc>The NSL Regional Cup 2026 is a new elite event: 3 NSL teams and 1 guest face off in a round-robin. The top two then battle for the trophy in a high-stakes championship final</desc>
-  </programme>
-  <programme start="20261225080000 +0300" stop="20261225095500 +0300" channel="w-sport">
-    <title>Malaysian NSL '26: FINAL</title>
-    <desc>The Netball Super League (NSL) is Malaysia's top netball competition with eight teams competing throughout the season</desc>
-  </programme>
-  <programme start="20261225095500 +0300" stop="20261225114000 +0300" channel="w-sport">
-    <title>WSWC '27 Gr. B: Venezuela v Puerto Rico Repechag</title>
-    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group B from Lima, Peru throughout the stage</desc>
-  </programme>
-  <programme start="20261225114000 +0300" stop="20261225143500 +0300" channel="w-sport">
-    <title>USL Superleague '26: Carolina Ascent v Lexington SC</title>
-    <desc>The 2026 season of the USL Super league will be the 3rd season of US's second tier football league. Watch Carolina Ascent FC v Lexington SC</desc>
-  </programme>
-  <programme start="20261225143500 +0300" stop="20261225165000 +0300" channel="w-sport">
-    <title>WBWC '26 Gr. Rockford: Hong Kong v USA</title>
-    <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
-  </programme>
-  <programme start="20261225165000 +0300" stop="20261225172000 +0300" channel="w-sport">
-    <title>Women's Football Weekly</title>
-    <desc>All the latest football news from the Women's Football Weekly</desc>
-  </programme>
-  <programme start="20261225172000 +0300" stop="20261225185000 +0300" channel="w-sport">
-    <title>Netball Super League '25: Grand Final – Pulse v Lightning</title>
-    <desc>The Netball Super League features the 8 Top Netball franchises from across the United Kingdom. Watch Grand Final – London Pulse v Loughborough Lightning</desc>
-  </programme>
-  <programme start="20261225185000 +0300" stop="20261225195000 +0300" channel="w-sport">
-    <title>The Route du Rhum '26: Route du Rhum '26 Highlights</title>
-    <desc>This legendary race brings together the world's best sailors and passionate amateurs on the same start line. Skippers will race 6,562 kilometers across the Atlantic</desc>
-  </programme>
-  <programme start="20261225195000 +0300" stop="20261225215000 +0300" channel="w-sport">
-    <title>Spartan Race '26: Spartan Race 100m and Sprint Hvar</title>
-    <desc>The Spartan Race World Championships Series are the ultimate test of grit, strength, and determination</desc>
-  </programme>
-  <programme start="20261225215000 +0300" stop="20261225225000 +0300" channel="w-sport">
-    <title>BWSL H/L Show '26/27: BWSL H/L Show '26/27 EP13</title>
-    <desc>Relive the Barclays WSL's thrilling Gameweek! Experience the drama and intensity of top-tier women's football action</desc>
-  </programme>
-  <programme start="20261225225000 +0300" stop="20261226015500 +0300" channel="w-sport">
-    <title>Serie A Women's Cup '26: FINAL Juventus v Roma</title>
-    <desc>The Serie A Women's Cup will take place prior to the start of the SERIE A Women season. Watch the Final</desc>
-  </programme>
-  <programme start="20261226015500 +0300" stop="20261226044500 +0300" channel="w-sport">
-    <title>USL Superleague '26: GF – Lexington SC v Sporting Jax</title>
-    <desc>The 2026 season of the USL Super league will be the 3rd season of US's second tier football league. Watch Grand Final: Lexington SC v Sporting Jax</desc>
-  </programme>
-  <programme start="20261226044500 +0300" stop="20261226052500 +0300" channel="w-sport">
-    <title>Spartan Race '26: Spartan Race '26 Chiang Rai H/L</title>
-    <desc>The Spartan Race World Championships Series are the ultimate test of grit, strength, and determination</desc>
-  </programme>
   <programme start="20261226052500 +0300" stop="20261226072500 +0300" channel="w-sport">
     <title>Barclay's WSL '26/27: Manchester Utd v Manchester City</title>
     <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Manchester United v Manchester City</desc>
@@ -124,5 +72,37 @@
   <programme start="20261227100000 +0300" stop="20261227124000 +0300" channel="w-sport">
     <title>Supertri Final Jersey '26</title>
     <desc>The world's best triathletes descend on Jersey for the Supertri Pro Series Final 2026. High-stakes racing, electric energy, and $800k on the line</desc>
+  </programme>
+  <programme start="20261227124000 +0300" stop="20261227131000 +0300" channel="w-sport">
+    <title>MP '26: Cardiff Half Marathon, MP '26</title>
+    <desc>Mass Participation celebrates the energy, passion, and spirit of athletes, covering multiple endurance sports from marathons to trail running</desc>
+  </programme>
+  <programme start="20261227131000 +0300" stop="20261227161500 +0300" channel="w-sport">
+    <title>Serie A Women's Cup '26: FINAL Juventus v Roma</title>
+    <desc>The Serie A Women's Cup will take place prior to the start of the SERIE A Women season. Watch the Final</desc>
+  </programme>
+  <programme start="20261227161500 +0300" stop="20261227171500 +0300" channel="w-sport">
+    <title>Paris Marathon 2026 '26 H/L</title>
+    <desc>The Paris Marathon on 12 April 2026 brings 55,000+ runners to the 42.195 km race. Starting at the Champs-Élysées, the scenic course passes the Louvre and the Eiffel Tower</desc>
+  </programme>
+  <programme start="20261227171500 +0300" stop="20261227191500 +0300" channel="w-sport">
+    <title>Barclay's WSL '26/27: Brighton v Chelsea</title>
+    <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Brighton v Chelsea</desc>
+  </programme>
+  <programme start="20261227191500 +0300" stop="20261227213000 +0300" channel="w-sport">
+    <title>WBWC '26 Gr. Rockford: Hong Kong v USA</title>
+    <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
+  </programme>
+  <programme start="20261227213000 +0300" stop="20261227214500 +0300" channel="w-sport">
+    <title>World Climbing Series '26 H/L: WCS '26 Innsbruck H/L 2</title>
+    <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
+  </programme>
+  <programme start="20261227214500 +0300" stop="20261227220000 +0300" channel="w-sport">
+    <title>World Climbing Series '26 H/L: WCS '26 Innsbruck H/L 3</title>
+    <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
+  </programme>
+  <programme start="20261227220000 +0300" stop="20261228000000 +0300" channel="w-sport">
+    <title>Frauen Bundesliga '26/27: Eintracht Frankfurt v Hamburg</title>
+    <desc>The Frauen-Bundesliga is the top level of league competition for women's association football in Germany. Watch Eintracht Frankfurt v Hamburg</desc>
   </programme>
 </tv>
