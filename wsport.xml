@@ -5,74 +5,6 @@
     <display-name>W-Sport HD</display-name>
     <icon src="https://abc.doas.top/picons/w-sport.png" />
   </channel>
-  <programme start="20261227061000 +0300" stop="20261227080000 +0300" channel="w-sport">
-    <title>Global Champions League '26: GCL '26 St Tropez R1</title>
-    <desc>Global Champions League: Premier show jumping at iconic venues worldwide, featuring the world's finest horses and riders</desc>
-  </programme>
-  <programme start="20261227080000 +0300" stop="20261227093000 +0300" channel="w-sport">
-    <title>Malaysian NSL '26: Pahang Tulips v Selangor Angels</title>
-    <desc>The Netball Super League (NSL) is Malaysia's top netball competition with eight teams competing throughout the season</desc>
-  </programme>
-  <programme start="20261227093000 +0300" stop="20261227121000 +0300" channel="w-sport">
-    <title>Supertri Final Jersey '26</title>
-    <desc>The world's best triathletes descend on Jersey for the Supertri Pro Series Final 2026. High-stakes racing, electric energy, and $800k on the line</desc>
-  </programme>
-  <programme start="20261227121000 +0300" stop="20261227124000 +0300" channel="w-sport">
-    <title>MP '26: Trans Sahara Marathon, MP '26</title>
-    <desc>Mass Participation celebrates the energy, passion, and spirit of athletes, covering multiple endurance sports from marathons to trail running</desc>
-  </programme>
-  <programme start="20261227124000 +0300" stop="20261227130000 +0300" channel="w-sport">
-    <title>World Climbing Series '26 H/L: WCS '26 Innsbruck H/L 2</title>
-    <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
-  </programme>
-  <programme start="20261227130000 +0300" stop="20261227140000 +0300" channel="w-sport">
-    <title>⋗ Cricket WTPL: WTPL: Multan v Lahore</title>
-    <desc>The Women Tape Ball Premier League (WTPL) Season 2 is a 7 match cricket tournament featuring four Pakistani city teams</desc>
-  </programme>
-  <programme start="20261227140000 +0300" stop="20261227143000 +0300" channel="w-sport">
-    <title>Heroines (S3E): Heroines (S3E8)</title>
-    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport</desc>
-  </programme>
-  <programme start="20261227143000 +0300" stop="20261227173500 +0300" channel="w-sport">
-    <title>Serie A Women's Cup '26: FINAL Juventus v Roma</title>
-    <desc>The Serie A Women's Cup will take place prior to the start of the SERIE A Women season. Watch the Final</desc>
-  </programme>
-  <programme start="20261227173500 +0300" stop="20261227192500 +0300" channel="w-sport">
-    <title>Barclay's WSL '26/27: Brighton v Chelsea</title>
-    <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Brighton v Chelsea</desc>
-  </programme>
-  <programme start="20261227192500 +0300" stop="20261227213500 +0300" channel="w-sport">
-    <title>WBWC '26 Gr. Rockford: Hong Kong v USA</title>
-    <desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
-  </programme>
-  <programme start="20261227213500 +0300" stop="20261227220500 +0300" channel="w-sport">
-    <title>WTPL Season2 H/L: WTPL Multan v Lahore H/L</title>
-    <desc>WTPL Season 2 Highlights features highlights from a 7-match cricket tournament with four Pakistani city teams</desc>
-  </programme>
-  <programme start="20261227220500 +0300" stop="20261228000500 +0300" channel="w-sport">
-    <title>Frauen Bundesliga '26/27: Eintracht Frankfurt v Hamburg</title>
-    <desc>The Frauen-Bundesliga is the top level of league competition for women's association football in Germany. Watch Eintracht Frankfurt v Hamburg</desc>
-  </programme>
-  <programme start="20261228000500 +0300" stop="20261228003500 +0300" channel="w-sport">
-    <title>Titan Desert Almeria '26</title>
-    <desc>Mountain Bike: Nearly 600 Titans from 27 nationalities, including 60 women, took on four days of endurance, across Mojácar, the Tabernas Desert and the Sierra de Cabrera</desc>
-  </programme>
-  <programme start="20261228003500 +0300" stop="20261228020500 +0300" channel="w-sport">
-    <title>WSWC '27 Gr. C: Netherlands v USA</title>
-    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
-  </programme>
-  <programme start="20261228020500 +0300" stop="20261228030000 +0300" channel="w-sport">
-    <title>MP '26: Cape to Cape, MP '26</title>
-    <desc>Mass Participation celebrates the energy, passion, and spirit of athletes, covering multiple endurance sports from marathons to trail running</desc>
-  </programme>
-  <programme start="20261228030000 +0300" stop="20261228045500 +0300" channel="w-sport">
-    <title>USL Superleague '26: Carolina Ascent FC v Lexington</title>
-    <desc>The 2026 season of the USL Super league will be the 3rd season of US's second tier football league. Watch Carolina Ascent FC v Lexington SC</desc>
-  </programme>
-  <programme start="20261228045500 +0300" stop="20261228073000 +0300" channel="w-sport">
-    <title>WSWC '27 Gr. C: Netherlands v China</title>
-    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
-  </programme>
   <programme start="20261228073000 +0300" stop="20261228080000 +0300" channel="w-sport">
     <title>Sports Woman '24</title>
     <desc>A series of programs highlighting the achievements and challenges facing Women in sport and highlighting the journeys endured on the path to success!</desc>
@@ -80,5 +12,133 @@
   <programme start="20261228080000 +0300" stop="20261228100000 +0300" channel="w-sport">
     <title>Barclay's WSL '26/27: Manchester City v Everton</title>
     <desc>The Barclays WSL is the top flight of Women's Football in England and is one of the best women's football leagues across the world. Watch Manchester City v Everton</desc>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228110000 +0300" channel="w-sport">
+    <title>Snow League '26/27: World Challenge Cardrona, NZL</title>
+    <desc>This global invitation-only event designed to celebrate international competition and showcase the league's top athletes across snowboarding and freeskiing halfpipe</desc>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228130000 +0300" channel="w-sport">
+    <title>Frauen Bundesliga '26/27: Hamburg v Bayern Munich</title>
+    <desc>The Frauen-Bundesliga is the top level of league competition for women's association football in Germany. Watch Hamburg v Bayern Munich</desc>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228140000 +0300" channel="w-sport">
+    <title>⋗ Cricket WTPL: WTPL: Karachi v Multan</title>
+    <desc>The Women Tape Ball Premier League (WTPL) Season 2 is a 7 match cricket tournament featuring four Pakistani city teams</desc>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="w-sport">
+    <title>Heroines (S3E): Heroines (S3E9)</title>
+    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport</desc>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228160000 +0300" channel="w-sport">
+    <title>Courmayeur Cup '26: SF1 Imoco Conegliano v Novara</title>
+    <desc>This tournament serves as the official curtain-raiser for the Italian domestic women's volleyball season. Four powerhouse clubs clash at the Courmayeur Sport Center</desc>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228180000 +0300" channel="w-sport">
+    <title>Serie A Women 2026/27: Juventus v Como</title>
+    <desc>Serie A Women is the highest league of women's football in Italy. Wattch Juventus v Como</desc>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228201500 +0300" channel="w-sport">
+    <title>2026 ATHLOS season: 2026 ATHLOS London</title>
+    <desc>6 elite women athletes compete across 7 disciplines 100m, 200m, 400m, 800m, mile, 100m hurdles and long jump in ATHLOS London and ATHLOS NYC</desc>
+  </programme>
+  <programme start="20261228201500 +0300" stop="20261228204500 +0300" channel="w-sport">
+    <title>WTPL Season2 H/L: WTPL Karachi v Multan H/L</title>
+    <desc>WTPL Season 2 Highlights features highlights from a 7-match cricket tournament with four Pakistani city teams</desc>
+  </programme>
+  <programme start="20261228204500 +0300" stop="20261228214500 +0300" channel="w-sport">
+    <title>Cricket WTPL: WTPL: Karachi v Faisalabad</title>
+    <desc>The Women Tape Ball Premier League (WTPL) Season 2 is a 7 match cricket tournament featuring four Pakistani city teams</desc>
+  </programme>
+  <programme start="20261228214500 +0300" stop="20261229000000 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. C: New Zealand v Mexico</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
+  </programme>
+  <programme start="20261229000000 +0300" stop="20261229013000 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. C: USA v New Zealand</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
+  </programme>
+  <programme start="20261229013000 +0300" stop="20261229043000 +0300" channel="w-sport">
+    <title>Madrid Marathon '26</title>
+    <desc>The 40th edition of the race will see some of the finest exponents in the sport will tackle the streets of Seville over 42.2 kms on route that regularly sees records tumble</desc>
+  </programme>
+  <programme start="20261229043000 +0300" stop="20261229060000 +0300" channel="w-sport">
+    <title>Malaysia Regional Cup '26: Jewels v Marvels</title>
+    <desc>The NSL Regional Cup 2026 is a new elite event: 3 NSL teams and 1 guest face off in a round-robin. The top two then battle for the trophy in a high-stakes championship final</desc>
+  </programme>
+  <programme start="20261229060000 +0300" stop="20261229080000 +0300" channel="w-sport">
+    <title>Serie A Women's Cup '26: Como 1907 v Juventus</title>
+    <desc>The Serie A Women's Cup will take place prior to the start of the SERIE A Women season. Watch Como 1907 v Juventus</desc>
+  </programme>
+  <programme start="20261229080000 +0300" stop="20261229101500 +0300" channel="w-sport">
+    <title>2026 ATHLOS season: 2026 ATHLOS London</title>
+    <desc>6 elite women athletes compete across 7 disciplines 100m, 200m, 400m, 800m, mile, 100m hurdles and long jump in ATHLOS London and ATHLOS NYC</desc>
+  </programme>
+  <programme start="20261229101500 +0300" stop="20261229114500 +0300" channel="w-sport">
+    <title>Malaysian NSL '26: Kedah Sunshine v Melaka Mystic</title>
+    <desc>The Netball Super League (NSL) is Malaysia's top netball competition with eight teams competing throughout the season</desc>
+  </programme>
+  <programme start="20261229114500 +0300" stop="20261229130000 +0300" channel="w-sport">
+    <title>MP '26: Le Marathon des Sables, MP '26</title>
+    <desc>Mass Participation celebrates the energy, passion, and spirit of athletes, covering multiple endurance sports from marathons to trail running</desc>
+  </programme>
+  <programme start="20261229130000 +0300" stop="20261229140000 +0300" channel="w-sport">
+    <title>⋗ Cricket WTPL: WTPL: Faisalabad v Lahore</title>
+    <desc>The Women Tape Ball Premier League (WTPL) Season 2 is a 7 match cricket tournament featuring four Pakistani city teams</desc>
+  </programme>
+  <programme start="20261229140000 +0300" stop="20261229143000 +0300" channel="w-sport">
+    <title>Heroines (S3E): Heroines (S3E10)</title>
+    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport</desc>
+  </programme>
+  <programme start="20261229143000 +0300" stop="20261229171000 +0300" channel="w-sport">
+    <title>Dutch Masters Grand Slam '26</title>
+    <desc>The Dutch Masters is one of the most highly rates Show Jumping events in the world feature the cream of the best horses and riders from the Equestrian universe</desc>
+  </programme>
+  <programme start="20261229171000 +0300" stop="20261229185000 +0300" channel="w-sport">
+    <title>Courmayeur Cup '26: SF2 Scandicci v Milano</title>
+    <desc>This tournament serves as the official curtain-raiser for the Italian domestic women's volleyball season. Four powerhouse clubs clash at the Courmayeur Sport Center</desc>
+  </programme>
+  <programme start="20261229185000 +0300" stop="20261229205000 +0300" channel="w-sport">
+    <title>Spartan Race '26: Spartan Race 100m and Sprint Hvar</title>
+    <desc>The Spartan Race World Championships Series are the ultimate test of grit, strength, and determination</desc>
+  </programme>
+  <programme start="20261229205000 +0300" stop="20261229212000 +0300" channel="w-sport">
+    <title>WTPL Season2 H/L: WTPL Faisalabad v Lahore H/L</title>
+    <desc>WTPL Season 2 Highlights features highlights from a 7-match cricket tournament with four Pakistani city teams</desc>
+  </programme>
+  <programme start="20261229212000 +0300" stop="20261229223000 +0300" channel="w-sport">
+    <title>Cricket WTPL: WTPL: Multan v Lahore</title>
+    <desc>The Women Tape Ball Premier League (WTPL) Season 2 is a 7 match cricket tournament featuring four Pakistani city teams</desc>
+  </programme>
+  <programme start="20261229223000 +0300" stop="20261229230000 +0300" channel="w-sport">
+    <title>Heroines (S3E): Heroines (S3E3)</title>
+    <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport</desc>
+  </programme>
+  <programme start="20261229230000 +0300" stop="20261230011000 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. C: Brazil v Netherlands</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
+  </programme>
+  <programme start="20261230011000 +0300" stop="20261230021000 +0300" channel="w-sport">
+    <title>MP '26: Cape to Cape, MP '26</title>
+    <desc>Mass Participation celebrates the energy, passion, and spirit of athletes, covering multiple endurance sports from marathons to trail running</desc>
+  </programme>
+  <programme start="20261230021000 +0300" stop="20261230043000 +0300" channel="w-sport">
+    <title>WSWC '27 Gr. C: Mexico v China</title>
+    <desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group C from Oklahoma, USA throughout the stage</desc>
+  </programme>
+  <programme start="20261230043000 +0300" stop="20261230060000 +0300" channel="w-sport">
+    <title>Malaysia Regional Cup '26: Sneakers v Marvels</title>
+    <desc>The NSL Regional Cup 2026 is a new elite event: 3 NSL teams and 1 guest face off in a round-robin. The top two then battle for the trophy in a high-stakes championship final</desc>
+  </programme>
+  <programme start="20261230060000 +0300" stop="20261230080000 +0300" channel="w-sport">
+    <title>Serie A Women's Cup '26: Fiorentina v Sassuolo</title>
+    <desc>The Serie A Women's Cup will take place prior to the start of the SERIE A Women season. Watch Fiorentina v Sassuolo</desc>
+  </programme>
+  <programme start="20261230080000 +0300" stop="20261230093000 +0300" channel="w-sport">
+    <title>Malaysian NSL '26: Perak Phoenix v Selangor Angels</title>
+    <desc>The Netball Super League (NSL) is Malaysia's top netball competition with eight teams competing throughout the season</desc>
+  </programme>
+  <programme start="20261230093000 +0300" stop="20261230113000 +0300" channel="w-sport">
+    <title>Spartan Race '26: Spartan Race 100m and Sprint Hvar</title>
+    <desc>The Spartan Race World Championships Series are the ultimate test of grit, strength, and determination</desc>
   </programme>
 </tv>
