@@ -4,111 +4,6 @@
     <display-name>RMC Sport Access</display-name>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~504383ed5d72c2ed.png/480x480/quality/100/rmc-sport-access-1.png" />
   </channel>
-  <programme start="20261227000000 +0100" stop="20261227030000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">ONE Championship</title>
-    <sub-title lang="fr">Les meilleurs combats, partie 1</sub-title>
-    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,</desc>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/0/16839045.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227030000 +0100" stop="20261227060000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">L'année du Zuffa Boxing</title>
-    <sub-title lang="fr">Partie 1</sub-title>
-    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
-    <category lang="fr">Documentaire sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227060000 +0100" stop="20261227070000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 13. Poids super-moyens : Bruno Surace - Kamil Bednarek</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227070000 +0100" stop="20261227100000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">L'année du Zuffa Boxing</title>
-    <sub-title lang="fr">Partie 2</sub-title>
-    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
-    <category lang="fr">Documentaire sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227100000 +0100" stop="20261227130000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">L'Or des tricolores</title>
-    <desc lang="fr">Retour sur les titres décrochés par les judokas et judokates français, lors de cette année 2026.</desc>
-    <category lang="fr">Documentaire sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/4/7/15187740.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227130000 +0100" stop="20261227131500 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227131500 +0100" stop="20261227161500 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">ONE Championship</title>
-    <sub-title lang="fr">Les meilleurs combats, partie 1</sub-title>
-    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,</desc>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/0/16839045.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227161500 +0100" stop="20261227191500 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">ONE Championship</title>
-    <sub-title lang="fr">Les meilleurs combats, partie 2</sub-title>
-    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,</desc>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/0/16839045.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227191500 +0100" stop="20261227203000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Baba Versus</title>
-    <sub-title lang="fr">Salahdine Parnasse</sub-title>
-    <desc lang="fr">Salahdine Parnasse se dévoile comme jamais dans ce nouvel épisode de Baba Versus. Le Français a déjà conquis l'Europe alors qu'il n'a même pas passé la trentaine. Double champion du KSW et star du MMA en France, Parnasse est aujourd'hui une figure incontournable des sports de combat dans l'Hexagone. Retrouvez son entretien exclusif. Comme toujours, le Lion de l'Atlas évoque tous les sujets sans langue de bois. De son enfance à sa nouvelle vie de papa et de protecteur de sa famille, en passant par sa carrière en MMA et en boxe.</desc>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/6/15187620.jpg" />
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227203000 +0100" stop="20261227210000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227210000 +0100" stop="20261228000000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">ONE Championship</title>
-    <sub-title lang="fr">Les meilleurs combats, partie 1</sub-title>
-    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,</desc>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/0/16839045.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
   <programme start="20261228000000 +0100" stop="20261228030000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">ONE Championship</title>
     <sub-title lang="fr">Les meilleurs combats, partie 2</sub-title>
@@ -586,83 +481,116 @@
     </rating>
   </programme>
   <programme start="20270101000000 +0100" stop="20270101030000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
-    <sub-title lang="fr">Brianna Ste-Marie - Aurelie Le Vern. UFC BJJ. UFC BJJ 14. Poids plumes.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~7c9d40d49fb97d5d.jpeg/640x360/quality/80/jiu-jitsu-bresilien-ufc-bjj.jpg" />
-    <previously-shown />
+    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ | Brianna Ste-Marie / Aurelie Le Vern</title>
+    <sub-title lang="fr">Jitsu</sub-title>
+    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
+    <category lang="fr">Arts martiaux</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101030000 +0100" stop="20270101053000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Kickboxing : ONE Friday Fights</title>
-    <sub-title lang="fr">ONE Friday Fights. ONE Friday Fights 183.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~42c9317d600a833c.jpeg/640x360/quality/80/kickboxing-one-friday-fights.jpg" />
-    <previously-shown />
+    <desc lang="fr">L'Ecossais Nico Carrillo et le Franco-Thaïlandais Nabil Anane s'affrontent lors d'une revanche très attendue pour le titre mondial ONE Featherweight Muay Thai, au Lumpinee Stadium de Bangkok, en Thaïlande.</desc>
+    <category lang="fr">Boxe</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/8/15969808.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101053000 +0100" stop="20270101060000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format Boxe</title>
     <sub-title lang="fr">Zuffa Boxing 5. Poids plumes : Azat Hovhannisyan - Eduardo Baez</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6abd63b63427d7e8.jpeg/640x360/quality/80/format-boxe.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101070000 +0100" stop="20270101100000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
-    <sub-title lang="fr">Brianna Ste-Marie - Aurelie Le Vern. UFC BJJ. UFC BJJ 14. Poids plumes.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~7c9d40d49fb97d5d.jpeg/640x360/quality/80/jiu-jitsu-bresilien-ufc-bjj.jpg" />
-    <previously-shown />
+    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ | Brianna Ste-Marie / Aurelie Le Vern</title>
+    <sub-title lang="fr">Jitsu</sub-title>
+    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
+    <category lang="fr">Arts martiaux</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101100000 +0100" stop="20270101103000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101103000 +0100" stop="20270101133000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">ONE Championship</title>
     <sub-title lang="fr">Les meilleurs combats, partie 1</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6b2ae12aee91eaea.jpeg/640x360/quality/80/one-championship.jpg" />
-    <previously-shown />
+    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/0/16839045.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101133000 +0100" stop="20270101163000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">ONE Championship</title>
     <sub-title lang="fr">Les meilleurs combats, partie 2</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6b2ae12aee91eaea.jpeg/640x360/quality/80/one-championship.jpg" />
-    <previously-shown />
+    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/0/16839045.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101163000 +0100" stop="20270101193000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'Or des tricolores</title>
-    <category lang="fr">Sport</category>
-    <previously-shown />
+    <desc lang="fr">Retour sur les titres décrochés par les judokas et judokates français, lors de cette année 2026.</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/7/15187744.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101193000 +0100" stop="20270101203000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Baba Versus</title>
     <sub-title lang="fr">Bilel Jkitou</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~f93c0410c1a7e6f8.jpeg/640x360/quality/80/baba-versus.jpg" />
-    <previously-shown />
+    <desc lang="fr">Bilel Jkitou est l'invité de l'émission "Baba Versus", animée par Baba Diagne. Le boxeur professionnel franco-marocain se livre lors d'un entretien de fond sur les coulisses de sa carrière. Il y aborde notamment la gestion de la pression et les sacrifices inhérents au sport de haut niveau, sa mentalité face aux doutes et la discipline nécessaire pour atteindre les sommets. Il évoque enfin sn actualité sportive, marquée par un combat majeur pour la ceinture mondiale IBA.</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/3/16336373.jpg" />
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101203000 +0100" stop="20270101210000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101210000 +0100" stop="20270102000000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">ONE Championship</title>
     <sub-title lang="fr">Les meilleurs combats, partie 1</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6b2ae12aee91eaea.jpeg/640x360/quality/80/one-championship.jpg" />
-    <previously-shown />
+    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/0/16839045.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270102000000 +0100" stop="20270102030000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">ONE Championship</title>
@@ -965,6 +893,87 @@
   <programme start="20270105210000 +0100" stop="20270106000000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
     <sub-title lang="fr">Brianna Ste-Marie - Aurelie Le Vern. UFC BJJ. UFC BJJ 14. Poids plumes.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~7c9d40d49fb97d5d.jpeg/640x360/quality/80/jiu-jitsu-bresilien-ufc-bjj.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270106000000 +0100" stop="20270106030000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'année du Zuffa Boxing</title>
+    <sub-title lang="fr">Partie 1</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~54bde98c7d0183d3.jpeg/640x360/quality/80/l-annee-du-zuffa-boxing.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270106030000 +0100" stop="20270106060000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'année du Zuffa Boxing</title>
+    <sub-title lang="fr">Partie 3</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~54bde98c7d0183d3.jpeg/640x360/quality/80/l-annee-du-zuffa-boxing.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270106060000 +0100" stop="20270106070000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format Boxe</title>
+    <sub-title lang="fr">Zuffa Boxing 8. Poids plumes : Omar Trinidad - Jerwin Ancajas</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6abd63b63427d7e8.jpeg/640x360/quality/80/format-boxe.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270106070000 +0100" stop="20270106083000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Baba Versus</title>
+    <sub-title lang="fr">Fernand Lopez</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~f93c0410c1a7e6f8.jpeg/640x360/quality/80/baba-versus.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270106083000 +0100" stop="20270106113000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">ONE Championship</title>
+    <sub-title lang="fr">Les meilleurs combats, partie 1</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6b2ae12aee91eaea.jpeg/640x360/quality/80/one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270106113000 +0100" stop="20270106114500 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270106114500 +0100" stop="20270106141500 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
+    <sub-title lang="fr">World Judo Masters à Douchanbé. 2e jour.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~573bc0600cc3b84e.jpeg/640x360/quality/80/judo-world-judo-masters-a-douchanbe.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270106141500 +0100" stop="20270106143000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270106143000 +0100" stop="20270106173000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">ONE Championship</title>
+    <sub-title lang="fr">Les meilleurs combats, partie 2</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6b2ae12aee91eaea.jpeg/640x360/quality/80/one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270106173000 +0100" stop="20270106203000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">L'année du Zuffa Boxing</title>
+    <sub-title lang="fr">Partie 1</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~54bde98c7d0183d3.jpeg/640x360/quality/80/l-annee-du-zuffa-boxing.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270106203000 +0100" stop="20270106210000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270106210000 +0100" stop="20270107000000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
+    <sub-title lang="fr">UFC BJJ. UFC BJJ 13.</sub-title>
     <category lang="fr">Sport</category>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~program~7c9d40d49fb97d5d.jpeg/640x360/quality/80/jiu-jitsu-bresilien-ufc-bjj.jpg" />
     <previously-shown />
