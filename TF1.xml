@@ -4,387 +4,6 @@
     <display-name>TF1</display-name>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~f2b6de26acc4dc3e.png/480x480/quality/100/tf1.png" />
   </channel>
-  <programme start="20261226235500 +0100" stop="20261227045000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Programmes de la nuit</title>
-    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
-    <date>2027</date>
-    <category lang="fr">Programme indéterminé</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/989c3b1cefc748208256562a3237aa24/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227045000 +0100" stop="20261227084000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">TFou</title>
-    <desc lang="fr">Barbapapa et Barbamama partent à l'île de Pâques. Pendant ce temps, les Barbabébés vont en colonie de vacances avec Mr Strict et ses jumeaux pour camper au bord d'un lac. Monter un camp n'est pas facile, mais l'aventure pourrait quand même être amusante !</desc>
-    <date>2026</date>
-    <category lang="fr">Jeunesse</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a36a167c596b45dd9be76649d0ee1a0a/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227084000 +0100" stop="20261227105000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Space Jam : nouvelle ère</title>
-    <desc lang="fr">Le basketteur LeBron James aimerait que son fils Dom suive ses traces. Sauf que l'adolescent n'est pas motivé et voudrait prendre ses propres décisions. Ensemble, ils visitent les studios Warner. Après une dispute, le père et le fils s'arrêtent à un étage étrange qui se révèle être un passage dans un monde parallèle. Le mystérieux AI G, une intelligence artificielle, met LeBron au défi. Celui-ci doit le battre au basket pour récupérer son fils qui a été kidnappé. Piégé dans un espace numérique, la star de la NBA accompagnée de Looney Tunes va tout tenter pour battre l'équipe de Goons de l'IA, composée des meilleurs basketteurs du monde.</desc>
-    <credits>
-      <director>Malcolm D. Lee</director>
-      <actor>LeBron James</actor>
-      <actor>Don Cheadle</actor>
-      <actor>Sonequa Martin-Green</actor>
-      <actor>Ceyair J Wright</actor>
-      <actor>Harper Leigh Alexander</actor>
-      <actor>Xosha Roquemore</actor>
-      <actor>Cedric Joe</actor>
-      <actor>Khris Davis</actor>
-      <actor>Ernie Johnson</actor>
-      <actor>Lil Rel Howery</actor>
-      <actor>Damian Lillard</actor>
-      <actor>Anthony Davis</actor>
-      <guest>Sama Baudouin</guest>
-      <guest>Sidney Kotto</guest>
-      <guest>Annie Milon Révérend</guest>
-      <guest>Jhos Lican</guest>
-      <guest>Cerise Vaubien</guest>
-      <guest>Géraldine Asselin</guest>
-      <guest>Enzo Ratsito</guest>
-    </credits>
-    <date>2021</date>
-    <category lang="fr">Jeunesse</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/b625214c19ab4af7a379900aa02562c7/version/0/width/640/height/360" />
-    <country lang="fr">américano-britannico-singapouro-canado-australien</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227105000 +0100" stop="20261227115000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Les douze coups de midi</title>
-    <desc lang="fr">Emission du 27 décembre 2026 - Chaque jour, quatre candidats s'affrontent pour empocher les 30 000 euros de la cagnotte et décrocher l'étoile mystérieuse et ses cadeaux. Seule condition, bien répondre aux questions de culture générale posées par...</desc>
-    <credits>
-      <presenter>Jean-Luc Reichmann</presenter>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Divertissement</category>
-    <category lang="fr">Jeu</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/de91aa2bbf0e44ae9469c2e797ff668a/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227115000 +0100" stop="20261227115500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
-    <credits>
-      <presenter>Laurent Mariotte</presenter>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Art de vivre</category>
-    <category lang="fr">Gastronomie</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ee899fb3a03e4d6ea5f0e61b995de118/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227115500 +0100" stop="20261227120000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Météo</title>
-    <desc lang="fr">Météo du dimanche 27 décembre 2026 à 12h42 sur TF1 présentée par Tatiana Silva ou Evelyne Dheliat. Consultez sans plus attendre les prévisions météorologiques du dimanche 27 décembre 2026 à 12h42 et découvrez les températures du jour, du lendemain...</desc>
-    <date>2026</date>
-    <category lang="fr">Services</category>
-    <category lang="fr">Météo</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/547b9b825fb64b4d87c2f0fa332f8f84/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227120000 +0100" stop="20261227124000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">JT 13h</title>
-    <desc lang="fr">Retrouvez en replay l'émission " JT 13h WE " du dimanche 27 décembre 2026</desc>
-    <credits>
-      <presenter>Anne-Claire Coudray</presenter>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Information</category>
-    <category lang="fr">Journal</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/b04359b01c6f4101b80144c8c980f77c/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227124000 +0100" stop="20261227135000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Grands reportages</title>
-    <sub-title lang="fr">Crazy girls : du rêve à la réalité</sub-title>
-    <desc lang="fr">Depuis plus de 70 ans, les spectacles du Crazy Horse sont une institution des soirées parisiennes. Au coeur de ces spectacles, le secret du cabaret : sa légendaire troupe des "Crazy Girls". Une équipe suit Andrée Deissenberg, la directrice, qui doit embaucher quinze nouvelles danseuses en urgence pour pallier des départs.</desc>
-    <credits>
-      <presenter>Audrey Crespo-Mara</presenter>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Information</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/8ae3f056276f4433a35582cca65d51b0/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227135000 +0100" stop="20261227150500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Grands reportages</title>
-    <sub-title lang="fr">Cabarets : ils mettent des paillettes dans nos vies !</sub-title>
-    <desc lang="fr">Symboles de la culture française, les cabarets sont célèbres dans le monde entier pour leurs cancans, froufrous, plumes et paillettes. Depuis la gloire des nuits parisiennes, le cabaret a essaimé partout en France. Il y en a près de 200 aujourd'hui. Des petites scènes aux grandes revues, tous les artistes ont le même but : faire rêver les spectateurs.</desc>
-    <credits>
-      <presenter>Audrey Crespo-Mara</presenter>
-    </credits>
-    <date>2024</date>
-    <category lang="fr">Information</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/8ae3f056276f4433a35582cca65d51b0/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227150500 +0100" stop="20261227163000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Star Academy, la quotidienne</title>
-    <desc lang="fr">Cette quotidienne propose de revenir sur les moments forts de la journée des académiciens avec un débrief des prestations en direct, des cours et des moments de vie, sans oublier les évaluations tant redoutées du mardi. Trois académiciens seront nommés et devront défendre leur place au sein de la "Star Academy" lors du prime du samedi soir. L'un d'eux quittera l'aventure.</desc>
-    <credits>
-      <presenter>Karima Charni</presenter>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Téléréalité</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/3457443da42148e09df66c0ac213d6ef/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227163000 +0100" stop="20261227173000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Sept à huit Life</title>
-    <desc lang="fr">Emission du 27 décembre 2026 - Retrouvez l'intégralité de Sept à Huit Life, magazine de l'information présenté par Harry Roselmack tous les dimanches soir.</desc>
-    <credits>
-      <presenter>Harry Roselmack</presenter>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Société</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/6a55422844e14d02bdf0aa7db5d3abbd/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227173000 +0100" stop="20261227184500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Sept à huit</title>
-    <desc lang="fr">Emission du 27 décembre 2026 - Retrouvez l'intégralité de Sept à Huit, magazine de l'information présenté par Harry Roselmack tous les dimanches soir.</desc>
-    <credits>
-      <presenter>Harry Roselmack</presenter>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Société</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7ef42a0db1e64baaaa0ef665a96897d8/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227184500 +0100" stop="20261227185000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Entrepreneurs, nouvelle génération</title>
-    <sub-title lang="fr">Eulalie</sub-title>
-    <desc lang="fr">Eulalie a osé se lancer et entreprend quelque part en France. Découvrez son parcours entrepreneurial inspirant, marqué par l'audace et la passion qui l'animent au quotidien.</desc>
-    <date>2026</date>
-    <category lang="fr">Information</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/22225dfb02444533967c4886fc708879/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227185000 +0100" stop="20261227185500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
-    <credits>
-      <presenter>Laurent Mariotte</presenter>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Art de vivre</category>
-    <category lang="fr">Gastronomie</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ee899fb3a03e4d6ea5f0e61b995de118/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227185500 +0100" stop="20261227190000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Météo</title>
-    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
-    <date>2026</date>
-    <category lang="fr">Services</category>
-    <category lang="fr">Météo</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/547b9b825fb64b4d87c2f0fa332f8f84/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227190000 +0100" stop="20261227194500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">JT 20h</title>
-    <desc lang="fr">Retrouvez en replay l'émission " JT 20h WE " du dimanche 27 décembre 2026.</desc>
-    <credits>
-      <presenter>Anne-Claire Coudray</presenter>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Information</category>
-    <category lang="fr">Journal</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/662fc199d92943a386a04b6102f7c6ac/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227194500 +0100" stop="20261227195000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">TF1, rendez-vous sport</title>
-    <desc lang="fr">Emission du 27 décembre 2026 - Programme court hebdomadaire résumant l'actualité et les moments forts du sport</desc>
-    <credits>
-      <presenter>Marine Marck</presenter>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Sport</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a7aab0a3382c46fb855b3b1438803e7e/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227195000 +0100" stop="20261227195500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Le goût du détail</title>
-    <sub-title lang="fr">Clémentines Corse</sub-title>
-    <desc lang="fr">Le goût du détail - Clémentines Corse. 31</desc>
-    <date>2023</date>
-    <category lang="fr">Art de vivre</category>
-    <category lang="fr">Gastronomie</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/abc2985aa0dc441085e647de83efcd9e/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227195500 +0100" stop="20261227200000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
-    <credits>
-      <presenter>Laurent Mariotte</presenter>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Art de vivre</category>
-    <category lang="fr">Gastronomie</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ee899fb3a03e4d6ea5f0e61b995de118/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227200000 +0100" stop="20261227201000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Météo</title>
-    <desc lang="fr">Météo du dimanche 27 décembre 2026 à 20h58 sur TF1 présentée par Tatiana Silva ou Evelyne Dheliat. Consultez sans plus attendre les prévisions météorologiques du dimanche 27 décembre 2026 à 20h58 et découvrez les températures du jour, du lendemain...</desc>
-    <date>2026</date>
-    <category lang="fr">Services</category>
-    <category lang="fr">Météo</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/547b9b825fb64b4d87c2f0fa332f8f84/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261227201000 +0100" stop="20261227222500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Mercato</title>
-    <desc lang="fr">Le football d'aujourd'hui est une industrie planétaire, qui brasse de millions d'euros. Driss, agent de joueur, est au bord de la faillite ; il n'a plus d'appartement et dort dans son bureau. Demba, un homme peu recommandable, qui lui a prêté de l'argent et rendu quelques services discrets, lui réclame le remboursement de ses dettes sous 8 jours. C'est le temps qu'il reste avant la fin de la période de transferts. Driss va tout tenter pour profiter de ce laps de temps pour se refaire une santé financière et prouver à tous qu'il est un bon agent...</desc>
-    <credits>
-      <director>Tristan Séguéla</director>
-      <actor>Jamel Debbouze</actor>
-      <actor>Monia Chokri</actor>
-      <actor>Marie Papillon</actor>
-      <actor>Hakim Jemili</actor>
-      <actor>Stéphane Bak</actor>
-      <actor>Milo Machado-Graner</actor>
-      <actor>Vincent Rottiers</actor>
-      <actor>Birane Ba</actor>
-      <actor>Alix Desmoineaux</actor>
-      <actor>Khadim Sylla</actor>
-      <actor>Youssef Tounzi</actor>
-      <actor>Wilhem Juillerat</actor>
-      <producer>Alain Goldman</producer>
-      <composer>Amine Bouhafa</composer>
-      <guest>Olivier Demangel</guest>
-      <guest>Thomas Finkielkraut</guest>
-      <guest>Armand de Tayrac</guest>
-      <guest>Pitchipoï Productions</guest>
-      <guest> Pathé</guest>
-    </credits>
-    <date>2025</date>
-    <category lang="fr">Drame</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/2c207cb0e9044e5eab4013438bb355b8/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>-10</value>
-      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
-    </rating>
-  </programme>
-  <programme start="20261227222500 +0100" stop="20261228002000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Rumba la vie</title>
-    <desc lang="fr">Tony, un chauffeur de bus quinquagénaire, est un homme rustre et taiseux. Il y a vingt ans, il a abandonné son épouse et sa fille Maria alors que celle-ci n'était encore qu'un bébé. Une décision qu'il a prise dans une période où il n'avait pas le même état d'esprit. Mais à la suite d'un malaise cardiaque, Tony se sent prêt à affronter son passé et ressent le besoin de reprendre contact avec Maria qui ne l'a jamais réellement connu. Un vide qu'il ressent dans le plus profond de son être. La jeune femme étant professeur de danse, il prends alors la décision de s'inscrire incognito à un de ses cours pour pouvoir l'approcher. Maria n'est pas dupe et comprend aussitôt à qui elle a affaire...</desc>
-    <credits>
-      <director>Franck Dubosc</director>
-      <actor>Franck Dubosc</actor>
-      <actor>Louna Espinosa</actor>
-      <actor>Jean-Pierre Darroussin</actor>
-      <actor>Marie-Philomène Nga</actor>
-      <actor>Karina Marimon</actor>
-      <actor>Catherine Jacob</actor>
-      <actor>Michel Houellebecq</actor>
-      <actor>Marie Vincent</actor>
-      <actor>Constantin Vidal</actor>
-      <actor>Claire Bouanich</actor>
-      <actor>Christophe Canard</actor>
-      <actor>Philippe Uchan</actor>
-      <producer>Sidonie Dumas</producer>
-      <producer>James Benjamin Shannon</producer>
-      <composer>Sylvain Goldberg</composer>
-      <composer>Matteo Locasciulli</composer>
-      <guest>Denitsa Ikonomova</guest>
-      <guest>Franck Dubosc</guest>
-      <guest>Isabelle de Araujo</guest>
-    </credits>
-    <date>2022</date>
-    <category lang="fr">Comédie</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/5a1c151be2784fc5aeb964e0406a42d5/version/0/width/640/height/360" />
-    <country lang="fr">franco-belge</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
   <programme start="20261228002000 +0100" stop="20261228045000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Programmes de la nuit</title>
     <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
@@ -972,7 +591,7 @@
   </programme>
   <programme start="20261229090000 +0100" stop="20261229104500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">TFou</title>
-    <desc lang="fr">Une émission jeunesse qui propose les meilleures séries de dessins animés du moment.</desc>
+    <desc lang="fr">Zuma doit relever un défi de taille : Scarlet, la sœur de Sid, sème le chaos dans la Grande Vallée. Elle est à la recherche d'un trésor caché et rien ne semble pouvoir l'arrêter. Zuma parviendra-t-il à ramener le calme et à protéger la vallée de cette pirate ?</desc>
     <date>2026</date>
     <category lang="fr">Jeunesse</category>
     <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a36a167c596b45dd9be76649d0ee1a0a/version/0/width/640/height/360" />
@@ -2344,153 +1963,494 @@
   </programme>
   <programme start="20261231231500 +0100" stop="20270101014500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Le grand bêtisier</title>
-    <desc lang="fr">Au programme de ce bêtisier animé par Anaïs Grangerac e Christophe Beaugrand : les fous rires les plus contagieux, les perles hilarantes des jeux télévisés, les scènes inédites de vos séries adorées et surtout des surprises irrésistibles, le tout dans une ambiance féérique. De nombreux invités prennent part aux festivités. La troupe du Moulin Rouge fait quant à elle souffler un vent de glamour sur la soirée. Samuel Bambi, Juju Fitcats, Emma, Marcus et Christophe Licata, figures de la dernière édition de "Danse avec les stars", apportent leur énergie lors d'une séquence placée sous le signe de la danse. La famille de la "Star Academy" se retrouve elle aussi pour une parenthèse de complicité avec Papy, Jonathan Jenvrin, Ladji Doucouré, Sofia Morgavi, Lydia Bouchard, Fanny Delaigue, Philippine Lavrey, Raphaëlle Ricci et Ambre.</desc>
+    <desc lang="fr">Au programme de ce bêtisier animé par Anaïs Grangerac et Christophe Beaugrand : des fous rires contagieux, les perles hilarantes des jeux télévisés, les scènes inédites de vos séries adorées et surtout des surprises irrésistibles, le tout dans une ambiance féérique. De nombreux invités prennent part aux festivités. La troupe du Moulin Rouge fait quant à elle souffler un vent de glamour sur la soirée.</desc>
+    <credits>
+      <presenter>Christophe Beaugrand</presenter>
+    </credits>
+    <date>2026</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/16/51/2764755_A.jpg" />
+    <category lang="fr">Humour</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/20c783d704234994a0843c16a302eff5/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20270101014500 +0100" stop="20270101045000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Programmes de la nuit</title>
+    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
+    <date>2026</date>
+    <category lang="fr">Programme indéterminé</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/989c3b1cefc748208256562a3237aa24/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101045000 +0100" stop="20270101055500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">TFou</title>
     <desc lang="fr">Une émission jeunesse qui propose les meilleures séries de dessins animés du moment.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/12/04/2626053_A.jpg" />
+    <date>2027</date>
+    <category lang="fr">Jeunesse</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a36a167c596b45dd9be76649d0ee1a0a/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101055500 +0100" stop="20270101090000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Bonjour ! La Matinale TF1</title>
-    <desc lang="fr">"Bonjour ! La Matinale TF1" est le premier rendez-vous de la journée à l'antenne de TF1 du lundi au vendredi, présenté par Bruce Toussaint et sa bande chroniqueurs.</desc>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="https://images.voomotion.be/Events/2026/10/16/10/2749844_A.jpg" />
+    <desc lang="fr">"Bonjour ! La Matinale TF1" est le premier rendez-vous d'information de la journée. Bruce Toussaint fait aussi intervenir les correspondants en direct en région.</desc>
+    <credits>
+      <presenter>Bruce Toussaint</presenter>
+      <guest>Adrien Gindre</guest>
+      <guest>Alba Ventura</guest>
+      <guest>Anaïs Grangerac</guest>
+      <guest>Ange Noiret</guest>
+      <guest>Candice Mahout</guest>
+      <guest>Christophe Beaugrand</guest>
+      <guest>Garance Pardigon</guest>
+      <guest>Jean-Marc Sène</guest>
+      <guest>Karim Bennani</guest>
+      <guest>Laetitia Barlerin</guest>
+      <guest>Maud Descamps</guest>
+      <guest>Monique Younès</guest>
+      <guest>Pierre Berghof</guest>
+      <guest>Stefan Etcheverry</guest>
+      <guest>Vincent Valinducq</guest>
+      <guest>Elizabeth Martichoux</guest>
+      <guest>Karima Charni</guest>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Information</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/f8ccce6ec38140a698b0522e7fd30fec/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101090000 +0100" stop="20270101104500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Moi, moche et méchant</title>
-    <desc lang="fr">Tapi dans son horrible demeure, un méchant prépare le plus gros casse de tous les temps. Jusqu'à ce que trois charmantes orphelines débarquent dans sa vie.</desc>
+    <desc lang="fr">Dans un quartier résidentiel cossu, bien entretenu et sans histoires, se cache une hideuse maison toute noire. Elle abrite Gru, un très vilain, très méchant personnage qui, entouré de sa horde de sous-fifres armés jusqu'aux dents, prépare le plus gros casse de tous les temps. Il compte dérober la Lune avec l'aide du professeur Nefario. Mais trois orphelines, Margot, Edith et Agnes, qui font du porte-à-porte pour vendre des cookies, vont en décider autrement. Les trois petites filles n'aspirent plus qu'à une seule chose : faire de cette horrible maison un foyer, et de ce détestable individu, un papa. Celui-ci se laisse peu à peu attendrir...</desc>
+    <credits>
+      <director>Pierre Coffin</director>
+      <director>Chris Renaud</director>
+      <guest>Gad Elmaleh</guest>
+      <guest>Eric Métayer</guest>
+      <guest>Sarah Brannens</guest>
+      <guest>Salomé Lemire</guest>
+      <guest>Coralie Péna</guest>
+      <guest>Jonathan Cohen</guest>
+      <guest>Frédérique Cantrel</guest>
+      <guest>Marie Donnio</guest>
+      <guest>Jean-Michel Martial</guest>
+      <guest>Daniel Kenigsberg</guest>
+      <guest>Philippe Spiteri</guest>
+      <guest>Pierre Coffin</guest>
+      <guest>Steve Carell</guest>
+      <guest>Jason Segel</guest>
+      <guest>Miranda Cosgrove</guest>
+      <guest>Dana Gaier</guest>
+      <guest>Elsie Fisher</guest>
+      <guest>Russell Brand</guest>
+    </credits>
+    <date>2010</date>
     <category lang="fr">Animation</category>
-    <icon src="https://images.voomotion.be/Events/2024/04/09/25/2352721_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/cd466ad6e9b943f3b2f05e6a6e45992e/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101104500 +0100" stop="20270101105000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ee899fb3a03e4d6ea5f0e61b995de118/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101105000 +0100" stop="20270101115500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Les douze coups de midi</title>
-    <desc lang="fr">Chaque jour, quatre candidats s'affrontent pour empocher les 30 000 euros de la cagnotte et décrocher l'étoile mystérieuse et ses cadeaux. Seule condition, bien répondre aux questions de culture générale posées par Jean-Luc Reichmann.</desc>
+    <desc lang="fr">Emission du 1 janvier 2027 - Chaque jour, quatre candidats s'affrontent pour empocher les 30 000 euros de la cagnotte et décrocher l'étoile mystérieuse et ses cadeaux. Seule condition, bien répondre aux questions de culture générale posées par...</desc>
+    <credits>
+      <presenter>Jean-Luc Reichmann</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Divertissement</category>
     <category lang="fr">Jeu</category>
-    <icon src="https://images.voomotion.be/Events/2025/10/11/02/1726981_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/de91aa2bbf0e44ae9469c2e797ff668a/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101115500 +0100" stop="20270101120000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ee899fb3a03e4d6ea5f0e61b995de118/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101120000 +0100" stop="20270101125000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">JT 13h (La Une)</title>
+    <title lang="fr">JT 13h</title>
     <desc lang="fr">L'actualité régionale, nationale et internationale décryptée chaque jour, avec des initiatives mettant en valeur les territoires comme "Votre Plus Beau Marché" et "SOS Village".</desc>
-    <category lang="fr">Infos</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/05/2763894_A.jpg" />
+    <credits>
+      <presenter>Isabelle Ithurburu</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Information</category>
+    <category lang="fr">Journal</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/b04359b01c6f4101b80144c8c980f77c/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101125000 +0100" stop="20270101125500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ee899fb3a03e4d6ea5f0e61b995de118/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101125500 +0100" stop="20270101130000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Au coeur des Restos du coeur</title>
-    <desc lang="fr">Ce programme court montre l'étendue des actions des Restos du Coeur sur tout le territoire et le rôle des bénévoles sur le terrain.</desc>
-    <category lang="fr">Mag Société</category>
-    <icon src="https://images.voomotion.be/Events/2025/11/24/13/2619434_A.jpg" />
+    <desc lang="fr">Pour lutter contre la précarité, Les Restos du Coeur agissent sur tous les fronts. Ce rendez-vous brosse les portraits de bénévoles et de bénéficiaires.</desc>
+    <date>2027</date>
+    <category lang="fr">Société</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/63f027697e69461eac584aeda017dfa2/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101130000 +0100" stop="20270101130500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Météo</title>
-    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
+    <desc lang="fr">Météo du vendredi 1 janvier 2027 à 13h45 sur TF1 présentée par Tatiana Silva ou Evelyne Dheliat. Consultez sans plus attendre les prévisions météorologiques du vendredi 1 janvier 2027 à 13h45 et découvrez les températures du jour, du lendemain et...</desc>
+    <date>2027</date>
+    <category lang="fr">Services</category>
     <category lang="fr">Météo</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/547b9b825fb64b4d87c2f0fa332f8f84/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101130500 +0100" stop="20270101143500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Coup de foudre céleste pour Noël</title>
-    <desc lang="fr">Deux anges, une femme et un homme aux caractères diamétralement opposés, doivent apprendre à travailler ensemble pour relever un défi crucial à l'aube de Noël.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/17/59/2765115_A.jpg" />
+    <desc lang="fr">Monica et Michael, deux anges de Noël, ont pour mission d'unir des âmes soeurs pendant la période des fêtes. Cette année, leur tâche est cruciale : ils doivent réussir à former un couple en seulement quelques jours, sous peine de voir leur service supprimé. Pour relever ce défi, les deux anges aux caractères diamétralement opposés doivent apprendre à collaborer et à s'adapter aux méthodes de travail de l'autre...</desc>
+    <credits>
+      <director>Christie Will Wolf</director>
+      <actor>Meghan Ory</actor>
+      <actor>Benjamin Ayres</actor>
+      <actor>Amanda Jordan</actor>
+      <actor> Lindura</actor>
+      <actor>Michael Dickson</actor>
+      <actor>Linda McCurdy</actor>
+      <actor>Noah de Mel</actor>
+      <actor>Danielle Yvie Chambers</actor>
+      <actor>Francesco Filice</actor>
+      <actor>Jordan Shore</actor>
+      <actor>Stephen Simpson</actor>
+      <actor>Guillaume Dube</actor>
+      <producer>Lex Emanuel</producer>
+      <producer>Sebastian Battro</producer>
+      <producer>Oliver De Caigny</producer>
+      <producer>Timothy O. Johnson</producer>
+      <guest>Meghan Ory</guest>
+      <guest>Emma Bobrovskis</guest>
+      <guest>Morgan Dunbar</guest>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Drame</category>
+    <country lang="fr">canadien</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101143500 +0100" stop="20270101163000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Wonka</title>
-    <desc lang="fr">Simple vendeur dans une chocolaterie, un jeune homme ambitieux décide de se donner les moyens de réaliser enfin son rêve d'ouvrir sa propre boutique.</desc>
-    <category lang="fr">Film</category>
-    <icon src="https://images.voomotion.be/Events/2024/06/12/22/2339897_A.jpg" />
+    <desc lang="fr">Après quelques années passées à voyager à travers le monde afin de parfaire ses connaissances, Willy Wonka revient enfin dans la ville dont il est originaire, bien décidé à y ouvrir sa propre chocolaterie. Ambitieux, débordant d'imagination et passionné par son métier, le jeune homme possède toutes les qualités requises pour réussir, mais il comprend rapidement que ses nombreux et puissants concurrents ne semblent pas prêts à accepter de lui céder des parts de leur fructueux marché. Malgré les obstacles, Willy s'accroche, convaincu qu'il parviendra à séduire une large clientèle grâce à ses friandises pour le moins originales...</desc>
+    <credits>
+      <director>Paul King</director>
+      <actor>Timothée Chalamet</actor>
+      <actor>Calah Lane</actor>
+      <actor>Keegan-Michael Key</actor>
+      <actor>Paterson Joseph</actor>
+      <actor>Hugh Grant</actor>
+      <actor>Matt Lucas</actor>
+      <actor>Olivia Colman</actor>
+      <actor>Mathew Baynton</actor>
+      <actor>Sally Hawkins</actor>
+      <actor>Tom Davis</actor>
+      <actor>Rowan Atkinson</actor>
+      <actor>Jim Carter</actor>
+      <composer>Joby Talbot</composer>
+      <guest>Lou Castro</guest>
+      <guest>Brenda Newhouse</guest>
+      <guest>Christopher Gattelli</guest>
+      <guest>Paul King</guest>
+      <guest>Simon Farnaby</guest>
+      <guest>Tom Brown</guest>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Comédie</category>
+    <category lang="fr">Comédie musicale</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/e5d67304eeae4e88af4d1e7325898b03/version/0/width/640/height/360" />
+    <country lang="fr">américano-britannique</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101163000 +0100" stop="20270101173000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Star Academy, la quotidienne S14</title>
-    <desc lang="fr">\"La Quotidienne\" sera l'occasion de revenir sur les moments forts de la journée des académiciens avec : débrief des prestations en direct, cours, évaluations, moments de vie... Sans oublier les évaluations tant redoutées du mardi ! Trois académiciens seront nommés et devront défendre leur place au sein de la \"Star Academy\" lors du prime du samedi soir : l'un sera sauvé par les téléspectateurs ; le deuxième par ses camarades ; le troisième quittera l'aventure.</desc>
-    <category lang="fr">Télé-Réalité</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/08/21/2755573_A.jpg" />
+    <title lang="fr">Star Academy, la quotidienne</title>
+    <desc lang="fr">Cette quotidienne propose de revenir sur les moments forts de la journée des académiciens avec un débrief des prestations en direct, des cours et des moments de vie, sans oublier les évaluations tant redoutées du mardi. Trois académiciens seront nommés et devront défendre leur place au sein de la "Star Academy" lors du prime du samedi soir. L'un d'eux quittera l'aventure.</desc>
+    <credits>
+      <presenter>Karima Charni</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Téléréalité</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/3457443da42148e09df66c0ac213d6ef/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101173000 +0100" stop="20270101181000 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Ici tout commence S7 (n°1602)</title>
-    <desc lang="fr">Alors que l'année 2027 débute, Ferdinand, Billie et Léonard se tournent vers l'avenir. Entre ses galettes des rois, Bakary a une épiphanie.</desc>
-    <category lang="fr">Série Dramatique</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/12/08/2763722_A.jpg" />
+    <title lang="fr">Ici tout commence</title>
+    <desc lang="fr">Alors que l'année 2027 débute, Ferdinand, Billie et Léonard se tournent vers l'avenir. Entre ses galettes des rois, Bakary a une épiphanie. Pour l'hommage à Auguste, Rose et Clotilde tentent de ronger leur frein...</desc>
+    <credits>
+      <director>Céline Guerraz</director>
+      <director>Thierry Peythieu</director>
+      <director>Jérôme Navarro</director>
+      <director>Liam Engle</director>
+      <director>Laurent de Vismes</director>
+      <actor>Benjamin Baroche</actor>
+      <actor>Elsa Lunghini</actor>
+      <actor>Catherine Marchal</actor>
+      <actor>Azize Diabaté Abdoulaye</actor>
+      <actor>Catherine Davydzenka</actor>
+      <actor>Vanessa Demouy</actor>
+      <actor>Frédéric Diefenthal</actor>
+      <actor>Stéphane Blancafort</actor>
+      <producer>Sarah Farahmand</producer>
+      <guest>ITC Prod</guest>
+      <guest> TF1</guest>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/91affb7adae54419a4707dc006653623/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101181000 +0100" stop="20270101185500 +0100" channel="tf1plus1.ethone">
-    <title lang="fr">Demain nous appartient S10 (n°2370)</title>
+    <title lang="fr">Demain nous appartient</title>
     <desc lang="fr">A peine commencée, la nouvelle année se révèle déjà riche en émotions. Le comportement de Karim intrigue ses collègues. Jordan trouve un soutien inattendu auprès de Philippine.</desc>
-    <category lang="fr">Série Dramatique</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/11/07/2763176_A.jpg" />
+    <credits>
+      <director>Martin Day</director>
+      <director>Nicolas Herdt</director>
+      <director>Alexis Charrier</director>
+      <director>David Lanzmann</director>
+      <director>Yann Elmosnino</director>
+      <director>Sophie Vigneu</director>
+      <director>Dyna Gauzy</director>
+      <director>Marc Atgé</director>
+      <actor>Ingrid Chauvin</actor>
+      <actor>Alexandre Brasseur</actor>
+      <actor>Jennifer Lauret</actor>
+      <actor>Solène Hébert</actor>
+      <actor>Franck Monsigny</actor>
+      <actor>Xavier Deluc</actor>
+      <actor>Samy Gharbi</actor>
+      <actor>Emmanuel Moire</actor>
+      <actor>Charlotte Gaccio</actor>
+      <guest>Lise Barembaum</guest>
+      <guest> Telsète</guest>
+      <guest>TF1 Production</guest>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/5b727bfe9350438daad4ad6dc04e9a3b/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
+    </rating>
   </programme>
   <programme start="20270101185500 +0100" stop="20270101190000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Météo</title>
-    <desc lang="fr">Découvrez les prévisions météo du jour, la météo de demain ainsi que les bulletins météorologiques des prochains jours en France métropolitaine et en Corse.</desc>
+    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
+    <date>2027</date>
+    <category lang="fr">Services</category>
     <category lang="fr">Météo</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/547b9b825fb64b4d87c2f0fa332f8f84/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101190000 +0100" stop="20270101194500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">JT 20h</title>
-    <desc lang="fr">Le journal télévisé présente les faits marquants et les événements essentiels de l'actualité nationale et internationale, tout en mettant en valeur l'actualité régionale.</desc>
-    <category lang="fr">Infos</category>
-    <icon src="https://images.voomotion.be/Events/2026/11/15/03/2619411_A.jpg" />
+    <desc lang="fr">Retrouvez en replay l'émission " JT 20h WE " du vendredi 1 janvier 2027.</desc>
+    <credits>
+      <presenter>Audrey Crespo-Mara</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Information</category>
+    <category lang="fr">Journal</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/662fc199d92943a386a04b6102f7c6ac/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101194500 +0100" stop="20270101195000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ee899fb3a03e4d6ea5f0e61b995de118/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101195000 +0100" stop="20270101195500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">My Million</title>
-    <desc lang="fr">Au menu, les derniers résultats d'EuroMillions ainsi que les codes gagnants My Million, avec les 5 numéros gagnants et les 2 bonnes étoiles de la loterie.</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/10/59/2626069_A.jpg" />
+    <desc lang="fr">Résultat My Million, retrouvez le code gagnant du tirage My Million (FDJ) du vendredi 2 janvier 2026 à 20h59. Découvrez sans plus attendre si vous êtes l'heureux possesseur du bulletin gagnant My Million de la Française des Jeux !</desc>
+    <date>2027</date>
+    <category lang="fr">Services</category>
+    <category lang="fr">Loterie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/699ef6a33940447faff37ed6248da751/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101195500 +0100" stop="20270101200000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Météo</title>
-    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
+    <desc lang="fr">Météo du vendredi 1 janvier 2027 à 20h44 sur TF1 présentée par Tatiana Silva ou Evelyne Dheliat. Consultez sans plus attendre les prévisions météorologiques du vendredi 1 janvier 2027 à 20h44 et découvrez les températures du jour, du lendemain et...</desc>
+    <date>2027</date>
+    <category lang="fr">Services</category>
     <category lang="fr">Météo</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/547b9b825fb64b4d87c2f0fa332f8f84/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101200000 +0100" stop="20270101201000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ee899fb3a03e4d6ea5f0e61b995de118/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101201000 +0100" stop="20270101211000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Crazy Mini Golf</title>
-    <desc lang="fr">Bienvenue dans une compétition de mini-golf complètement déjantée où viser juste est encore la partie la plus simple. Car, une fois la balle partie, encore faut-il garder l'équilibre, esquiver les obstacles et, si possible, finir le parcours au sec. Aux commandes, McFly et Carlito enfilent leurs costumes de commentateurs sportifs. Un putt millimétré, un raté magistral ou un plongeon involontaire ? Entre exploits, suspense et fous rires, tout mérite une analyse en règle, livrée avec le même aplomb et une bonne dose de mauvaise foi. Douze candidats, golfeurs et mini-golfeurs aguerris, parfois professionnels, s'affrontent sur des parcours XXL aussi improbables que redoutables.</desc>
+    <desc lang="fr">Bienvenue dans une compétition de mini-golf complètement déjantée où viser juste est encore la partie la plus simple. Car, une fois la balle partie, encore faut-il garder l'équilibre, esquiver les obstacles et, si possible, finir le parcours au sec. Aux commandes, McFly et Carlito enfilent leurs costumes de commentateurs sportifs.</desc>
+    <credits>
+      <presenter> McFly</presenter>
+      <presenter> Carlito</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Divertissement</category>
     <category lang="fr">Jeu</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/17/03/2765116_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/4fbfcb6ca05b40c3811be743fda22466/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101211000 +0100" stop="20270101220500 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Crazy Mini Golf</title>
-    <desc lang="fr">Bienvenue dans une compétition de mini-golf déjantée où viser juste est encore la partie la plus simple. Car, une fois la balle partie, encore faut-il garder l'équilibre, esquiver les obstacles et, si possible, finir le parcours au sec. Aux commandes, McFly et Carlito enfilent leurs costumes de commentateurs sportifs. Un putt millimétré, un raté magistral ou un plongeon involontaire ? Entre exploits, suspense et fous rires, tout mérite une analyse en règle, livrée avec le même aplomb et une bonne dose de mauvaise foi. Douze candidats, golfeurs et mini-golfeurs aguerris, parfois professionnels, s'affrontent sur des parcours XXL aussi improbables que redoutables.</desc>
+    <desc lang="fr">Bienvenue dans une compétition de mini-golf déjantée où viser juste est encore la partie la plus simple. Car, une fois la balle partie, encore faut-il garder l'équilibre, esquiver les obstacles et, si possible, finir le parcours au sec. Aux commandes, McFly et Carlito enfilent leurs costumes de commentateurs sportifs.</desc>
+    <date>2027</date>
+    <category lang="fr">Divertissement</category>
     <category lang="fr">Jeu</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/17/13/2765118_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/4fbfcb6ca05b40c3811be743fda22466/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101220500 +0100" stop="20270101234000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Vendredi, tout est Booder</title>
-    <desc lang="fr">Les personnalités du paysage audiovisuel français craignent cette invitation qu'ils ne peuvent pourtant refuser en dépit des risques encourus : se retrouver dans les images drôles des zappings durant des années. En effet, les invités n'ignorent pas que Booder, qui endosse le costume habituellement porté part Arthur, s'apprête à les placer dans des situations aussi incongrues qu'hilarantes. Une flopée de célébrités accepte donc de se prêter au jeu des divers et mythiques défis : "Décor penché", "Articule", en passant par les chorégraphies endiablées du "Let's Dance" ou les incontournables "Mimes à la chaîne" et "Casting pub". Les invités ne s'attendent donc pas à passer une soirée calme compte tenu des activités qui les attendent.</desc>
+    <desc lang="fr">Les personnalités du paysage audiovisuel français craignent cette invitation qu'ils ne peuvent pourtant refuser en dépit des risques encourus : se retrouver dans les images drôles des zappings durant des années. En effet, les invités n'ignorent pas que Booder, qui endosse le costume habituellement porté part Arthur, s'apprête à les placer dans des situations aussi incongrues qu'hilarantes.</desc>
+    <credits>
+      <presenter> Booder</presenter>
+    </credits>
+    <date>2027</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2025/12/31/51/2647865_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/c9b855aca4ee45d6b37c1c3d7ecce035/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270101234000 +0100" stop="20270101235000 +0100" channel="tf1plus1.ethone">
     <title lang="fr">Tirage de l'EuroMillions</title>
@@ -3201,5 +3161,167 @@
     <desc lang="fr">Arthur accueille des invités prêts à se surpasser entre deux éclats de rire et des bons mots. Les questions fusent, les réponses bonnes ou mauvaises s'enchaînent et les joueurs se dévoilent enfin. Bien plus qu'un simple plateau de culture générale, le "grand concours" est un show où compétitivité, autodérision et énergie communicative s'entremêlent. Le challenge est simple : jouer et s'amuser tout en tentant d'être le ou la meilleur-e. Dix-huit invités, compétiteurs dans l'âme, relèvent le défi : Christophe Beaugrand, Laurie Cholewa, Valérie Damidot, Anaïs Grangerac, Thomas Hugues, Caroline Ithurbide, Agathe Lecaron, Philippe Lellouche, Nathalie Levy, Caroline Margeridon, Hélène Mannarino, Laurent Mariotte, Marie-Aline Meliyi, Ange Noiret, Yoann Riou, Bruno Solo, Damien Thévenot et Alex Vizorek.</desc>
     <category lang="fr">Jeu</category>
     <icon src="https://images.voomotion.be/Events/2026/10/21/23/2750923_A.jpg" />
+  </programme>
+  <programme start="20270106000500 +0100" stop="20270106011000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Le grand concours</title>
+    <desc lang="fr">Traditionnel maître de céans, Arthur accueille à la barre une flopée d'invités prêts à se surpasser entre deux éclats de rire et des bons mots. Bien plus qu'un simple plateau de culture générale, le "grand concours" est un show où compétitivité, autodérision et énergie communicative s'entremêlent. Le challenge est simple : jouer et s'amuser tout en tentant d'être le ou la meilleur-e. Tous les coups ou presque sont permis afin de remporter le trophée. Alors qui, parmi les candidats d'un soir, saura déjouer les pièges, moments d'inattention et sortir son épingle du jeu ? Une grande soirée de divertissement, de rire, de culture générale et pleine de surprises en perspective.</desc>
+    <category lang="fr">Jeu</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/21/18/2766144_A.jpg" />
+  </programme>
+  <programme start="20270106011000 +0100" stop="20270106011500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Tirage de l'EuroMillions</title>
+    <desc lang="fr">Les derniers tirages de la loterie EuroMillions, avec les 5 numéros gagnants et les 2 bonnes étoiles, ainsi que les codes victorieux de My Million.</desc>
+    <category lang="fr">Jeu</category>
+    <icon src="https://images.voomotion.be/Events/2020/11/07/06/1675264_A.jpg" />
+  </programme>
+  <programme start="20270106045000 +0100" stop="20270106055500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">TFou</title>
+    <desc lang="fr">Une émission jeunesse qui propose les meilleures séries de dessins animés du moment.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/04/2626053_A.jpg" />
+  </programme>
+  <programme start="20270106055500 +0100" stop="20270106090000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Bonjour ! La Matinale TF1</title>
+    <desc lang="fr">"Bonjour ! La Matinale TF1" est le premier rendez-vous de la journée à l'antenne de TF1 du lundi au vendredi, présenté par Bruce Toussaint et sa bande chroniqueurs.</desc>
+    <category lang="fr">Magazine d'information</category>
+    <icon src="https://images.voomotion.be/Events/2026/10/16/10/2749844_A.jpg" />
+  </programme>
+  <programme start="20270106090000 +0100" stop="20270106100000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Bonjour ! Avec vous</title>
+    <desc lang="fr">Un nouveau rendez-vous présenté par Christophe Beaugrand et son équipe de chroniqueurs : Jacques Legros, Cécile de Ménibus, Julie Tomeï et Bénédicte Le Chatelier pour débattre de l'actualité et des grandes questions de société avec des chroniques variées autour du bien-être, de la culture... L'émission favorise l'interaction avec le public grâce à un QR code affiché à l'écran pour échanger avec les chroniqueurs en direct.</desc>
+    <category lang="fr">Magazine d'information</category>
+    <icon src="https://images.voomotion.be/Events/2026/10/16/33/2749847_A.jpg" />
+  </programme>
+  <programme start="20270106100000 +0100" stop="20270106104500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Pyramide *2027</title>
+    <desc lang="fr">Le jeu culte " Pyramide " revient en quotidienne sur TF1 avec Arthur aux commandes du lundi au vendredi dès le 4 janvier à 11h ! Il y a des jeux qu'on n'oublie pas ! Toute une génération se souvient du bruit des briques, des associations de mots improbables ou des candidats qui se mordent les lèvres pour ne pas lâcher le mot interdit. Le principe qui a fait le succès de " Pyramide " reste intact : faire deviner des mots à son coéquipier grâce à des associations d'idées, sans jamais prononcer le mot recherché. Sur le plateau, deux binômes s'affrontent. Chacun réunit un anonyme et une célébrité joueuse et cultivée : le maître-mot. Ce sont eux qui donnent le ton du jeu aux côtés d'Arthur et deviendront émission après émission, les visages familiers du rendez-vous.</desc>
+    <category lang="fr">Jeu</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/21/16/2766141_A.jpg" />
+  </programme>
+  <programme start="20270106104500 +0100" stop="20270106105000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20270106105000 +0100" stop="20270106115500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Les douze coups de midi</title>
+    <desc lang="fr">Chaque jour, quatre candidats s'affrontent pour empocher les 30 000 euros de la cagnotte et décrocher l'étoile mystérieuse et ses cadeaux. Seule condition, bien répondre aux questions de culture générale posées par Jean-Luc Reichmann.</desc>
+    <category lang="fr">Jeu</category>
+    <icon src="https://images.voomotion.be/Events/2025/10/11/02/1726981_A.jpg" />
+  </programme>
+  <programme start="20270106115500 +0100" stop="20270106120000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20270106120000 +0100" stop="20270106125000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">JT 13h (La Une)</title>
+    <desc lang="fr">Actualité régionale, nationale et internationale du jour. Depuis près de 50 ans, le journal met en valeur les régions à travers des initiatives comme "Votre Plus Beau Marché" et "SOS Village".</desc>
+    <category lang="fr">Infos</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/05/2763894_A.jpg" />
+  </programme>
+  <programme start="20270106125000 +0100" stop="20270106125500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+  </programme>
+  <programme start="20270106125500 +0100" stop="20270106130000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Météo</title>
+    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
+    <category lang="fr">Météo</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+  </programme>
+  <programme start="20270106130000 +0100" stop="20270106132500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Plus belle la vie, encore plus belle S4 (n°742)</title>
+    <desc lang="fr">Une patiente gagne en autonomie pendant que la police traque un fugitif. Zoé retrouve confiance en l'amour et Boher fait une visite d'appartement inattendue.</desc>
+    <category lang="fr">Série Dramatique</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/16/55/2764597_A.jpg" />
+  </programme>
+  <programme start="20270106132500 +0100" stop="20270106150000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Reine malgré elle</title>
+    <desc lang="fr">Pour préserver la paix entre deux royaumes, une jeune princesse se retrouve contrainte d'honorer un mariage arrangé avec le prince qui règne sur le territoire rival.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/22/03/2766448_A.jpg" />
+  </programme>
+  <programme start="20270106150000 +0100" stop="20270106163000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Coup de foudre au château de glace</title>
+    <desc lang="fr">Un hôtel sculpté dans la glace accueille un mariage de rêve. A cette occasion, une jeune femme rencontre un veuf et sa fille. L'entente est immédiate.</desc>
+    <category lang="fr">Film</category>
+    <icon src="https://images.voomotion.be/Events/2026/09/20/01/2740110_A.jpg" />
+  </programme>
+  <programme start="20270106163000 +0100" stop="20270106173000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Star Academy, la quotidienne S14</title>
+    <desc lang="fr">\"La Quotidienne\" sera l'occasion de revenir sur les moments forts de la journée des académiciens avec : débrief des prestations en direct, cours, évaluations, moments de vie... Sans oublier les évaluations tant redoutées du mardi ! Trois académiciens seront nommés et devront défendre leur place au sein de la \"Star Academy\" lors du prime du samedi soir : l'un sera sauvé par les téléspectateurs ; le deuxième par ses camarades ; le troisième quittera l'aventure.</desc>
+    <category lang="fr">Télé-Réalité</category>
+    <icon src="https://images.voomotion.be/Events/2026/11/08/21/2755573_A.jpg" />
+  </programme>
+  <programme start="20270106173000 +0100" stop="20270106181000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Ici tout commence S7 (n°1605)</title>
+    <desc lang="fr">Rose et Clotilde forment leur brigade, pendant qu'Hector prépare une épreuve difficile. Anaïs se rapproche des nouveaux et Arno commet une grosse erreur.</desc>
+    <category lang="fr">Série Dramatique</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/12/08/2763722_A.jpg" />
+  </programme>
+  <programme start="20270106181000 +0100" stop="20270106185500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Demain nous appartient S10 (n°2373)</title>
+    <desc lang="fr">Aurore et Karim reconstituent le déroulé des faits. Pour se venger, Adam provoque un esclandre au commissariat. Entre Kevin et Benny, Michèle choisit son camp.</desc>
+    <category lang="fr">Série Dramatique</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/11/07/2763176_A.jpg" />
+  </programme>
+  <programme start="20270106185500 +0100" stop="20270106190000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Météo</title>
+    <desc lang="fr">Découvrez les prévisions météo du jour, la météo de demain ainsi que les bulletins météorologiques des prochains jours en France métropolitaine et en Corse.</desc>
+    <category lang="fr">Météo</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+  </programme>
+  <programme start="20270106190000 +0100" stop="20270106194500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">JT 20h</title>
+    <desc lang="fr">Le journal télévisé met en lumière de nombreux reportages, documentaires et duplex informant les Français sur les sujets sociétaux, environnementaux et économiques. La rédaction décrypte l'actualité française et internationale afin de proposer un condensé exhaustif de l'actualité.</desc>
+    <category lang="fr">Infos</category>
+    <icon src="https://images.voomotion.be/Events/2026/11/15/03/2619411_A.jpg" />
+  </programme>
+  <programme start="20270106194500 +0100" stop="20270106195000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Tirage du Loto</title>
+    <desc lang="fr">Les derniers résultats des Loto. Tous les lundi, mercredi et samedi vers 20h35, Jean-Pierre Foucault, Elsa Fayer, Christophe Beaugrand, Karine Ferri ou Iris Mittenaere présentent les résultats des tirages officiels du Loto avec les cinq numéros gagnants ainsi que le numéro chance des derniers tirages.</desc>
+    <category lang="fr">Jeu</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/10/59/2626069_A.jpg" />
+  </programme>
+  <programme start="20270106195000 +0100" stop="20270106200000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Météo</title>
+    <desc lang="fr">Prévisions météorologiques en France par le service de TF1.</desc>
+    <category lang="fr">Météo</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/12/07/2619673_A.jpg" />
+  </programme>
+  <programme start="20270106200000 +0100" stop="20270106201000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">C'est Canteloup</title>
+    <desc lang="fr">Détournements d'images d'actualité, parodies, interviews décalées, Nicolas Canteloup propose une satire des faits marquants de la journée avec, pour signature, ses imitations des personnages qui font l'événement dans le monde de la politique, du spectacle et des médias.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/12/20/01/2765906_A.jpg" />
+  </programme>
+  <programme start="20270106201000 +0100" stop="20270106205500 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Elsbeth (Fashion victim) S3 (9/20)</title>
+    <desc lang="fr">«Fashion victim»Une ex-top modèle des années 90 revient pour se venger, déclenchant une affaire de meurtre. Elsbeth doit démêler le vrai du faux pour coincer l'assassin.</desc>
+    <category lang="fr">Série Policière</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/18/23/2714601_A.jpg" />
+  </programme>
+  <programme start="20270106205500 +0100" stop="20270106215000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Elsbeth (La vengeance du casse-noisette) S3 (10/20)</title>
+    <desc lang="fr">«La vengeance du casse-noisette»Lorsque les répétitions du Casse-noisette d'un chorégraphe d'avant-garde prennent une tournure mortelle, Elsbeth plonge dans le monde impitoyable du ballet de New York.</desc>
+    <category lang="fr">Série Policière</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/18/24/2714602_A.jpg" />
+  </programme>
+  <programme start="20270106215000 +0100" stop="20270106224000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Elsbeth (Nom d'un kilt !) S2 (11/20)</title>
+    <desc lang="fr">«Nom d'un kilt !»Via une installation d'art vidéo entre New York et l'Ecosse, Elsbeth et le musicien Angus unissent leurs forces pour résoudre un meurtre dont il a été témoin.</desc>
+    <category lang="fr">Série Policière</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/11/35/2708941_A.jpg" />
+  </programme>
+  <programme start="20270106224000 +0100" stop="20270106233000 +0100" channel="tf1plus1.ethone">
+    <title lang="fr">Elsbeth (A la pointe de l'épée) S2 (12/20)</title>
+    <desc lang="fr">«A la pointe de l'épée»Enquêtant sur le meurtre d'un agent universitaire, Elbeth affronte Grey, un consultant suspect. L'affaire l'inquiète pour l'avenir de son fils Teddy.</desc>
+    <category lang="fr">Série Policière</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/11/35/2708941_A.jpg" />
   </programme>
 </tv>
