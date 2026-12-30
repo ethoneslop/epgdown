@@ -137,20 +137,4 @@
     <title>World Climbing Series '26 H/L: WCS '26 Salt Lake City H/L 3</title>
     <desc>World Climbing Series events are held worldwide, allowing climbers to earn points toward season rankings</desc>
   </programme>
-  <programme start="20270101050000 +0300" stop="20270101070000 +0300" channel="w-sport">
-    <title>Serie A Women's Cup '26: Roma v Sassuolo</title>
-    <desc>The Serie A Women's Cup will take place prior to the start of the SERIE A Women season. Watch Roma v Sassuolo</desc>
-  </programme>
-  <programme start="20270101070000 +0300" stop="20270101080000 +0300" channel="w-sport">
-    <title>Tour Down Under '26: Tour Down Under '26 H/L show</title>
-    <desc>An annual Cycling event in Australia that features the elite teams from around the world. Three days of action to see who gets their campaign off to the perfect start</desc>
-  </programme>
-  <programme start="20270101080000 +0300" stop="20270101090000 +0300" channel="w-sport">
-    <title>MP '26: Le Marathon des Sables, MP '26</title>
-    <desc>Mass Participation celebrates the energy, passion, and spirit of athletes, covering multiple endurance sports from marathons to trail running</desc>
-  </programme>
-  <programme start="20270101090000 +0300" stop="20270101105500 +0300" channel="w-sport">
-    <title>Serie A Women 2026/27: Juventus v Napoli</title>
-    <desc>Serie A Women is the highest league of women's football in Italy. Watch Juventus v Napoli</desc>
-  </programme>
 </tv>
