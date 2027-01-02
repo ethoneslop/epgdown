@@ -4,136 +4,6 @@
     <display-name>TMC</display-name>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~b2c9618d914140d0.png/480x480/quality/100/tmc.png" />
   </channel>
-  <programme start="20261230234800 +0100" stop="20261231050500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Programmes de la nuit</title>
-    <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
-    <category lang="fr">Programme indéterminé</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231050500 +0100" stop="20261231060000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Les mystères de l'amour</title>
-    <sub-title lang="fr">Rentrée mouvementée</sub-title>
-    <desc lang="fr">Laly et José profitent de leurs derniers moments de vacances en tête-à-tête. Mais le retour de vacances d'Ingrid et une visite inattendue viennent contrecarrer leurs plans.</desc>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/6/2/15225263.jpg" />
-    <episode-num system="xmltv_ns">28.18.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231060000 +0100" stop="20261231065500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Les mystères de l'amour</title>
-    <sub-title lang="fr">Sous surveillance</sub-title>
-    <desc lang="fr">Johanna rend visite à Fanny et Christian au studio d'enregistrement de Nashville. Une des employées du studio les surveille. Ingrid découvre qu'elle connaît son ravisseur.</desc>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/6/2/15225263.jpg" />
-    <episode-num system="xmltv_ns">28.19.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231065500 +0100" stop="20261231083500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Noël dans le Grand Nord</title>
-    <desc lang="fr">Une jeune femme championne de course de chiens de traineau s'aligne sur une course mythique. Alors que l'un de ses chiens est blessé, elle affronte le grand rival de son père.</desc>
-    <category lang="fr">Téléfilm humoristique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/4/6/16838647.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231083500 +0100" stop="20261231101500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Un cadeau royal pour Noël</title>
-    <desc lang="fr">Un prince solitaire offre un corgi à sa mère pour se faire pardonner ses absences et fait ainsi la connaissance d'une jeune et belle éducatrice canine.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/9/16623912.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231101500 +0100" stop="20261231115500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Un Noël presque royal !</title>
-    <desc lang="fr">Une journaliste people doit interviewer un comte, que personne n'a vu depuis qu'il est adolescent, afin que son patron accepte de l'augmenter.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/9/16775908.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231115500 +0100" stop="20261231134000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Un Noël so British</title>
-    <desc lang="fr">A Noël, une personal shopper londonienne rencontre un Américain installé depuis peu dans la capitale et qui vient d'acheter une carte cadeau pour sa petite amie.</desc>
-    <category lang="fr">Téléfilm mélodramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/7/16232791.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231134000 +0100" stop="20261231134500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/0/15558096.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231134500 +0100" stop="20261231152000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le grand bêtisier</title>
-    <desc lang="fr">Du parquet de "Danse avec les stars" aux plateaux d'info, en passant par le tournage de "Léo Mattéï", les images les plus drôles sont rassemblées dans ce "Grand Bêtisier".</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/5/16596550.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231152000 +0100" stop="20261231165500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le grand bêtisier de l'été</title>
-    <desc lang="fr">Un concentré hilarant du meilleur de la télévision et d'internet de ces derniers mois. Au programme : détente et bonne humeur avec les meilleurs fous rires de la saison.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/3/16555392.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231165500 +0100" stop="20261231183500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le grand bêtisier</title>
-    <desc lang="fr">Au programme : des candidats de jeux TV complètement dingues, Stéphane Bern en galère dans "Fort Boyard", des séquences culte, les plus gros fous rires de l'année, les lapsus qui dérapent, des vannes hilarantes avec Dany Boon, Manu Payet, Jérôme Commandeur et Gilles Lellouche, et bien sûr, des boulettes de Noël inoubliables.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/5/16596550.jpg" />
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231183500 +0100" stop="20261231202500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Le big bêtisier</title>
-    <desc lang="fr">Au programme de ce big bêtisier : le bêtisier des animaux, les rois du bricolage, les sales gosses du big bêtisier, le casting des pires chanteurs du web, de la graine d'imitateurs, mais aussi de futurs (ou pas) champions. La famille Boulet fait également son grand retour, sans oublier des chats à mourir de rire, des chutes mémorables et des idées de canulars à reproduire.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/6/15190693.jpg" />
-    <episode-num system="xmltv_ns">7.16.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231202500 +0100" stop="20261231222500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Vincent Dedienne - Un soir de gala</title>
-    <category lang="fr">Spectacle</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/0/8/16816805.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231222500 +0100" stop="20270101000600 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Exister, définition : De l'infiniment grand à l'infiniment con</title>
-    <category lang="fr">Spectacle</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/7/16737783.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
   <programme start="20270101000600 +0100" stop="20270101050000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Programmes de la nuit</title>
     <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
@@ -2116,131 +1986,608 @@
       <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
     </rating>
   </programme>
+  <programme start="20270105002900 +0100" stop="20270105051000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Programmes de la nuit</title>
+    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
+    <date>2027</date>
+    <category lang="fr">Programme indéterminé</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/9802677bfe9d48d3a8cfbadb2cd608e2/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
   <programme start="20270105051000 +0100" stop="20270105060500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Les mystères de l'amour (Explosif !) S29 (26/26)</title>
-    <desc lang="fr">«Explosif !»Laly et José préparent un plan pour confondre Alban. Tania et Ingrid découvrent que Gabriella veut s'en prendre à Hélène. Chloé cherche à joindre le docteur Dumont.</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2025/11/24/13/2618402_A.jpg" />
+    <title lang="fr">Les mystères de l'amour</title>
+    <sub-title lang="fr">Explosif !</sub-title>
+    <desc lang="fr">Laly et José préparent un plan pour tenter de confondre Alban. Tania et Ingrid découvrent que Gabriella veut s'en prendre à Hélène. Chloé cherche désespérément à joindre le docteur Dumont, pendant qu'Elise et Guéant clarifient leur relation...</desc>
+    <credits>
+      <director>Maurine Anglard</director>
+      <director>Michel Brugier</director>
+      <director>Julien Dudillieu</director>
+      <director>Guy Famechon</director>
+      <director>Serge Gisquière</director>
+      <director>Henri Hasbani</director>
+      <director>Annabel Hourcade</director>
+      <director>Jean Laliberté</director>
+      <director>Philippe Layani</director>
+      <director>Marie-Pascale Laurencelle</director>
+      <actor>Hélène Rollès</actor>
+      <actor>Patrick Puydebat</actor>
+      <actor>Elsa Esnoult</actor>
+      <actor>Sébastien Roch</actor>
+      <actor>Cathy Andrieu</actor>
+      <actor>Philippe Vasseur</actor>
+      <actor>Laure Guibert</actor>
+      <actor>Tom Schacht</actor>
+      <actor>Isabelle Bouysse</actor>
+      <actor>Laly Meignan</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/d1c5d95fcdd74f169981962268cae616/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <episode-num system="xmltv_ns">28.25.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105060500 +0100" stop="20270105070000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Les mystères de l'amour (Dénouement fatal) S30 (n°1)</title>
-    <desc lang="fr">«Dénouement fatal»Toute la bande est sur le pied de guerre pour retrouver Hélène. Jeanne, Ingrid et Tania activent tous leurs réseaux pour tenter d'obtenir des informations.</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2025/11/24/13/2618402_A.jpg" />
+    <title lang="fr">Les mystères de l'amour</title>
+    <sub-title lang="fr">Dénouement fatal</sub-title>
+    <desc lang="fr">Toute la bande est sur le pied de guerre pour retrouver Hélène. Jeanne, Ingrid et Tania activent tous leurs réseaux pour tenter d'obtenir des informations. </desc>
+    <credits>
+      <director>Maurine Anglard</director>
+      <director>Michel Brugier</director>
+      <director>Julien Dudillieu</director>
+      <director>Guy Famechon</director>
+      <director>Serge Gisquière</director>
+      <director>Henri Hasbani</director>
+      <director>Annabel Hourcade</director>
+      <director>Jean Laliberté</director>
+      <director>Philippe Layani</director>
+      <director>Marie-Pascale Laurencelle</director>
+      <actor>Patrick Puydebat</actor>
+      <actor>Elsa Esnoult</actor>
+      <actor>Sébastien Roch</actor>
+      <actor>Philippe Vasseur</actor>
+      <actor>Laure Guibert</actor>
+      <actor>Tom Schacht</actor>
+      <actor>Isabelle Bouysse</actor>
+      <actor>Laly Meignan</actor>
+      <actor>Carole Dechantre</actor>
+      <actor>Marjorie Bourgeois</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/d1c5d95fcdd74f169981962268cae616/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105070000 +0100" stop="20270105080500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Les mystères de l'amour (Un seul être vous manque) S30 (n°2)</title>
-    <desc lang="fr">«Un seul être vous manque»Fanny reçoit un message d'une fan qui aurait des informations concernant Hélène. Elle part à sa rencontre avec Christian. Bénédicte fait la connaissance d'Emeraude.</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2026/09/25/31/2689352_A.jpg" />
+    <title lang="fr">Les mystères de l'amour</title>
+    <sub-title lang="fr">Un seul être vous manque</sub-title>
+    <desc lang="fr">Fanny reçoit un message d'une fan qui aurait des informations concernant Hélène. Elle part à sa rencontre avec Christian. Bénédicte fait la connaissance d'Emeraude.</desc>
+    <credits>
+      <director>Maurine Anglard</director>
+      <director>Michel Brugier</director>
+      <director>Julien Dudillieu</director>
+      <director>Guy Famechon</director>
+      <director>Serge Gisquière</director>
+      <director>Henri Hasbani</director>
+      <director>Annabel Hourcade</director>
+      <director>Jean Laliberté</director>
+      <director>Philippe Layani</director>
+      <director>Marie-Pascale Laurencelle</director>
+      <director>Gary Ajar</director>
+      <actor>Hélène Rollès</actor>
+      <actor>Patrick Puydebat</actor>
+      <actor>Elsa Esnoult</actor>
+      <actor>Sébastien Roch</actor>
+      <actor>Philippe Vasseur</actor>
+      <actor>Laure Guibert</actor>
+      <actor>Tom Schacht</actor>
+      <actor>Isabelle Bouysse</actor>
+      <actor>Laly Meignan</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/d1c5d95fcdd74f169981962268cae616/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105080500 +0100" stop="20270105091000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Les mystères de l'amour (Les forces de la rue) S30 (n°3)</title>
-    <desc lang="fr">«Les forces de la rue»Alors que Christian et Fanny tentent d'aider Alizée, la jeune chanteuse prend un coup dans le ventre. Stéphanie et Guéant découvrent que Gabriella avait un coup d'avance.</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://images.voomotion.be/Events/2026/09/25/31/2689352_A.jpg" />
+    <title lang="fr">Les mystères de l'amour</title>
+    <sub-title lang="fr">Les forces de la rue</sub-title>
+    <desc lang="fr">Alors que Christian et Fanny tentent d'aider Alizée, la jeune chanteuse prend un coup dans le ventre. Stéphanie et Guéant découvrent que Gabriella avait un coup d'avance. </desc>
+    <credits>
+      <director>Maurine Anglard</director>
+      <director>Michel Brugier</director>
+      <director>Julien Dudillieu</director>
+      <director>Guy Famechon</director>
+      <director>Serge Gisquière</director>
+      <director>Henri Hasbani</director>
+      <director>Annabel Hourcade</director>
+      <director>Jean Laliberté</director>
+      <director>Philippe Layani</director>
+      <director>Marie-Pascale Laurencelle</director>
+      <actor>Hélène Rollès</actor>
+      <actor>Patrick Puydebat</actor>
+      <actor>Elsa Esnoult</actor>
+      <actor>Sébastien Roch</actor>
+      <actor>Philippe Vasseur</actor>
+      <actor>Laure Guibert</actor>
+      <actor>Isabelle Bouysse</actor>
+      <actor>Laly Meignan</actor>
+      <actor>Carole Dechantre</actor>
+      <actor>Marjorie Bourgeois</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="fr">Drame</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/d1c5d95fcdd74f169981962268cae616/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
+    </rating>
   </programme>
   <programme start="20270105091000 +0100" stop="20270105100500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Drop Dead Diva (Le dernier des dodos) S4 (3/13)</title>
-    <desc lang="fr">«Le dernier des dodos»Stacy et Nikki sont décidées à monter leur affaire de "bisartes" avec l'aide de Grayson, tandis que Kim et Parker doivent défendre Olivia, la soeur d'Owen.</desc>
-    <category lang="fr">Série Comédie</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/18/01/2283658_A.jpg" />
+    <title lang="fr">Drop Dead Diva</title>
+    <sub-title lang="fr">Le dernier des dodos</sub-title>
+    <desc lang="fr">Stacy et Nikki sont décidées à monter leur affaire de "bisartes". Elles engagent Grayson pour qu'il se charge des questions juridiques. Pendant ce temps, Kim et Parker sont chargés de défendre Olivia, la soeur d'Owen, qui accuse son mari de la tromper avec un programme informatique. De son côté, Teri demande à Jane de représenter une amie, Rita, licenciée pour faute grave un mois avant sa retraite...</desc>
+    <credits>
+      <director>John Murray</director>
+      <actor>Brooke Elliott</actor>
+      <actor>Margaret Cho</actor>
+      <actor>Jackson Hurst</actor>
+      <actor>Kate Levering</actor>
+      <actor>April Bowlby</actor>
+      <actor>Carter MacIntyre</actor>
+      <actor>Josh Stamberg</actor>
+      <actor>Kim Kardashian</actor>
+      <actor>Valerie Harper</actor>
+      <actor>Emily Rutherfurd</actor>
+      <actor>Michael Daniel Cassady</actor>
+      <actor>Patty Duke</actor>
+      <producer>Jeffrey Lippman</producer>
+      <composer>Scott Starrett</composer>
+      <editor>Josh Berman</editor>
+      <guest>Josh Berman</guest>
+      <guest>Rob Wright</guest>
+      <guest>Storyline Entertainment</guest>
+      <guest>Sony Pictures Television</guest>
+    </credits>
+    <date>2012</date>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a4b751e5181d4988b9ee27f3874131b1/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <episode-num system="xmltv_ns">3.2.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105100500 +0100" stop="20270105110000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Drop Dead Diva (Vilain petit canard) S4 (4/13)</title>
-    <desc lang="fr">«Vilain petit canard»Un homme accuse une émission de téléréalité du suicide de sa femme, et demande à Jane de le défendre. Parker joue les médiateurs dans une affaire de garde.</desc>
-    <category lang="fr">Série Comédie</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/18/54/1865563_A.jpg" />
+    <title lang="fr">Drop Dead Diva</title>
+    <sub-title lang="fr">Vilain petit canard</sub-title>
+    <desc lang="fr">Un homme poursuit le producteur d'une émission de téléréalité, qu'il accuse du suicide de sa femme, et demande à Jane de le défendre. Parker, lui, joue les médiateurs dans une étrange affaire de garde : deux femmes s'affrontent pour récupérer un rat qui, selon elles, est la réincarnation de l'homme qu'elles aiment. A la demande de Jane, Teri accepte d'aider Stacy pour l'ouverture de sa "bisarterie" mais exige en retour qu'on la laisse faire son show ce jour-là...</desc>
+    <credits>
+      <director>Jamie Babbit</director>
+      <actor>Brooke Elliott</actor>
+      <actor>Margaret Cho</actor>
+      <actor>Jackson Hurst</actor>
+      <actor>Kate Levering</actor>
+      <actor>April Bowlby</actor>
+      <actor>Josh Stamberg</actor>
+      <actor>Lex Medlin</actor>
+      <actor>Carter MacIntyre</actor>
+      <actor>Brandy Norwood</actor>
+      <actor>Anne Ramsay</actor>
+      <actor>Ever Carradine</actor>
+      <actor>Liza Lapira</actor>
+      <producer>Jeffrey Lippman</producer>
+      <composer>Scott Starrett</composer>
+      <editor>Josh Berman</editor>
+      <guest>Josh Berman</guest>
+      <guest>Alfonso H. Moreno</guest>
+      <guest>Storyline Entertainment</guest>
+      <guest>Sony Pictures Television</guest>
+    </credits>
+    <date>2012</date>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a4b751e5181d4988b9ee27f3874131b1/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <episode-num system="xmltv_ns">3.3.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105110000 +0100" stop="20270105115500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Drop Dead Diva (Et ils vécurent heureux...) S4 (5/13)</title>
-    <desc lang="fr">«Et ils vécurent heureux...»En rencontrant une jeune femme qui ne peut pas épouser l'homme qu'elle aime, Jane s'aperçoit qu'elle est en désaccord avec Owen sur l'institution du mariage.</desc>
-    <category lang="fr">Série Comédie</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/18/01/2285423_A.jpg" />
+    <title lang="fr">Drop Dead Diva</title>
+    <sub-title lang="fr">Et ils vécurent heureux...</sub-title>
+    <desc lang="fr">Jane rencontre Lila dans les toilettes d'un restaurant. Elle est en pleurs car elle doit épouser le Prince du Bhoutan mais elle ne l'aime pas. Jane décide de déposer une demande d'asile politique pour aider Lila à retrouver sa liberté. Cette situation lui fait réaliser que son opinion sur le mariage diffère de celle d'Owen. Eric demande à son père de défendre son professeur mis à pied pour avoir tourné des films pour adultes avec sa femme. Pendant ce temps, Stacy et Teri font de la publicité en affirmant que des célébrités fréquentent la "bisarterie" pour attirer plus de clients...</desc>
+    <credits>
+      <director>Tim Matheson</director>
+      <actor>Brooke Elliott</actor>
+      <actor>Margaret Cho</actor>
+      <actor>Jackson Hurst</actor>
+      <actor>Kate Levering</actor>
+      <actor>April Bowlby</actor>
+      <actor>Josh Stamberg</actor>
+      <actor>Lex Medlin</actor>
+      <actor>Carter MacIntyre</actor>
+      <actor>Nishi Munshi</actor>
+      <actor>John M. Adrian</actor>
+      <actor>Danny Boushebel</actor>
+      <actor>Robin DeMarco</actor>
+      <producer>Jeffrey Lippman</producer>
+      <producer>Josh Berman</producer>
+      <producer>Neil Meron</producer>
+      <composer>Scott Starrett</composer>
+      <editor>Josh Berman</editor>
+      <guest>Amy Engelberg</guest>
+      <guest>Wendy Engelberg</guest>
+    </credits>
+    <date>2012</date>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a4b751e5181d4988b9ee27f3874131b1/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <episode-num system="xmltv_ns">3.4.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105115500 +0100" stop="20270105125500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Drop Dead Diva (La taupe) S4 (6/13)</title>
-    <desc lang="fr">«La taupe»Elisa, de retour à Los Angeles, annonce à Parker qu'elle compte emmener Eric au Canada. Stacy s'attaque déjà aux préparatifs du mariage de Jane et Owen.</desc>
-    <category lang="fr">Série Comédie</category>
-    <icon src="https://images.voomotion.be/Events/2026/08/09/00/2730428_A.jpg" />
+    <title lang="fr">Drop Dead Diva</title>
+    <sub-title lang="fr">La taupe</sub-title>
+    <desc lang="fr">Elisa, de retour à Los Angeles, annonce à Parker qu'elle compte emmener Eric au Canada. Stacy s'attaque déjà aux préparatifs du mariage de Jane et Owen.</desc>
+    <credits>
+      <director>J. Miller Tobin</director>
+      <actor>Brooke Elliott</actor>
+      <actor>Margaret Cho</actor>
+      <actor>Jackson Hurst</actor>
+      <actor>Kate Levering</actor>
+      <actor>April Bowlby</actor>
+      <actor>Josh Stamberg</actor>
+      <actor>Carter MacIntyre</actor>
+      <actor>Joan Rivers</actor>
+      <actor>Serena Williams</actor>
+      <actor>Brandy Norwood</actor>
+      <actor>John Billingsley</actor>
+      <actor>David Gautreaux</actor>
+      <producer>Jeffrey Lippman</producer>
+      <producer>Josh Berman</producer>
+      <composer>Scott Starrett</composer>
+      <editor>Josh Berman</editor>
+      <guest>Lex Medlin</guest>
+      <guest>Lynne E. Litt</guest>
+      <guest>William N. Fordes</guest>
+    </credits>
+    <date>2012</date>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a4b751e5181d4988b9ee27f3874131b1/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <episode-num system="xmltv_ns">3.5.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105125500 +0100" stop="20270105130000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/da43a5e18740479a81fb97be5e619b8c/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105130000 +0100" stop="20270105135500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Monk (Monk n'est pas dupe) S1 (3/13)</title>
-    <desc lang="fr">«Monk n'est pas dupe»Un ancien commissaire de police assassine sa femme et s'arrange pour que son corps soit découvert par une médium connue pour effacer les pistes.</desc>
-    <category lang="fr">Série Policière</category>
-    <icon src="https://images.voomotion.be/Events/2026/05/29/02/2368371_A.jpg" />
+    <title lang="fr">Monk</title>
+    <sub-title lang="fr">Monk n'est pas dupe</sub-title>
+    <desc lang="fr">L'ancien commissaire de la police de San Francisco, Harry Ashcombe, tend un piège à sa femme pour se débarrasser d'elle. La voiture de la malheureuse manque un virage et termine sa course au fond d'un ravin. Quelques jours passent et personne n'a plus de nouvelles de Kate Ashcombe. Feignant d'être très inquiet, l'ex-commissaire contacte la police. Un peu plus tard, Dolly Flint, une médium au passé judiciaire chargé, découvre le cadavre de Kate. Alerté, Monk arrive sur place. Il propose son aide au capitaine Stottlemeyer. La police conclut rapidement à un accident et l'affaire est classée. Mais pour Monk, les choses ne paraissent pas aussi simples...</desc>
+    <credits>
+      <director>Kevin Inch</director>
+      <director>Dean Parisot</director>
+      <actor>Tony Shalhoub</actor>
+      <actor>Bitty Schram</actor>
+      <actor>Jason Gray-Stanford</actor>
+      <actor>Ted Levine</actor>
+      <actor>Linda Kash</actor>
+      <actor>John Bourgeois</actor>
+      <actor>Kate Trotter</actor>
+      <actor>Jenny Levine</actor>
+      <actor>Max Morrow</actor>
+      <actor>Dean McKenzie</actor>
+      <actor>Bill Lake</actor>
+      <actor>Andrew Gillies</actor>
+      <producer>Fern Field</producer>
+      <composer>Jeff Beal</composer>
+      <editor>Andy Breckman</editor>
+      <editor>David Breckman</editor>
+      <editor>Tom Scharpling</editor>
+      <guest>John Romano</guest>
+    </credits>
+    <date>2002</date>
+    <category lang="fr">Policier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/725cc3d3494347cd9b7f7e00bc8c5c59/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105135500 +0100" stop="20270105144500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Monk (Monk a un adversaire de taille) S1 (4/13)</title>
-    <desc lang="fr">«Monk a un adversaire de taille»Monk cherche à comprendre comment un homme de forte corpulence, cloué sur son lit, a pu commettre le meurtre d'un juge sans être repéré par des passants.</desc>
-    <category lang="fr">Série Policière</category>
-    <icon src="https://images.voomotion.be/Events/2026/05/29/03/2368372_A.jpg" />
+    <title lang="fr">Monk</title>
+    <sub-title lang="fr">Monk a un adversaire de taille</sub-title>
+    <desc lang="fr">La juge Catherine Lavinio a été assassinée chez elle à coups de batte de base-ball. Dale Biederbeck, un magnat de la finance surnommé "Dale, la baleine" en raison de sa forte corpulence, avait tout intérêt à voir la magistrate disparaître. Or, cloué sur son lit et incapable de bouger, il n'a pas pu commettre le meurtre dont il est pourtant le suspect idéal. Mais un enfant de 10 ans témoigne avoir aperçu un homme obèse au domicile de la victime. Le capitaine Stottlemeyer et Monk tentent de découvrir par quel subterfuge Biederbeck est parvenu à se hisser hors de son lit, à commettre le meurtre et à rentrer chez lui...</desc>
+    <credits>
+      <director>Rob Thompson</director>
+      <director>Dean Parisot</director>
+      <actor>Tony Shalhoub</actor>
+      <actor>Bitty Schram</actor>
+      <actor>Jason Gray-Stanford</actor>
+      <actor>Ted Levine</actor>
+      <actor>Adam Arkin</actor>
+      <actor>Stanley Kamel</actor>
+      <actor>Juan Chioran</actor>
+      <actor>Max Morrow</actor>
+      <actor>Lucy Filippone</actor>
+      <actor>Jennifer Pisana</actor>
+      <actor>James Downing</actor>
+      <actor>Hrant Alianak</actor>
+      <composer>Jeff Beal</composer>
+      <editor>Andy Breckman</editor>
+      <editor>David Breckman</editor>
+      <editor>Tom Scharpling</editor>
+      <guest>Jenny Dean</guest>
+      <guest>Andy Breckman</guest>
+    </credits>
+    <date>2002</date>
+    <category lang="fr">Policier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/725cc3d3494347cd9b7f7e00bc8c5c59/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105144500 +0100" stop="20270105153500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Monk (Monk va à la fête foraine) S1 (5/13)</title>
-    <desc lang="fr">«Monk va à la fête foraine»Monk enquête sur la mort d'un informateur : un agent de police qui était présent au moment du meurtre est fortement soupçonné d'avoir commis le crime.</desc>
-    <category lang="fr">Série Policière</category>
-    <icon src="https://images.voomotion.be/Events/2026/05/29/03/2368373_A.jpg" />
+    <title lang="fr">Monk</title>
+    <sub-title lang="fr">Monk va à la fête foraine</sub-title>
+    <desc lang="fr">Le policier Adam Kirk accepte un rendez-vous de son informateur, John Gitomer. Il opte pour un endroit sûr, un carnaval local où se presse une foule nombreuse. Les deux hommes se retrouvent près de la grande roue. Mais lorsque le manège se met en route, Gitomer tombe, mort, victime d'un coup de couteau en plein coeur. Le capitaine Stottlemeyer est formel : Kirk n'a pas pu faire le coup. Le policier est honnête et incorruptible. Les apparences sont pourtant contre lui. Monk est appelé à l'aide pour innocenter Kirk, dont le passé n'est peut-être pas aussi clair qu'il y paraît. Monk interroge l'opérateur de la roue et trouve un ticket suspect, tombé de la poche de Gitomer...</desc>
+    <credits>
+      <director>Randall Zisk</director>
+      <director>Dean Parisot</director>
+      <actor>Tony Shalhoub</actor>
+      <actor>Ted Levine</actor>
+      <actor>Jason Gray-Stanford</actor>
+      <actor>Bitty Schram</actor>
+      <actor>Stanley Kamel</actor>
+      <actor>Stephen McHattie</actor>
+      <actor>Rob Stefaniuk</actor>
+      <actor>Alan Van Sprang</actor>
+      <actor>Max Morrow</actor>
+      <actor>Elisa Moolecherry</actor>
+      <actor>J.C. Kenny</actor>
+      <actor>Tamara Levitt</actor>
+      <producer>Fern Field</producer>
+      <composer>Jeff Beal</composer>
+      <editor>Andy Breckman</editor>
+      <editor>David Breckman</editor>
+      <editor>Tom Scharpling</editor>
+      <guest>Siobhan Byrne O'Connor</guest>
+    </credits>
+    <date>2002</date>
+    <category lang="fr">Policier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/725cc3d3494347cd9b7f7e00bc8c5c59/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105153500 +0100" stop="20270105162500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Monk (Monk est en observation) S1 (6/13)</title>
-    <desc lang="fr">«Monk est en observation»Monk, interné pendant 48 heures dans un hôpital psychiatrique, y rencontre un enquêteur qui lui confie une affaire de meurtre non résolue.</desc>
-    <category lang="fr">Série Policière</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/11/04/2654156_A.jpg" />
+    <title lang="fr">Monk</title>
+    <sub-title lang="fr">Monk est en observation</sub-title>
+    <desc lang="fr">Monk prépare le repas préféré de sa défunte épouse pour célébrer l'anniversaire de leur rencontre. C'est à ce moment précis qu'il est arrêté et emmené dans un hôpital psychiatrique où il est placé en observation pendant 48 heures. Il y rencontre un pensionnaire, John Wurster, qui lui confie une affaire de meurtre non résolue depuis quatre ans. Un autre pensionnaire, Manny, lui parle d'un Père Noël qui se trouverait sur le toit. Malgré l'interdiction du docteur Lancaster, Monk se décide à jouer les détectives. Il reprend à son compte les deux dossiers, plus ou moins sérieux. Un meurtre a bien été commis. Des membres de l'institut pourraient être liés au crime...</desc>
+    <credits>
+      <director>Nick Marck</director>
+      <director>Dean Parisot</director>
+      <actor>Tony Shalhoub</actor>
+      <actor>Ted Levine</actor>
+      <actor>Jason Gray-Stanford</actor>
+      <actor>Bitty Schram</actor>
+      <actor>Stanley Kamel</actor>
+      <actor>Dennis Boutsikaris</actor>
+      <actor>Eve Gordon</actor>
+      <actor>Max Morrow</actor>
+      <actor>Kevin Nealon</actor>
+      <actor>Ken Cheeseman</actor>
+      <actor>Desmond Campbell</actor>
+      <actor>Eric Hempsall</actor>
+      <producer>Fern Field</producer>
+      <composer>Jeff Beal</composer>
+      <editor>Andy Breckman</editor>
+      <editor>David Breckman</editor>
+      <guest>Tom Scharpling</guest>
+      <guest>David Breckman</guest>
+    </credits>
+    <date>2002</date>
+    <category lang="fr">Policier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/725cc3d3494347cd9b7f7e00bc8c5c59/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105162500 +0100" stop="20270105171500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Monk (Monk et le braqueur milliardaire) S1 (7/13)</title>
-    <desc lang="fr">«Monk et le braqueur milliardaire»Monk enquête sur un mystérieux braqueur milliardaire, tué lors d'un de ses forfaits par un ancien policier. Pendant ce temps, Sharona menace de démissionner.</desc>
-    <category lang="fr">Série Policière</category>
-    <icon src="https://images.voomotion.be/Events/2026/06/11/04/2654156_A.jpg" />
+    <title lang="fr">Monk</title>
+    <sub-title lang="fr">Monk et le braqueur milliardaire</sub-title>
+    <desc lang="fr">Le milliardaire et magnat de l'informatique Sidney Teal est tué par Archie Modine, un ancien policier, qui l'aurait surpris en plein braquage. Mais un autre policier a mystérieusement fui la scène du crime, et Stottlemeyer appelle Monk pour enquêter. Ce n'est pas seulement l'idée qu'un milliardaire puisse devenir braqueur qui est difficile à croire, les circonstances elles-mêmes de l'agression sont suspectes. Pourquoi, par exemple, un braqueur porterait-il des protections aux genoux et aux coudes ? Pendant ce temps, Sharona menace de démissionner car un de ses chèques a été refusé. Des reporters pourchassent Stottlemeyer pour obtenir des informations sur Moratta...</desc>
+    <credits>
+      <director>Stephen Cragg</director>
+      <director>Dean Parisot</director>
+      <actor>Tony Shalhoub</actor>
+      <actor>Bitty Schram</actor>
+      <actor>Jason Gray-Stanford</actor>
+      <actor>Ted Levine</actor>
+      <actor>Stanley Kamel</actor>
+      <actor>Jessica Steen</actor>
+      <actor>J.C. MacKenzie</actor>
+      <actor>Richard Chevolleau</actor>
+      <actor>Shannon Hile</actor>
+      <actor>Aron Tager</actor>
+      <actor>Peter Onorati</actor>
+      <actor>Jonathan Rannells</actor>
+      <producer>Fern Field</producer>
+      <composer>Jeff Beal</composer>
+      <editor>Andy Breckman</editor>
+      <editor>David Breckman</editor>
+      <editor>Tom Scharpling</editor>
+      <guest>Timothy J. Lea</guest>
+    </credits>
+    <date>2002</date>
+    <category lang="fr">Policier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/725cc3d3494347cd9b7f7e00bc8c5c59/version/0/width/640/height/360" />
+    <country lang="fr">américain</country>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105171500 +0100" stop="20270105172000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Petits plats en équilibre</title>
-    <desc lang="fr">Chaque jour, Laurent Mariotte propose des recettes simples et savoureuses pour profiter des ingrédients de saison, en donnant la part belle aux produits locaux.</desc>
-    <category lang="fr">Magazine</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/15/2763832_A.jpg" />
+    <desc lang="fr">Laurent Mariotte donne toutes les astuces pour préparer de bons petits plats, comme un vrai chef, avec des ingrédients frais et de saison.</desc>
+    <credits>
+      <presenter>Laurent Mariotte</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Art de vivre</category>
+    <category lang="fr">Gastronomie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/da43a5e18740479a81fb97be5e619b8c/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105172000 +0100" stop="20270105181500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">L'avant Quotidien S11</title>
+    <title lang="fr">L'avant Quotidien</title>
     <desc lang="fr">Tous les soirs, le présentateur et son équipe traitent l'actualité à leur façon.</desc>
+    <credits>
+      <presenter>Yann Barthès</presenter>
+    </credits>
+    <date>2027</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/03/06/2759541_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/dcb18caeb5584afc97e3f1213ba72945/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105181500 +0100" stop="20270105191000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Quotidien, première partie S11</title>
+    <title lang="fr">Quotidien, première partie</title>
     <desc lang="fr">Une grande session d'information qui mêle humour et impertinence. Politique française et internationale, médias, culture, sport : tous les sujets sont passés en revue. A chaque émission, l'équipe a carte blanche pour traiter l'actualité à sa façon.</desc>
+    <credits>
+      <presenter>Yann Barthès</presenter>
+    </credits>
+    <date>2027</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/03/06/2759541_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7aa0e6b809284f39abf2091185d1a7a9/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105191000 +0100" stop="20270105194500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Quotidien, deuxième partie S11</title>
-    <desc lang="fr">Yann Barthès et son équipe vous proposent un rendez-vous incontournable mêlant information, culture, sport et humour. Cette émission dynamique offre un panorama complet de l'actualité, abordant des sujets variés avec un ton à la fois sérieux et léger. Un moment de divertissement intelligent pour rester informé tout en se détendant.</desc>
+    <title lang="fr">Quotidien, deuxième partie</title>
+    <desc lang="fr">Dans cette deuxième partie, Yann Barthès et toute son équipe reviennent sur l'actualité et la présentent souvent de manière impertinente et drôle.</desc>
+    <credits>
+      <presenter>Yann Barthès</presenter>
+    </credits>
+    <date>2027</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/03/06/2759541_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7aa0e6b809284f39abf2091185d1a7a9/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105194500 +0100" stop="20270105202500 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">Quotidien S11</title>
-    <desc lang="fr">Une grande session d'information qui mêle humour et impertinence. Politique française et internationale, médias, culture, sport : tous les sujets sont passés en revue par Yann Barthès et son équipe de journalistes et de chroniqueurs. A chaque émission, l'équipe a carte blanche pour traiter l'actualité à sa façon : rencontre avec des stars internationales, invités en rapport avec l'actualité, reportages en France ou à l'étranger, analyses et lives plein d'humour, tout ce qui fait le succès de l'émission.</desc>
+    <title lang="fr">Quotidien</title>
+    <desc lang="fr">Une grande session d'information qui mêle humour et impertinence. Politique française et internationale, médias, culture, sport : tous les sujets sont passés en revue. A chaque émission, l'équipe a carte blanche pour traiter l'actualité à sa façon.</desc>
+    <credits>
+      <presenter>Yann Barthès</presenter>
+    </credits>
+    <date>2027</date>
     <category lang="fr">Divertissement</category>
-    <icon src="https://images.voomotion.be/Events/2026/12/13/01/2763833_A.jpg" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7aa0e6b809284f39abf2091185d1a7a9/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105202500 +0100" stop="20270105215000 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">90' Enquêtes S18</title>
-    <desc lang="fr">Surnommées les "arrosoirs à PV", les voitures LAPI sillonnent désormais les rues de plus de 70 villes. Avec leurs caméras juchées sur le toit, elles enregistrent toutes les plaques d'immatriculation et sanctionnent implacablement toute voiture qui manquerait à la loi. Le nombre de Français épinglés pour mauvais stationnement grimpe en flèche. Stéphanie, infirmière libérale à Cagnes-sur-Mer, ne peut plus exercer comme avant ses visites à domicile. Pour cause, les PV pleuvent à chaque fois qu'elle doit se garer en urgence devant le domicile de ses patients. Avec ses collègues, elle a créé un collectif pour mener des actions contre ces contraventions qui les entravent dans leur activité. A Saint-Etienne, une équipe a suivi la brigade motorisée de la police nationale, qui traque les délinquants de la route.</desc>
-    <category lang="fr">Mag Société</category>
-    <icon src="https://images.voomotion.be/Events/2026/03/02/43/2675312_A.jpg" />
+    <title lang="fr">90' Enquêtes</title>
+    <sub-title lang="fr">Excès de vitesse, PV et radars : le cauchemar des conducteurs</sub-title>
+    <desc lang="fr">Surnommées les "arrosoirs à PV", les voitures LAPI sillonnent les rues de plus de 70 villes. Avec leurs caméras juchées sur le toit, elles enregistrent les plaques d'immatriculation et sanctionnent toute voiture qui manquerait à la loi. Le nombre de Français épinglés pour mauvais stationnement grimpe en flèche.</desc>
+    <credits>
+      <presenter>Tatiana Silva</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Société</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/4aae9ce70d314e90a12b1ca4a20bcdfb/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105215000 +0100" stop="20270105231300 +0100" channel="tmcplus1.ethone">
-    <title lang="fr">90' Enquêtes S16</title>
-    <desc lang="fr">Du très huppé quartier des Champs-Elysées aux faubourgs populaires de l'Est parisien, les policiers de la BAC traquent les délinquants. Leur spécialité est le flagrant délit. Pendant plusieurs semaines, une équipe a suivi la BAC de jour du VIIIe arrondissement, dans le sillage de Yann. Le terrain de chasse de ce fin limier au flair imparable est la plus belle avenue du monde et ses 100 000 touristes quotidiens, une cible de choix pour les pickpockets et les voleurs à la roulotte, à l'affût des touristes. A la tombée de la nuit, les quartiers riches changent de visage. Avec la fête et l'alcool, le Paris by night concentre tous les excès. Les policiers de la BAC-N, la BAC de nuit, prennent alors le relais. Avec Dimitri, un commissaire au fort tempérament et au franc-parler légendaire, les délinquants ont intérêt à filer droit.</desc>
-    <category lang="fr">Mag Société</category>
-    <icon src="https://images.voomotion.be/Events/2023/01/27/00/2138011_A.jpg" />
+    <title lang="fr">90' Enquêtes</title>
+    <sub-title lang="fr">Planques et flagrants délits : au coeur de l'action avec la BAC de Paris</sub-title>
+    <desc lang="fr">Du très huppé quartier des Champs-Elysées aux faubourgs populaires de l'Est parisien, les policiers de la BAC traquent les délinquants. Pendant plusieurs semaines, une équipe a suivi la BAC de jour du VIIIe arrondissement. A la tombée de la nuit, les policiers de la BAC-N, la BAC de nuit, prennent le relais.</desc>
+    <credits>
+      <presenter>Tatiana Silva</presenter>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Société</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/4aae9ce70d314e90a12b1ca4a20bcdfb/version/0/width/640/height/360" />
+    <country lang="fr">français</country>
+    <subtitles type="teletext" />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png" />
+    </rating>
   </programme>
   <programme start="20270105231300 +0100" stop="20270106051000 +0100" channel="tmcplus1.ethone">
     <title lang="fr">Programmes de la nuit</title>
@@ -2756,5 +3103,175 @@
     <desc lang="fr">«Tant de choses à perdre»Le procès de Tobias Moore, le dirigeant d'une plateforme de streaming accusé de harcèlement sexuel, débute. Carisi est déterminé à prouver sa culpabilité.</desc>
     <category lang="fr">Série Policière</category>
     <icon src="https://images.voomotion.be/Events/2024/01/16/56/2325398_A.jpg" />
+  </programme>
+  <programme start="20270109233100 +0100" stop="20270110044000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Programmes de la nuit</title>
+    <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ecdd9b764479b6a8.jpeg/640x360/quality/80/programmes-de-la-nuit.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110044000 +0100" stop="20270110054500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Nimbus, Ziléane et Massira</sub-title>
+    <desc lang="fr">Chaque année, durant l’été, la soixantaine de refuges SPA disséminés sur toute la France, sans compter six maisons territoriales et des fourrières, doivent prendre en charge les animaux abandonnés par leurs propriétaires. Été après été, ils sont toujours plus nombreux. Les coulisses de ces refuges de la SPA dévoilent comment salariés et bénévoles s’occupent au quotidien de leurs pensionnaires laissés pour compte. Ce sont alors des centaines d'animaux, chats, chiens, chiots, chatons qui sont recueillis et sont en attente d'un nouveau maître à aimer.</desc>
+    <credits>
+      <guest>Antonella Latus Dupont</guest>
+      <guest>Fanny Raybaud</guest>
+      <guest>Romane Mélis</guest>
+      <guest>Veronica Cozzo</guest>
+    </credits>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~e34afb4f1b36725f.jpeg/640x360/quality/80/animaux-a-adopter-nouvelle-famille-pour-une-nouvelle-vie.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110054500 +0100" stop="20270110070000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Flower, Frisquette et Chamane</sub-title>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~2e5e9dcdd0b685f3.jpeg/640x360/quality/80/animaux-a-adopter-nouvelle-famille-pour-une-nouvelle-vie.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110070000 +0100" stop="20270110080600 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Flit et Tibou</sub-title>
+    <desc lang="fr">Lors des journées portes ouvertes de la SPA, certains animaux difficiles à placer peuvent avoir plus de chances de trouver enfin une nouvelle famille. C'est le cas de Pin, un chat très câlin amputé d'une patte, ou encore celui de Flit, un chien de chasse adorable mais assez âgé. Rencontre très émouvante entre Tibout, un chiot trouvé errant sur l'île de La Réunion, et sa nouvelle famille.</desc>
+    <credits>
+      <guest>Stéphane Mouty</guest>
+      <guest>Fanny Raybaud</guest>
+    </credits>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b409f68e7d3aac82.jpeg/640x360/quality/80/animaux-a-adopter-nouvelle-famille-pour-une-nouvelle-vie.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110080600 +0100" stop="20270110081000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Monacoscope</title>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~0758318db51202fc.jpeg/640x360/quality/80/monacoscope.jpg" />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110081000 +0100" stop="20270110094000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Mao, Lulu et Fanou</sub-title>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~e34afb4f1b36725f.jpeg/640x360/quality/80/animaux-a-adopter-nouvelle-famille-pour-une-nouvelle-vie.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110094000 +0100" stop="20270110111100 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Sid et Justin</sub-title>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~129aaee9865c274d.jpeg/640x360/quality/80/animaux-a-adopter-nouvelle-famille-pour-une-nouvelle-vie.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110111100 +0100" stop="20270110111500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~09a28b5aa3f5f656.jpeg/640x360/quality/80/petits-plats-en-equilibre.jpg" />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110111500 +0100" stop="20270110124500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Sky, Justin, Agatha et Léon</sub-title>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~2e5e9dcdd0b685f3.jpeg/640x360/quality/80/animaux-a-adopter-nouvelle-famille-pour-une-nouvelle-vie.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110124500 +0100" stop="20270110141000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Sephira et Amos</sub-title>
+    <desc lang="fr">Les coulisses des refuges de la SPA, où salariés et bénévoles s'efforcent de sauver et faire adopter les animaux recueillis.</desc>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~880ef2fa638fb733.jpeg/640x360/quality/80/animaux-a-adopter-nouvelle-famille-pour-une-nouvelle-vie.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110141000 +0100" stop="20270110154000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Bandit et Yanna</sub-title>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~880ef2fa638fb733.jpeg/640x360/quality/80/animaux-a-adopter-nouvelle-famille-pour-une-nouvelle-vie.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110154000 +0100" stop="20270110170500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Galaque et Nala</sub-title>
+    <desc lang="fr">Au refuge de la SPA, salariés et bénévoles s'efforcent de sauver et faire adopter les animaux recueillis. L'émission suit le parcours de ces pensionnaires.</desc>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~880ef2fa638fb733.jpeg/640x360/quality/80/animaux-a-adopter-nouvelle-famille-pour-une-nouvelle-vie.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110170500 +0100" stop="20270110183500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Buck, Babylone et Bémol</sub-title>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~880ef2fa638fb733.jpeg/640x360/quality/80/animaux-a-adopter-nouvelle-famille-pour-une-nouvelle-vie.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110183500 +0100" stop="20270110200500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Animaux à adopter : nouvelle famille pour une nouvelle vie</title>
+    <sub-title lang="fr">Jean-Luc Reichmann en immersion à Yvré L'Evêque</sub-title>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~cfda48ded42a95f7.jpeg/640x360/quality/80/animaux-a-adopter-nouvelle-famille-pour-une-nouvelle-vie.jpg" />
+    <premiere />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110200500 +0100" stop="20270110201000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Petits plats en équilibre</title>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~09a28b5aa3f5f656.jpeg/640x360/quality/80/petits-plats-en-equilibre.jpg" />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110201000 +0100" stop="20270110201500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">La grande odyssée</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~0ce179f17d73a9a5.jpeg/640x360/quality/80/la-grande-odyssee.jpg" />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110201500 +0100" stop="20270110210000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Esprits criminels</title>
+    <sub-title lang="fr">De rage et de haine</sub-title>
+    <desc lang="fr">Jennifer Jareau a remplacé Prentiss, dont le décès a été constaté sept mois plus tôt. Morgan s'est juré de mettre la main sur son assassin, Ian Doyle. Morgan se retrouve en difficulté avec sa famille. Sa cousine Cindi n'est peut-être pas aussi morte qu'il l'a prétendu. Prentiss non plus n'est peut-être pas si morte que ça. Kevin a d'autre soucis en tête. Il reproche à Garcia de se montrer trop proche de Morgan. Des attaques de banques mettent l'équipe sur les dents. En guest-star, l'auteur de polars Patricia Cornwell prononce une conférence dans l'un des épisodes de cette septième saison.</desc>
+    <category lang="fr">Série TV</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6d64521b17695fd6.jpeg/640x360/quality/80/esprits-criminels.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110210000 +0100" stop="20270110215500 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Esprits criminels</title>
+    <sub-title lang="fr">Mise en scène</sub-title>
+    <desc lang="fr">Jennifer Jareau a remplacé Prentiss, dont le décès a été constaté sept mois plus tôt. Morgan s'est juré de mettre la main sur son assassin, Ian Doyle. Morgan se retrouve en difficulté avec sa famille. Sa cousine Cindi n'est peut-être pas aussi morte qu'il l'a prétendu. Prentiss non plus n'est peut-être pas si morte que ça. Kevin a d'autre soucis en tête. Il reproche à Garcia de se montrer trop proche de Morgan. Des attaques de banques mettent l'équipe sur les dents. En guest-star, l'auteur de polars Patricia Cornwell prononce une conférence dans l'un des épisodes de cette septième saison.</desc>
+    <category lang="fr">Série TV</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~8f623b98d57b4147.jpeg/640x360/quality/80/esprits-criminels.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110215500 +0100" stop="20270110225000 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Esprits criminels</title>
+    <sub-title lang="fr">Crimes passionnels</sub-title>
+    <desc lang="fr">Jennifer Jareau a remplacé Prentiss, dont le décès a été constaté sept mois plus tôt. Morgan s'est juré de mettre la main sur son assassin, Ian Doyle. Morgan se retrouve en difficulté avec sa famille. Sa cousine Cindi n'est peut-être pas aussi morte qu'il l'a prétendu. Prentiss non plus n'est peut-être pas si morte que ça. Kevin a d'autre soucis en tête. Il reproche à Garcia de se montrer trop proche de Morgan. Des attaques de banques mettent l'équipe sur les dents. En guest-star, l'auteur de polars Patricia Cornwell prononce une conférence dans l'un des épisodes de cette septième saison.</desc>
+    <category lang="fr">Série TV</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~66014f872286591a.jpeg/640x360/quality/80/esprits-criminels.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270110225000 +0100" stop="20270110233700 +0100" channel="tmcplus1.ethone">
+    <title lang="fr">Esprits criminels</title>
+    <sub-title lang="fr">Je t'aime Tommy</sub-title>
+    <desc lang="fr">Jennifer Jareau a remplacé Prentiss, dont le décès a été constaté sept mois plus tôt. Morgan s'est juré de mettre la main sur son assassin, Ian Doyle. Morgan se retrouve en difficulté avec sa famille. Sa cousine Cindi n'est peut-être pas aussi morte qu'il l'a prétendu. Prentiss non plus n'est peut-être pas si morte que ça. Kevin a d'autre soucis en tête. Il reproche à Garcia de se montrer trop proche de Morgan. Des attaques de banques mettent l'équipe sur les dents. En guest-star, l'auteur de polars Patricia Cornwell prononce une conférence dans l'un des épisodes de cette septième saison.</desc>
+    <category lang="fr">Série TV</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~f68cfcd630187528.jpeg/640x360/quality/80/esprits-criminels.jpg" />
+    <previously-shown />
+    <subtitles type="teletext" />
   </programme>
 </tv>
