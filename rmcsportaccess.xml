@@ -4,111 +4,6 @@
     <display-name>RMC Sport Access</display-name>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~504383ed5d72c2ed.png/480x480/quality/100/rmc-sport-access-1.png" />
   </channel>
-  <programme start="20261231000000 +0100" stop="20261231030000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">ONE Championship</title>
-    <sub-title lang="fr">Les meilleurs combats, partie 1</sub-title>
-    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,</desc>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/0/16839045.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231030000 +0100" stop="20261231060000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">ONE Championship</title>
-    <sub-title lang="fr">Les meilleurs combats, partie 2</sub-title>
-    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,</desc>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/0/16839045.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format Boxe</title>
-    <sub-title lang="fr">Zuffa Boxing 10. Poids mi-lourds : Joe Ward - Artjom Kasparian</sub-title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231070000 +0100" stop="20261231100000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
-    <sub-title lang="fr">Jitsu</sub-title>
-    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
-    <category lang="fr">Arts martiaux</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231100000 +0100" stop="20261231103000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231103000 +0100" stop="20261231133000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">L'année du Zuffa Boxing</title>
-    <sub-title lang="fr">Partie 1</sub-title>
-    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
-    <category lang="fr">Documentaire sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231133000 +0100" stop="20261231163000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">L'année du Zuffa Boxing</title>
-    <sub-title lang="fr">Partie 2</sub-title>
-    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
-    <category lang="fr">Documentaire sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231163000 +0100" stop="20261231193000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">L'année du Zuffa Boxing</title>
-    <sub-title lang="fr">Partie 3</sub-title>
-    <desc lang="fr">Le meilleur des combats qui se sont déroulés en 2026, dans le cadre du Zuffa Boxing, la fédération de boxe créée en 2025 par Dana White et Turki Al-Sheikh.</desc>
-    <category lang="fr">Documentaire sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/0/16839042.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231193000 +0100" stop="20261231203000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Baba Versus</title>
-    <sub-title lang="fr">Jean-Charles Skarbowsky</sub-title>
-    <desc lang="fr">Jean-Charles Skarbowsky : de la Thaïlande à Jon Jones, la légende raconte tout dans Baba Versus. Il retrace son parcours, sa vision du combat et ses anecdotes les plus marquantes.</desc>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/3/16336373.jpg" />
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231203000 +0100" stop="20261231210000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20261231210000 +0100" stop="20270101000000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">L'Or des tricolores</title>
-    <desc lang="fr">Retour sur les titres décrochés par les judokas et judokates français, lors de cette année 2026.</desc>
-    <category lang="fr">Documentaire sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/7/15187744.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
   <programme start="20270101000000 +0100" stop="20270101030000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Jiu-jitsu brésilien : UFC BJJ | Brianna Ste-Marie / Aurelie Le Vern</title>
     <sub-title lang="fr">Jitsu</sub-title>
@@ -573,88 +468,122 @@
   </programme>
   <programme start="20270105020000 +0100" stop="20270105043000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <sub-title lang="fr">World Judo Masters à Douchanbé. 3e jour.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~573bc0600cc3b84e.jpeg/640x360/quality/80/judo-world-judo-masters-a-douchanbe.jpg" />
-    <previously-shown />
+    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
+    <category lang="fr">Arts martiaux</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105043000 +0100" stop="20270105060000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Baba Versus</title>
     <sub-title lang="fr">Greg MMA</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~f93c0410c1a7e6f8.jpeg/640x360/quality/80/baba-versus.jpg" />
-    <previously-shown />
+    <desc lang="fr">Dans cet épisode de "Baba Versus", Greg MMA (47 ans) explique sa longévité dans la cage. Pionnier du MMA français, il détaille sa diète stricte, ses entraînements intenses et ses sparrings musclés face à la nouvelle génération, tout en revenant avec franchise et humour sur son parcours personnel.</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/3/16336373.jpg" />
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105060000 +0100" stop="20270105070000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format Boxe</title>
     <sub-title lang="fr">Zuffa Boxing 12. Poids moyens : Denzel Bentley - Shane Mosley Jr</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6abd63b63427d7e8.jpeg/640x360/quality/80/format-boxe.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/6/15187625.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105070000 +0100" stop="20270105081500 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Baba Versus</title>
     <sub-title lang="fr">Christian Mbilli</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~f93c0410c1a7e6f8.jpeg/640x360/quality/80/baba-versus.jpg" />
-    <previously-shown />
+    <desc lang="fr">L'épisode 4 de "Baba Versus" met à l'honneur le boxeur Christian Mbilli, champion du monde WBC des super-moyens. Cet entretien revient sur les étapes marquantes de sa vie et de sa carrière : son enfance au Cameroun et l'anecdote de l'homme qui lui avait prédit un grand avenir de champion ; son parcours avec la célèbre génération Team Solide, lors des Jeux olympiques ; son statut de champion WBC et ses objectifs face aux plus grands noms de sa catégorie, notamment Saul Alvarez.</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/3/16336373.jpg" />
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105081500 +0100" stop="20270105083000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105083000 +0100" stop="20270105111500 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <sub-title lang="fr">World Judo Masters à Douchanbé. 3e jour.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~573bc0600cc3b84e.jpeg/640x360/quality/80/judo-world-judo-masters-a-douchanbe.jpg" />
-    <previously-shown />
+    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
+    <category lang="fr">Arts martiaux</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105111500 +0100" stop="20270105114500 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105114500 +0100" stop="20270105141500 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
-    <sub-title lang="fr">World Judo Masters à Douchanbé. 1er jour.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~573bc0600cc3b84e.jpeg/640x360/quality/80/judo-world-judo-masters-a-douchanbe.jpg" />
-    <previously-shown />
+    <desc lang="fr">Le World Judo Masters se déroule à Douchanbé, au Tadjikistan. C'est un tournoi sur invitation réservé aux 36 meilleurs judokas de chaque catégorie de poids, sans quota par nation.</desc>
+    <category lang="fr">Arts martiaux</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/15187738.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105141500 +0100" stop="20270105143000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105143000 +0100" stop="20270105173000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">ONE Championship</title>
     <sub-title lang="fr">Les meilleurs combats, partie 1</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6b2ae12aee91eaea.jpeg/640x360/quality/80/one-championship.jpg" />
-    <previously-shown />
+    <desc lang="fr">Un retour sur les meilleurs combats de 2026 de l'organisation ONE Championship, qui se distingue par son mélange unique d'arts martiaux : MMA, muay thaï, kick-boxing et grappling,</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/0/16839045.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105173000 +0100" stop="20270105203000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'Or des tricolores</title>
-    <category lang="fr">Sport</category>
-    <previously-shown />
+    <desc lang="fr">Retour sur les titres décrochés par les judokas et judokates français, lors de cette année 2026.</desc>
+    <category lang="fr">Documentaire sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/7/15187744.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105203000 +0100" stop="20270105210000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Format ONE Championship</title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
-    <previously-shown />
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/6/15187630.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270105210000 +0100" stop="20270106000000 +0100" channel="RMCSportAccess1.fr">
-    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
-    <sub-title lang="fr">Brianna Ste-Marie - Aurelie Le Vern. UFC BJJ. UFC BJJ 14. Poids plumes.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~7c9d40d49fb97d5d.jpeg/640x360/quality/80/jiu-jitsu-bresilien-ufc-bjj.jpg" />
-    <previously-shown />
+    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ | Brianna Ste-Marie / Aurelie Le Vern</title>
+    <sub-title lang="fr">Jitsu</sub-title>
+    <desc lang="fr">L'UFC a lancé sa propre organisation de grappling appelée UFC BJJ. Les événements se déroulent généralement à l'UFC APEX à Las Vegas au sein d'une aire de combat appelée The Bowl,</desc>
+    <category lang="fr">Arts martiaux</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16002741.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
   </programme>
   <programme start="20270106000000 +0100" stop="20270106030000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">L'année du Zuffa Boxing</title>
@@ -974,6 +903,100 @@
   <programme start="20270109210000 +0100" stop="20270110000000 +0100" channel="RMCSportAccess1.fr">
     <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
     <sub-title lang="fr">UFC BJJ. UFC BJJ 13.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~7c9d40d49fb97d5d.jpeg/640x360/quality/80/jiu-jitsu-bresilien-ufc-bjj.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110000000 +0100" stop="20270110040000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Boxe : Championnat du monde WBC Silver</title>
+    <sub-title lang="fr">Bakary Samaké - Uisma Lima. Championnat du monde WBC Silver. Poids super-welters.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~475d9574dc6ceadb.jpeg/640x360/quality/80/boxe-championnat-du-monde-wbc-silver.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110040000 +0100" stop="20270110051500 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Baba Versus</title>
+    <sub-title lang="fr">Christian Mbilli</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~f93c0410c1a7e6f8.jpeg/640x360/quality/80/baba-versus.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110051500 +0100" stop="20270110060000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format Boxe</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~6abd63b63427d7e8.jpeg/640x360/quality/80/format-boxe.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110060000 +0100" stop="20270110070000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format Boxe</title>
+    <sub-title lang="fr">Zuffa Boxing 14. Poids lourds-légers : Ryan Rozicki - Gaetan Ntambwe</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6abd63b63427d7e8.jpeg/640x360/quality/80/format-boxe.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110070000 +0100" stop="20270110081500 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Baba Versus</title>
+    <sub-title lang="fr">Christian Mbilli</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~f93c0410c1a7e6f8.jpeg/640x360/quality/80/baba-versus.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110081500 +0100" stop="20270110090000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format Boxe</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~6abd63b63427d7e8.jpeg/640x360/quality/80/format-boxe.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110090000 +0100" stop="20270110130000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Boxe : Championnat du monde WBC Silver</title>
+    <sub-title lang="fr">Bakary Samaké - Uisma Lima. Championnat du monde WBC Silver. Poids super-welters.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~475d9574dc6ceadb.jpeg/640x360/quality/80/boxe-championnat-du-monde-wbc-silver.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110130000 +0100" stop="20270110133000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format UFC</title>
+    <sub-title lang="fr">UFC BJJ 14. Poids plumes : Brianna Ste-Marie - Aurelie Le Vern</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6bf9c482ce055e60.jpeg/640x360/quality/80/format-ufc.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110133000 +0100" stop="20270110140000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110140000 +0100" stop="20270110170000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
+    <sub-title lang="fr">UFC BJJ. UFC BJJ 13.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~7c9d40d49fb97d5d.jpeg/640x360/quality/80/jiu-jitsu-bresilien-ufc-bjj.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110170000 +0100" stop="20270110193000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Judo : World Judo Masters à Douchanbé</title>
+    <sub-title lang="fr">World Judo Masters à Douchanbé. 2e jour.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~573bc0600cc3b84e.jpeg/640x360/quality/80/judo-world-judo-masters-a-douchanbe.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110193000 +0100" stop="20270110203000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format Boxe</title>
+    <sub-title lang="fr">Zuffa Boxing 14. Poids lourds-légers : Jack Massey - Andrew Tabitirds</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6abd63b63427d7e8.jpeg/640x360/quality/80/format-boxe.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110203000 +0100" stop="20270110210000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Format ONE Championship</title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~1bbac9477b1adc01.jpeg/640x360/quality/80/format-one-championship.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270110210000 +0100" stop="20270111000000 +0100" channel="RMCSportAccess1.fr">
+    <title lang="fr">Jiu-jitsu brésilien : UFC BJJ</title>
+    <sub-title lang="fr">Brianna Ste-Marie - Aurelie Le Vern. UFC BJJ. UFC BJJ 14. Poids plumes.</sub-title>
     <category lang="fr">Sport</category>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~program~7c9d40d49fb97d5d.jpeg/640x360/quality/80/jiu-jitsu-bresilien-ufc-bjj.jpg" />
     <previously-shown />
